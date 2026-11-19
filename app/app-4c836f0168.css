@@ -4929,6 +4929,11 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:4px}
   body[data-ct=entreno] #main .tx-l>.tx:not(.open):has(>.tx-h:active){scale:.97}
   /* 19 nov: el ejercicio vuelve a desplegarse en la lista (flecha hacia abajo, como siempre); pantalla completa con su botón */
   #main .tx.open:not(.nx)>.tx-b>.nx-full{display:flex;align-items:center;gap:6px;margin:2px 12px 0 auto;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 13px var(--f-body);cursor:pointer;transition:transform .12s}
+  #main .nx-mode{display:flex;gap:4px;margin:0 0 10px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+  .nx-mode button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 8px;border:0;border-radius:999px;background:none;color:var(--muted);font:500 13px var(--f-body);cursor:pointer;transition:transform .12s}
+  .nx-mode button[aria-pressed=true]{background:color-mix(in srgb,var(--teal-ink,#56D6CB) 18%,transparent);color:var(--fg)}
+  .nx-mode button:active{transform:scale(.96)}
+  .nx-mode svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   #main .tx.open:not(.nx)>.tx-b>.nx-full:active{transform:scale(.95)}
   .nx-full svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   /* C · el ejercicio abierto es una pantalla entera encima de la lista */
@@ -4973,7 +4978,7 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:4px}
 }
 @media (prefers-reduced-motion:reduce){body[data-ct] .p-top .p-hello,body[data-ct] .hub-id{transform:none!important;opacity:1!important}}
 
-.nx-full{display:none}
+.nx-full,.nx-mode{display:none}
 
 /* ---------- 18 nov 2026 · Dieta «en directo + reto contigo mismo» (src/dieta4.js). Solo transform y opacity ---------- */
 /* tarjeta del día: 3 anillos (comidas · proteína · kcal) */

@@ -3327,6 +3327,15 @@ body.ord-on{-webkit-user-select:none;user-select:none}
 .wk-ses-b.full i{color:var(--good);opacity:1;font-weight:700}
 .wk-ses-b[aria-pressed=true]{border-color:var(--good);background:color-mix(in srgb,var(--good) 18%,transparent)}
 .wk-ses-b:active{transform:scale(.97)}
+/* 28 nov (Robert): «¡Sesión completada!» compacto; el resumen y los anillos, plegados en «Ver resumen» */
+.ses-done{flex-wrap:wrap}
+.ses-done>.ses-more{flex:1 1 100%;margin-top:2px}
+.ses-more>summary{list-style:none;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--good) 55%,transparent);color:var(--good);font-weight:700;font-size:14px;cursor:pointer;-webkit-user-select:none;user-select:none}
+.ses-more>summary::-webkit-details-marker{display:none}
+.ses-more>summary::after{content:'▾';transition:transform .2s}
+.ses-more[open]>summary::after{transform:rotate(180deg)}
+.ses-more[open]>summary{margin-bottom:10px}
+.ses-more>.dx-card{margin-top:12px}
 
 /* ---------- 6 nov 2026 (noche) · Dieta compacta y fija ----------
    Cada alimento es una fila de alto fijo: nombre (+ una línea debajo) · gramos · ↺ · ✕.

@@ -6403,6 +6403,8 @@ body:where(.at-on).tb-on #main{background:
 .ad-l{margin:0 0 14px}
 .ad-h{display:block;margin-top:10px}
 @media (max-width:560px){.ad-r{flex-direction:column;align-items:stretch}.ad-b{justify-content:flex-start}}
+.ad-pl select{min-width:0;width:auto;padding:6px 8px;font-size:13px}
+.ad-full{color:var(--coral,#d9534f);font-weight:600}
 
 /* 25 nov: plataforma de entrenadores (src/pro.js). Solo con html.tb-pro (otro entrenador o su cliente). */
 html.tb-pro [data-nsrc="subir"],html.tb-pro .nf-p[data-np="subir"],html.tb-pro .pl-dl,html.tb-pro label:has(#upImp),html.tb-pro label:has([data-phadd]){display:none!important}
@@ -6417,6 +6419,10 @@ html.tb-pro body::before,html.tb-pro .hub::before,html.tb-pro .chat-card.cli .ch
 html.tb-pro .nv-hl,html.tb-pro #mopPeek i{background-image:var(--pro-logo)!important;background-color:#fff!important;background-size:contain!important}
 /* 28 nov: la IA (análisis, planes, leer capturas de carrera) va con la cuenta de Team Biscuit: de momento no para otros entrenadores ni sus clientes */
 html.tb-pro .ai-c,html.tb-pro .ai-note,html.tb-pro .alta-ai,html.tb-pro .shot.rf-shot{display:none!important}
+.pl-n{margin:4px 0 8px}
+.pl-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:8px}
+.pl-bar i{display:block;height:100%;background:var(--teal);border-radius:inherit}
+.pl-bar.full i{background:var(--coral,#d9534f)}
 
 /* 28 nov 2026: especialidades de los profesionales (src/pro-espec.js) */
 html.esp-nt [data-act=tab][data-t=fuerza],html.esp-nt [data-act=tab][data-t=entreno],html.esp-nt [data-act=tab][data-t=carga],html.esp-nt [data-act=tab][data-t=carrera],

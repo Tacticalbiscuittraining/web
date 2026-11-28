@@ -6324,6 +6324,33 @@ html.tb-pro body[data-ct=inicio] .hub::after{display:block!important;content:"";
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])).tb-pro:not([data-theme="light"]) body[data-ct=inicio] .hub::after{opacity:.1}}
 :root:where([data-theme="dark"]).tb-pro:not([data-theme="light"]) body[data-ct=inicio] .hub::after{opacity:.1}
 
+/* 28 nov 2026: revisión del plan con la evidencia (src/evplan.js) */
+.evp{margin:0 0 14px;padding:0;overflow:hidden}
+.evp>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;min-height:44px}
+.evp>summary::-webkit-details-marker{display:none}
+.evp-ic{font-size:20px;line-height:1}
+.evp-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.evp-t b{font-size:15px}
+.evp-t small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.evp-n{min-width:28px;height:28px;padding:0 8px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.evp-n.evp-ok{background:color-mix(in srgb,var(--teal) 18%,transparent);color:var(--teal)}
+.evp-n.evp-wa{background:color-mix(in srgb,#E9A23B 22%,transparent);color:#B8761A}
+.evp[open]>summary{border-bottom:1px solid var(--line)}
+.evp-l{list-style:none;margin:0;padding:6px 16px 2px}
+.evp-l li{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.evp-l li:last-child{border-bottom:0}
+.evp-l li>i{flex:none;width:22px;height:22px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:12px;margin-top:1px}
+.evp-l li.evp-ok>i{background:color-mix(in srgb,var(--teal) 18%,transparent);color:var(--teal)}
+.evp-l li.evp-wa>i{background:color-mix(in srgb,#E9A23B 24%,transparent);color:#B8761A}
+.evp-l li.evp-in>i{background:color-mix(in srgb,var(--muted) 16%,transparent);color:var(--muted)}
+.evp-l b{font-size:14px}
+.evp-l p{margin:2px 0 3px;font-size:13.5px;line-height:1.45}
+.evp-l small{font-size:11.5px;color:var(--muted)}
+.evp-f{margin:0;padding:8px 16px 14px;font-size:12px;color:var(--muted)}
+@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .evp-n.evp-wa,:where(:root:not([data-theme="light"])) .evp-l li.evp-wa>i{color:#F0B860}}
+:where(:root[data-theme="dark"]) .evp-n.evp-wa,:where(:root[data-theme="dark"]) .evp-l li.evp-wa>i{color:#F0B860}
+.evp-l li{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;box-shadow:none;margin:0}
+
 /* generado por tools/atardecer_desk.py */
 body:where(.at-on)[data-desk="1"] .rail{--surface-2:#24111A;--line:#3E2129;--line-strong:#5C3340;--fg:#FBEFE8;--muted:#C9A69C;--ink-btn:#FBEFE8;box-shadow:inset -1px 0 0 #2D1720}
 body:where(.at-on)[data-desk="1"] .dk-brand img{box-shadow:0 0 0 2px #E9765A}

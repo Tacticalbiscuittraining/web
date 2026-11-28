@@ -5332,6 +5332,28 @@ html.d4-sum-on .p-dock{opacity:0;pointer-events:none}
 #d4Sum{background:linear-gradient(180deg,#C4533A 0%,#8A2C34 20%,#3D1222 44%,#150A10 72%) #150A10}
 #d4Sum .d4-tile,#d4Sum .d4-blk,#d4Sum .d4-ft .pe-share{background:rgba(48,18,28,.62);border-color:rgba(255,255,255,.11)}
 #d4Sum .d4-ft{background:linear-gradient(rgba(21,10,16,0),#150A10 14px)}
+/* 28 nov (Robert): resumen del día con macros frente al plan (una línea por macro) */
+.d4-mr{display:grid;grid-template-columns:70px 1fr auto 46px;align-items:center;column-gap:9px;margin-top:7px;font-size:12px;color:#A39E93}
+.d4-mac h4+.d4-mr{margin-top:0}
+.d4-mr .n{display:flex;align-items:center;gap:6px;color:#E9E4DA;font-weight:600;font-size:12.5px}
+.d4-mr .n i{flex:none;width:8px;height:8px;border-radius:50%}
+.d4-mr .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.d4-mr .v b{color:#fff;font-size:15px}
+.d4-mr .d{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.d4-mr .d.ok{color:#3DDC97}.d4-mr .d.of{color:#F6B26B}.d4-mr .d.lo{color:#A39E93}
+.d4-xb.mb{position:relative;height:6px;overflow:visible}
+.d4-xb.mb s{position:absolute;top:-3px;bottom:-3px;left:76.9%;width:2px;border-radius:2px;background:rgba(255,255,255,.6)}
+.d4-sw>.d4-tile.d4-st{margin-top:8px}
+.d4-st p{align-items:center}.d4-st b{white-space:nowrap}
+.d4-lvb{display:flex;align-items:center;gap:10px}.d4-lvb h4{margin:0;white-space:nowrap}.d4-lvb .d4-xb{flex:1;height:8px}.d4-lvb>span{white-space:nowrap;font-size:13px;font-weight:700;color:#C9B8FF}
+.d4-vs h4{margin:0;color:#F2EFE8;font-size:14px;text-align:left}.d4-vs th h4{display:block}
+.d4-vs table{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+.d4-vs th{font-weight:500;font-size:11px;color:#A39E93;text-align:right;padding:0 0 2px}
+.d4-vs td{text-align:right;padding:2px 0;color:#A39E93}
+.d4-vs td:first-child,.d4-vs th:first-child{text-align:left}
+.d4-vs tr.t td{color:#fff;font-weight:700}
+.d4-vs em{font-style:normal;color:#3DDC97}
+.d4-sh{margin-bottom:10px}.d4-sh h2{margin-top:6px}
+@media (max-width:360px){.d4-mr{grid-template-columns:62px 1fr auto 40px;column-gap:7px}.d4-mr .v{font-size:11px}.d4-mr .v b{font-size:14px}.d4-st span{font-size:11px}}
 
 /* ---------- 18 nov 2026 · Entreno «en directo + reto contigo mismo» (src/directo.js) ---------- */
 .dx-rs{display:block;width:100%;height:100%;overflow:visible}

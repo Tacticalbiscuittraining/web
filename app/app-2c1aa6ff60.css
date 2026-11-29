@@ -521,6 +521,13 @@ button.xh-t:hover b{text-decoration:underline}
 .xt-qb{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:6px 12px;font:600 13px var(--f-body);cursor:pointer;min-height:34px}
 .xt-qb[aria-pressed="true"]{background:var(--ink-btn);color:var(--ink-btn-fg);border-color:var(--ink-btn)}
 .xt-q .in[type=date]{width:auto}
+/* 29 nov: en el móvil los filtros se deslizan de lado; en vez de cortarse de golpe en el borde, se difuminan
+   solo por el lado donde hay más (data-l / data-r los pone src/clientes.js al deslizar) */
+@media (max-width:760px){
+  .cx-fs[data-r]{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+  .cx-fs[data-l]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px);mask-image:linear-gradient(90deg,transparent,#000 28px)}
+  .cx-fs[data-l][data-r]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+}
 
 /* ---------- funciones nuevas (24 oct) ---------- */
 /* hoja inferior */
@@ -6732,6 +6739,30 @@ html.esp-nf .pe-day .pe-now[data-pe=meal],html.esp-nf .pe-day .pe-now[data-pe=cl
 .rpg-x{color:var(--coral);border-color:var(--coral)}
 @media (max-width:560px){.rpg-fs{grid-template-columns:1fr}.rpg-tl{justify-content:flex-start}}
 .rpg-fa a.btn{text-decoration:none}
+/* 29 nov: en el móvil clientes.css esconde .cx-tw (la cartera usa tarjetas): las tablas de Pagos se ven y se deslizan; Clientes activos en tarjetas */
+.rpg-cs{display:none}
+.rpg-c{display:flex;flex-direction:column;gap:6px;padding:12px;cursor:pointer;text-align:left}
+.rpg-c.off{opacity:.7}
+.rpg-ch{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rpg-ch b{font-size:16px}
+.rpg-cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.rpg-cg span{display:flex;flex-direction:column;min-width:0}
+.rpg-cg small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.rpg-cg b{font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rpg-cg i{font-style:normal;font-weight:500;font-size:11.5px}
+.rpg-cf{display:flex;justify-content:space-between;align-items:center;gap:8px}
+@media (max-width:880px){
+  .cx-tw.rpg-tw{display:block}
+  .cx-tw.rpg-tw.rpg-cli{display:none}
+  .rpg-cs{display:flex;flex-direction:column;gap:8px}
+  /* el selector Clientes · Tu negocio · Pagos ocupa todo el ancho y no se corta */
+  .cx-h .cx-v{display:flex;width:100%}
+  .cx-h .cx-v button{flex:1;padding:6px 8px}}
+@media (max-width:420px){.rpg-cg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rpg-ks button.cx-k[aria-pressed="true"]{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.rpg-ks button.cx-k::after{content:'Ver ›';font-size:11.5px;color:var(--teal-ink,var(--teal));margin-top:2px}
+#rpgL{scroll-margin-top:90px}
+.rpg-fil{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--teal-soft);font-size:14px}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

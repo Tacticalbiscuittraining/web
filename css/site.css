@@ -132,3 +132,64 @@ html[lang="en"] .btn-client.btn-coach::after { content: "Trainers"; }
 .btn-client + .btn-coach { margin-left: -16px; }
 @media (max-width: 860px) { .btn-client + .btn-coach { margin-left: -2px; } .btn-coach + .lang { margin-left: -2px; } }
 @media (max-width: 1100px) { .btn-client { display: inline-flex; align-items: center; justify-content: center; line-height: 1; } .btn-client::after { line-height: 1.2; } }
+
+/* 29 nov: cabecera del móvil sin apreturas. El logo nunca se estrecha; el idioma pasa a un botón redondo
+   con la bandera del otro idioma; en móviles muy estrechos el idioma va dentro del menú ☰ */
+.brand, .brand img { flex: none; }
+.site-nav .nav-lang { display: none; }
+@media (max-width: 560px) {
+  .site-head .wrap { gap: 8px; }
+  .site-head .btn-client + .btn-coach, .site-head .btn-coach + .lang, .site-head .btn-client + .lang { margin-left: 0; }
+  .site-head .lang { padding: 0; border: 0; }
+  .site-head .lang a[aria-current] { display: none; }
+  .site-head .lang a { width: 40px; height: 40px; min-height: 40px; padding: 0; gap: 0; font-size: 0; justify-content: center; border-radius: 50%; border: 1.5px solid var(--band-line); transition: border-color .2s, transform .2s; }
+  .site-head .lang a::before { width: 20px; height: 14px; border-radius: 3px; }
+  .site-head .lang a:active { transform: scale(.92); }
+  .site-head .btn-client { min-height: 40px; padding: 0 12px; }
+  .nav-btn { width: 40px; height: 40px; }
+}
+@media (max-width: 370px) {
+  .site-head .wrap { gap: 6px; }
+  .site-head .btn-client ~ .lang { display: none; }
+  .site-head.open .site-nav .nav-lang { display: block; }
+  .site-head .btn-client { padding: 0 10px; }
+  .site-head .btn-client::after { font-size: 12.5px; }
+  .brand img { width: 36px; height: 36px; }
+}
+
+/* 29 nov: cabecera de «Para entrenadores»: volver a la izquierda, logo con su nombre y el idioma a la derecha */
+.tr-back { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px; height: 40px; padding: 0 14px 0 9px; border-radius: 999px; border: 1.5px solid var(--band-line); color: var(--band-fg); text-decoration: none; font-size: 14px; font-weight: 600; transition: border-color .2s, background .2s, transform .2s; }
+.tr-back:hover { border-color: var(--teal); background: color-mix(in srgb, var(--teal) 16%, transparent); }
+.tr-back svg { transition: transform .2s; }
+.tr-back:hover svg { transform: translateX(-3px); }
+.tr-back:active { transform: scale(.94); }
+.tr-brand { gap: 10px; min-width: 0; }
+.tr-bt { display: grid; gap: 3px; line-height: 1; min-width: 0; }
+.tr-bt .t1 { font-family: var(--font-display); font-weight: 900; font-size: 19px; text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
+.tr-bt .t2 { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; text-transform: uppercase; letter-spacing: .14em; color: #4FD0C6; white-space: nowrap; }
+@media (max-width: 560px) { .tr-back { width: 40px; padding: 0; } .tr-back span { display: none; } .tr-bt .t1 { font-size: 17px; } .tr-bt .t2 { font-size: 9.5px; letter-spacing: .12em; } }
+@media (max-width: 340px) { .tr-bt .t2 { display: none; } }
+
+/* 29 nov: transición al pasar a «Entrenadores», a la app o a «Inicio» (js/trans.js). Solo transform y opacity */
+.tbt { position: fixed; inset: 0; z-index: 10000; pointer-events: none; overflow: hidden; }
+.tbt-d { position: absolute; width: 100px; height: 100px; margin: -50px 0 0 -50px; border-radius: 50%; transform: scale(0); will-change: transform; }
+.tbt-d.d1 { background: var(--teal); animation: tbtGrow .52s cubic-bezier(.7, 0, .25, 1) forwards; }
+.tbt-d.d2 { background: #0B1211; animation: tbtGrow .52s cubic-bezier(.7, 0, .25, 1) .08s forwards; }
+.tbt-client .tbt-d.d1, .tbt-demo .tbt-d.d1 { background: var(--coral); }
+.tbt-m { position: absolute; left: 50%; top: 50%; width: 112px; height: 112px; margin: -56px 0 0 -56px; }
+.tbt-logo { width: 112px; height: 112px; border-radius: 50%; box-shadow: 0 0 0 2px var(--teal); opacity: 0; transform: scale(.55); animation: tbtLogo .4s cubic-bezier(.2, .9, .3, 1.25) .3s forwards; }
+.tbt-w { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--teal); opacity: 0; animation: tbtWave .8s ease-out .46s; }
+.tbt-w.w2 { border-color: var(--coral); animation-delay: .58s; }
+.tbt-l { position: absolute; left: 50%; top: calc(100% + 22px); width: 80vw; margin-left: -40vw; text-align: center; font-family: var(--font-display); font-weight: 900; font-size: 22px; letter-spacing: .16em; text-transform: uppercase; color: #EAF2F0; opacity: 0; transform: scale(1.6); animation: tbtLbl .3s cubic-bezier(.2, .9, .3, 1.3) .44s forwards; }
+@keyframes tbtGrow { to { transform: scale(var(--s, 30)); } }
+@keyframes tbtLogo { to { opacity: 1; transform: none; } }
+@keyframes tbtWave { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(2.4); } }
+@keyframes tbtLbl { to { opacity: 1; transform: none; } }
+/* Llegada: la página empieza tapada con el logo en el centro y se descubre */
+html.tbt-in::before { content: attr(data-tbtl); display: flex; align-items: center; justify-content: center; padding-top: 182px; font-family: var(--font-display); font-weight: 900; font-size: 22px; letter-spacing: .16em; text-transform: uppercase; color: #EAF2F0; position: fixed; inset: 0; z-index: 10000; background: #0B1211; pointer-events: none; animation: tbtFade .5s ease .18s forwards; }
+html.tbt-in::after { content: ""; position: fixed; left: 50%; top: 50%; width: 112px; height: 112px; margin: -56px 0 0 -56px; z-index: 10001; border-radius: 50%; background: url(../img/logo-m.jpg) center / cover; box-shadow: 0 0 0 2px var(--teal); pointer-events: none; animation: tbtZoom .42s cubic-bezier(.5, 0, .75, 0) .06s forwards; }
+html.tbt-in body { animation: tbtRise .6s cubic-bezier(.2, .8, .2, 1) .16s both; }
+@keyframes tbtFade { to { opacity: 0; } }
+@keyframes tbtZoom { to { opacity: 0; transform: scale(1.7); } }
+@keyframes tbtRise { from { transform: translateY(14px); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tbt, html.tbt-in::before, html.tbt-in::after { display: none; } html.tbt-in body { animation: none; } }

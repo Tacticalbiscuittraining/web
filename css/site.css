@@ -105,7 +105,7 @@ p { margin: 0; }
   .btn-coach { display: inline-block; }
   .btn-client { font-size: 0; }
   .btn-client::after { content: "Clientes"; font-size: 14px; }
-  .btn-client.btn-coach::after { content: "Entrenadores"; }
+  .btn-client.btn-coach::after { content: "Profesionales"; }
 }
 @media (max-width: 860px) { .site-nav .nav-coach { display: none !important; } }
 @media (max-width: 560px) {
@@ -120,7 +120,7 @@ p { margin: 0; }
 }
 @media (min-width: 861px) and (max-width: 940px) { .site-nav { gap: 9px !important; } .site-nav a { font-size: 13px; } }
 html[lang="en"] .btn-client::after { content: "Clients"; }
-html[lang="en"] .btn-client.btn-coach::after { content: "Trainers"; }
+html[lang="en"] .btn-client.btn-coach::after { content: "Professionals"; }
 /* Recuadro «¿Eres entrenador?» en la página principal (25 nov) */
 .coach-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 8px 0 72px; padding: 28px 32px; border: 1px solid var(--line, rgba(127,127,127,.25)); border-radius: 20px; }
 .coach-cta h2 { font-size: clamp(24px, 3vw, 32px); margin: 6px 0 8px; }
@@ -151,7 +151,7 @@ html[lang="en"] .btn-client.btn-coach::after { content: "Trainers"; }
 @media (max-width: 370px) {
   .site-head .wrap { gap: 6px; }
   .site-head .btn-client ~ .lang { display: none; }
-  .site-head.open .site-nav .nav-lang { display: block; }
+  .site-head .site-nav .nav-lang { display: block; }
   .site-head .btn-client { padding: 0 10px; }
   .site-head .btn-client::after { font-size: 12.5px; }
   .brand img { width: 36px; height: 36px; }
@@ -193,3 +193,45 @@ html.tbt-in body { animation: tbtRise .6s cubic-bezier(.2, .8, .2, 1) .16s both;
 @keyframes tbtZoom { to { opacity: 0; transform: scale(1.7); } }
 @keyframes tbtRise { from { transform: translateY(14px); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .tbt, html.tbt-in::before, html.tbt-in::after { display: none; } html.tbt-in body { animation: none; } }
+
+/* 30 nov: cambios fluidos en toda la web (js/trans.js) */
+/* Cambio de página (idioma, legales…): fundido con la cabecera quieta; la marca del idioma se desliza de ES a EN */
+@view-transition { navigation: auto; }
+.site-head { view-transition-name: tb-head; }
+.site-head .lang a[aria-current] { view-transition-name: tb-lang; }
+::view-transition-old(root) { animation: tbVtOut .2s ease-in both; }
+::view-transition-new(root) { animation: tbVtIn .42s cubic-bezier(.2, .8, .2, 1) .04s both; }
+::view-transition-group(tb-head), ::view-transition-group(tb-lang) { animation-duration: .36s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+@keyframes tbVtOut { to { opacity: 0; transform: translateY(-8px); } }
+@keyframes tbVtIn { from { opacity: 0; transform: translateY(12px); } }
+/* Lo mismo sin View Transitions (navegadores antiguos) */
+html.tbt-out body > :not(.site-head) { opacity: 0; transform: translateY(-8px); transition: opacity .2s ease-in, transform .2s ease-in; }
+html.tbt-fade body > :not(.site-head) { animation: tbVtIn .42s cubic-bezier(.2, .8, .2, 1) both; }
+html.tbt-fade .site-head .wrap > * { animation: tbFade .3s ease both; }
+@keyframes tbFade { from { opacity: 0; } }
+/* Menú ☰: baja con fundido, sus enlaces entran escalonados y el icono gira a ✕ */
+@media (max-width: 860px) {
+  .site-head .site-nav { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; padding: 4px 20px 12px; background: var(--band); border-bottom: 1px solid var(--band-line); box-shadow: 0 24px 40px -20px #000; visibility: hidden; opacity: 0; transform: translateY(-12px); transition: opacity .2s ease, transform .3s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .3s; }
+  .site-head.open .site-nav { visibility: visible; opacity: 1; transform: none; transition: opacity .22s ease, transform .32s cubic-bezier(.2, .8, .2, 1), visibility 0s; }
+  .site-head .site-nav a { padding: 14px 0; font-size: 18px; color: var(--band-fg); border-bottom: 1px solid var(--band-line); opacity: 0; transform: translateY(-8px); transition: opacity .18s ease, transform .18s ease; }
+  .site-head .site-nav a:last-child { border-bottom: 0; }
+  .site-head.open .site-nav a { opacity: 1; transform: none; transition: opacity .3s ease, transform .36s cubic-bezier(.2, .8, .2, 1); }
+  .site-head.open .site-nav a:nth-child(2) { transition-delay: .03s; }
+  .site-head.open .site-nav a:nth-child(3) { transition-delay: .06s; }
+  .site-head.open .site-nav a:nth-child(4) { transition-delay: .09s; }
+  .site-head.open .site-nav a:nth-child(5) { transition-delay: .12s; }
+  .site-head.open .site-nav a:nth-child(6) { transition-delay: .15s; }
+  .site-head.open .site-nav a:nth-child(n+7) { transition-delay: .18s; }
+  .site-head .nav-btn { position: relative; }
+  .site-head .nav-btn svg, .site-head .nav-btn .x, .site-head.open .nav-btn .bars { display: block; position: absolute; left: 50%; top: 50%; margin: -10px 0 0 -10px; transition: opacity .2s ease, transform .3s cubic-bezier(.2, .8, .2, 1); }
+  .site-head .nav-btn .x { opacity: 0; transform: rotate(-90deg) scale(.5); }
+  .site-head.open .nav-btn .x { opacity: 1; transform: none; }
+  .site-head.open .nav-btn .bars { opacity: 0; transform: rotate(90deg) scale(.5); }
+  .site-head .nav-btn:active { transform: scale(.92); }
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  .site-head .site-nav, .site-head .site-nav a, .site-head .nav-btn svg { transition: none !important; }
+  html.tbt-out body > *, html.tbt-fade body > *, html.tbt-fade .site-head .wrap > * { transition: none; animation: none; opacity: 1; transform: none; }
+}

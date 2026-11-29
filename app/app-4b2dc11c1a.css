@@ -6618,6 +6618,9 @@ html.esp-nf .pe-day .pe-now[data-pe=meal],html.esp-nf .pe-day .pe-now[data-pe=cl
 .esp-cx{background:transparent!important;border:1px solid var(--line,rgba(255,255,255,.18))!important;border-style:solid!important}
 .esp-nt-c .esp-nh h3{font-size:18px}
 
+/* 29 nov (revisión): al dar de alta, solo las plantillas de lo que usa; y un nutricionista no ve «Mi evolución en fuerza» */
+html.esp-nt .ze-f:has(>select[data-zt-za=tr]),html.esp-nf .ze-f:has(>select[data-zt-za=die]),html.esp-nt .sx-evo{display:none!important}
+
 /* 28 nov: aviso de ejercicios nuevos de otros entrenadores (solo Robert, en el Panel) */
 .la-c h2{display:flex;align-items:center;gap:8px}
 .la-s{margin:0 0 10px;font-size:13px}

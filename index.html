@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" href="app/icons/icon-192.png">
 <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=586d37ba">
+<link rel="stylesheet" href="css/site.css?v=2f0e2e68">
 <style>
 section { padding-block: 96px 0; }
 .sec-head { display: grid; gap: 14px; max-width: 720px; margin-bottom: 40px; }
@@ -297,8 +297,8 @@ html.intro, html.intro body { overflow: hidden; }
 } catch (e) {} })();
 </script>
 
-<script>try{var t=JSON.parse(sessionStorage.getItem('tbTr')||'null');if(t&&Date.now()-t.at<6000&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){var h=document.documentElement;h.classList.add('tbt-in','tbt-'+t.k);h.setAttribute('data-tbtl',t.l||'')}}catch(e){}</script>
-<script src="js/trans.js?v=eb8d136b" defer></script>
+<script>try{var h=document.documentElement,t=JSON.parse(sessionStorage.getItem('tbTr')||'null');if(t&&Date.now()-t.at<6000&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){if(t.k==='fade')h.classList.add('tbt-fade');else{h.classList.add('tbt-in','tbt-'+t.k);h.setAttribute('data-tbtl',t.l||'')}}addEventListener('pagereveal',function(e){if(e.viewTransition&&h.classList.contains('tbt-in'))e.viewTransition.skipTransition()})}catch(e){}</script>
+<script src="js/trans.js?v=21245c9b" defer></script>
 </head>
 <body>
 <div id="intro" role="button" tabindex="0" aria-label="Saltar la animación de entrada">
@@ -339,11 +339,11 @@ html.intro, html.intro body { overflow: hidden; }
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#servicios">Servicios</a>
       <a href="#contacto">Contacto</a>
-      <a class="nav-coach" href="entrenadores.html">Acceso entrenadores</a>
+      <a class="nav-coach" href="entrenadores.html">Acceso profesionales</a>
       <a class="nav-lang" href="en/" lang="en" hreflang="en">English</a>
     </nav>
     <a class="btn-client" href="app/">Acceso clientes</a>
-    <a class="btn-client btn-coach" href="entrenadores.html">Acceso entrenadores</a>
+    <a class="btn-client btn-coach" href="entrenadores.html">Acceso profesionales</a>
     <nav class="lang" aria-label="Idioma"><a href="./" lang="es" aria-current="page">ES</a><a href="en/" lang="en" hreflang="en">EN</a></nav>
     <button class="nav-btn" id="navBtn" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Menú"><svg class="bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
@@ -613,11 +613,11 @@ html.intro, html.intro body { overflow: hidden; }
 </div>
 
 <div class="wrap">
-  <aside class="coach-cta rv" aria-label="Para entrenadores">
+  <aside class="coach-cta rv" aria-label="Para profesionales">
     <div>
-      <p class="eyebrow">Para entrenadores</p>
-      <h2>¿Eres entrenador?</h2>
-      <p>Team Biscuit también está disponible para entrenadores personales: entrenamientos, pautas de alimentación, revisiones, agenda y chat con tus clientes, con tu propia marca.</p>
+      <p class="eyebrow">Para profesionales</p>
+      <h2>¿Eres profesional del deporte o la salud?</h2>
+      <p>Team Biscuit también está disponible para entrenadores, nutricionistas, fisioterapeutas y readaptadores: entrenamientos, pautas de alimentación, revisiones, agenda y chat con tus clientes, con tu propia marca.</p>
     </div>
     <a class="btn ghost" href="entrenadores.html">Conocer Team Biscuit <span aria-hidden="true">→</span></a>
   </aside>
@@ -658,7 +658,7 @@ html.intro, html.intro body { overflow: hidden; }
     <span>© 2026 Tactical Biscuit Training</span>
     <nav aria-label="Enlaces del pie">
       <a href="app/">Acceso clientes</a>
-      <a href="entrenadores.html">Acceso entrenadores</a>
+      <a href="entrenadores.html">Acceso profesionales</a>
       <a href="aviso-legal.html">Aviso legal</a>
       <a href="privacidad.html">Privacidad</a>
       <a href="cookies.html">Cookies</a>
@@ -687,6 +687,7 @@ html.intro, html.intro body { overflow: hidden; }
   nb.addEventListener('click', function () { menu(!head.classList.contains('open')); });
   document.getElementById('siteNav').addEventListener('click', function (e) { if (e.target.closest('a')) menu(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu(false); });
+  document.addEventListener('click', function (e) { if (head.classList.contains('open') && !e.target.closest('.site-head')) menu(false); });
 })();
 </script>
 </body>

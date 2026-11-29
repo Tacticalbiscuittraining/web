@@ -393,11 +393,21 @@ button.cx-k:hover{border-color:var(--teal)}
 .cx-d i.p{background:transparent;box-shadow:inset 0 0 0 1.5px var(--teal)}
 .cx-0{padding:18px;text-align:center}
 .cx-cs{display:none}
-.cx-c{display:flex;flex-direction:column;gap:7px;padding:11px 12px;border-radius:14px;border:1px solid var(--line);background:var(--surface);cursor:pointer}
-.cx-c.on{border-color:var(--teal);background:var(--teal-soft)}
+/* 29 nov: lista compacta en el móvil (filas en un solo bloque, separadas por una línea) */
+.cx-c{display:flex;align-items:center;gap:10px;padding:9px 6px 9px 12px;min-height:58px;background:var(--surface);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cx-c+.cx-c{border-top:1px solid var(--line)}
+.cx-c:active{background:var(--surface-2)}
+.cx-c.on{background:var(--teal-soft)}
 .cx-c.off{opacity:.75}
-.cx-cr{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.cx-cm{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--muted);align-items:center}
+.cx-c>.avatar{flex:none}
+.cx-cn{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.25}
+.cx-cn b{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cx-cn small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.cx-ce{display:flex;flex-direction:column;align-items:flex-end;gap:3px;flex:none;max-width:42%}
+.cx-ce .cx-p{white-space:nowrap}
+.cx-rv{display:flex;font-size:11px;line-height:1}
+.cx-rv>*{font-size:11px!important;padding:2px 7px!important;white-space:nowrap}
+.cx-c .cx-cb{flex:none;width:30px;height:30px}
 .cx-ch h2{margin:0 0 6px}
 .cx-ch svg{display:block;width:100%;height:auto;max-height:240px}
 .cx-ch svg line{stroke:var(--line)}
@@ -413,8 +423,10 @@ button.cx-k:hover{border-color:var(--teal)}
 @media (min-width:881px){.cv>.cx-back{margin-bottom:6px}}
 @media (max-width:880px){
   .cx-tw{display:none}
-  .cx-cs{display:flex;flex-direction:column;gap:8px}
+  .cx-cs{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
   .cx-h h1{font-size:28px}
+  /* 29 nov: el título repite la barra de abajo: fuera en el móvil para ver más clientes */
+  .cx-h>div:first-child{display:none}
   .cx-ks{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cx-k{padding:8px 10px}
   .cx-k b{font-size:22px}

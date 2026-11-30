@@ -1369,6 +1369,24 @@
 ]
 },
 {
+"n": "Mix frutos rojos ultracongelado",
+"g": "fr",
+"p": 0.9,
+"c": 6.4,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (40 kcal; grosellas rojas, arándanos, fresas, moras, frambuesas y grosellas negras; bolsa 300 g; fibra no indicada)",
+"sw": true,
+"al": [
+"mix frutos rojos",
+"frutos rojos congelados",
+"frutas rojas",
+"frutos del bosque",
+"mezcla de frutos rojos",
+"berries"
+]
+},
+{
 "n": "Verdura variada",
 "g": "v",
 "p": 1.5,

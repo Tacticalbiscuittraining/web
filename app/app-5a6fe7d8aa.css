@@ -6632,6 +6632,9 @@ html.esp-nf .pe-day .pe-now[data-pe=meal],html.esp-nf .pe-day .pe-now[data-pe=cl
 
 /* 29 nov (revisión): al dar de alta, solo las plantillas de lo que usa; y un nutricionista no ve «Mi evolución en fuerza» */
 html.esp-nt .ze-f:has(>select[data-zt-za=tr]),html.esp-nf .ze-f:has(>select[data-zt-za=die]),html.esp-nt .sx-evo{display:none!important}
+/* 30 nov: 13 profesiones; en pantallas anchas, en dos columnas y con «Continuar» siempre a la vista */
+@media (min-width:760px){.esp-w{max-width:860px}.esp-w .esp-l{grid-template-columns:1fr 1fr}}
+.esp-w .actions{position:sticky;bottom:-24px;margin:16px -24px -24px;padding:12px 24px;background:var(--surface,#15181d);border-top:1px solid var(--line,rgba(127,127,127,.18))}
 
 /* 30 nov 2026 · «Tu pie» del paciente de un podólogo (src/pro-perfil-cli.js) */
 .pp-pie{padding:14px 16px}
@@ -6655,6 +6658,10 @@ html.esp-nt .ze-f:has(>select[data-zt-za=tr]),html.esp-nf .ze-f:has(>select[data
 .pp-rf2{margin:8px 0 0;display:flex;flex-direction:column;gap:2px}
 .pp-rf2 small{opacity:.7;font-weight:600}.pp-rf2 b{font-size:16px}
 .pp-rn{margin:8px 0 0;font-size:13px;opacity:.75}
+.pp-zt2{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px;font-variant-numeric:tabular-nums}
+.pp-zt2 th{text-align:left;font-size:12px;opacity:.65;padding:4px 6px}
+.pp-zt2 td{padding:7px 6px;border-top:1px solid var(--line,rgba(127,127,127,.2))}
+.pp-zt2 td:first-child{font-weight:600}
 html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (podólogo): «Tu día» no tiene nada que contar */
 
 /* 28 nov: aviso de ejercicios nuevos de otros entrenadores (solo Robert, en el Panel) */

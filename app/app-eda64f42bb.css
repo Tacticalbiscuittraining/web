@@ -878,6 +878,30 @@ img:is(.exo-ph,.tx-ph,.phs-t,.bub-img,.rn-img,.exm-img),.ch-att img,.phv-img img
 .xm-askc{display:flex;align-items:center;gap:12px;justify-content:space-between;border:1px solid var(--xm-a);border-radius:16px}
 .xm-askc p{margin:0;min-width:0}.xm-askc small{display:block;color:var(--muted)}
 .xm-dt .xm-ok{display:inline-block;margin-top:6px;font-size:13.5px}
+/* 30 nov · escala de dolor del ejercicio en una línea, como una rueda (xQWheel) */
+.xm-wh{--whc:var(--line-strong,var(--muted));display:flex;min-width:0;max-width:100%;align-items:center;gap:10px;margin-top:6px}
+.xm-wh.lg{--whc:var(--xm-g)}.xm-wh.la{--whc:var(--xm-a)}.xm-wh.lr{--whc:var(--xm-r)}
+.xm-whw{position:relative;flex:1;min-width:0;height:58px;border-radius:14px;background:linear-gradient(180deg,color-mix(in srgb,var(--fg) 7%,transparent),color-mix(in srgb,var(--fg) 2%,transparent));border:1px solid var(--line);box-shadow:inset 0 2px 8px rgba(0,0,0,.35)}
+/* aguja fija de báscula: triángulo y línea en el centro */
+.xm-whw::before{content:"";position:absolute;left:50%;top:27px;margin-left:-6px;border:6px solid transparent;border-top:8px solid var(--whc);border-bottom:0;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5));z-index:2;pointer-events:none;transition:border-top-color .15s}
+.xm-whw::after{content:"";position:absolute;left:50%;top:31px;bottom:3px;width:2px;margin-left:-1px;border-radius:2px;background:var(--whc);box-shadow:0 0 8px color-mix(in srgb,var(--whc) 60%,transparent);z-index:1;pointer-events:none;transition:background-color .15s}
+.xm-whs{display:flex;align-items:stretch;height:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%,#000 76%,transparent);mask-image:linear-gradient(90deg,transparent,#000 24%,#000 76%,transparent);outline:none;border-radius:14px}
+.xm-whs::-webkit-scrollbar{display:none}
+.xm-whs:focus-visible{box-shadow:inset 0 0 0 2px var(--teal)}
+.xm-whp{flex:0 0 calc(50% - 22px)}
+/* cada número con su regla: raya larga en el número, cortas entre medias y franja de color abajo */
+.xm-whn{--tk:color-mix(in srgb,var(--fg) 55%,transparent);--tk2:color-mix(in srgb,var(--fg) 28%,transparent);--lc:var(--muted);flex:0 0 44px;scroll-snap-align:center;text-align:center;font:700 16px/30px var(--f-display,inherit);font-variant-numeric:tabular-nums;color:var(--muted);cursor:pointer;-webkit-user-select:none;user-select:none;transition:color .15s;
+ background:linear-gradient(var(--tk),var(--tk)) 50% calc(100% - 5px)/2px 15px no-repeat,linear-gradient(var(--tk2),var(--tk2)) 0 calc(100% - 5px)/1px 9px no-repeat,linear-gradient(var(--tk2),var(--tk2)) 25% calc(100% - 5px)/1px 5px no-repeat,linear-gradient(var(--tk2),var(--tk2)) 75% calc(100% - 5px)/1px 5px no-repeat,linear-gradient(color-mix(in srgb,var(--lc) 70%,transparent),color-mix(in srgb,var(--lc) 70%,transparent)) 0 100%/100% 3px no-repeat}
+.xm-whn.lg{--lc:var(--xm-g)}.xm-whn.la{--lc:var(--xm-a)}.xm-whn.lr{--lc:var(--xm-r)}
+.xm-whn>i{display:inline-block;font-style:normal;transition:transform .15s}
+.xm-whn.on{color:var(--fg)}
+.xm-whn.on>i{transform:scale(1.3)}
+.xm-whn.lg.on{color:var(--xm-g)}.xm-whn.la.on{color:var(--xm-a)}.xm-whn.lr.on{color:var(--xm-r)}
+.xm-ex:has(>.xm-wh){grid-template-columns:minmax(0,1fr)}
+.xm-whs{min-width:0;width:100%}
+.xm-whst{margin:6px 2px 0;font-size:12px;color:var(--muted)}
+.xm-whst.ok{color:var(--whc,var(--good));font-weight:600}
+.xm-wh.lg+.xm-whst.ok{color:var(--xm-g)}.xm-wh.la+.xm-whst.ok{color:var(--xm-a)}.xm-wh.lr+.xm-whst.ok{color:var(--xm-r)}
 
 /* ---------- logros ---------- */
 /* medalla de vitrina: canto de metal, centro con anillo punteado, brillo que pasa */
@@ -3881,6 +3905,19 @@ body .td-pills .td-p.td-plus.on{color:#FF9068}
 .exo-r .ex-ord+.ex-skip{margin-top:6px}
 /* 28 nov: series por lado (izq / dcha) con peso: las píldoras no cabían y el ✓ tapaba «dcha» (visto en real a 390 px). Ahora bajan a otra línea */
 .tx-b .exo-r .setrow2.sp2.uni>.esv,.setrow2.sp2.uni>.esv{flex-wrap:wrap;row-gap:4px}
+/* 30 nov · espacio en el ejercicio abierto (captura de Robert):
+   1) «Pantalla completa» deja de ocupar una fila: botón redondo en la cabecera, junto a la flecha
+   2) «La última vez» ya sale en cada serie («antes 8×12»): el recuadro se quita y la fecha va junto a «Tu turno» */
+@media (max-width:880px){
+  body #main .tx.open:not(.nx){position:relative}
+  body #main .tx.open:not(.nx)>.tx-b>.nx-full{position:absolute;top:17px;right:12px;z-index:2;width:38px;height:38px;margin:0;padding:0;justify-content:center;gap:0;font-size:0;line-height:0;border-radius:50%}
+  body #main .tx.open:not(.nx)>.tx-b>.nx-full svg{width:15px;height:15px}
+  body #main .tx.open:not(.nx):has(>.tx-b>.nx-full)>.tx-h{padding-right:58px}
+}
+.todo-lv{display:none}
+.tx-b .exo-r:has(.sg-pv) .todo-h{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 10px}
+.tx-b .exo-r:has(.sg-pv) .todo-lv{display:inline;font-size:12.5px;color:var(--muted)}
+.tx-b .exo-r:has(.sg-pv) .prev{display:none}
 
 /* 8 nov · Controles de la derecha (e iconos de la izquierda) centrados en vertical respecto a toda la fila */
 /* Dieta: gramos y ✕ en medio de nombre + línea de kcal (si la 2ª línea es una etiqueta larga de cambio, se queda como estaba para no cortarla) */
@@ -5115,6 +5152,68 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .mu-lg i{display:inline-block;width:12px;height:12px;border-radius:3px}
 .mu-lg i.l1{background:rgba(212,175,55,.38)}.mu-lg i.l2{background:rgba(212,175,55,.7)}.mu-lg i.l3{background:#E5BE3F;margin-right:3px}
 .mu-lg i.lo{border:2px dashed var(--xm-a);margin-right:3px}
+
+/* 30 nov 2026 · músculos de cada ejercicio (src/musculos-ex.js) */
+:root body svg.xm-fig.mxe-fig{--xm-mus:color-mix(in srgb,var(--fg) 15%,transparent);--xm-head:color-mix(in srgb,var(--fg) 10%,transparent);--xm-hair:color-mix(in srgb,var(--fg) 20%,transparent);--mx-p:var(--teal,#2FB3A3);--mx-s:color-mix(in srgb,var(--teal,#2FB3A3) 45%,transparent)}
+.mxe-z{fill:var(--xm-mus);stroke:transparent;stroke-width:3;stroke-linejoin:round}
+.mxe-z.s{fill:var(--mx-s)}
+.mxe-z.p{fill:var(--mx-p)}
+.mxe-lib .mxe-z.p,.mxe-cli .mxe-z.p{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--teal,#2FB3A3) 50%,transparent))}
+.mxe{margin:10px 0 0;padding:12px 12px 12px;border-radius:16px;background:color-mix(in srgb,var(--fg) 4%,transparent);border:.5px solid color-mix(in srgb,var(--fg) 10%,transparent)}
+.mxe-t{margin:0 0 6px;font:700 11.5px/1 var(--f-display,inherit);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-ink,var(--teal))}
+.mxe-b{display:flex;align-items:center;gap:12px}
+.mxe-pair{flex:none;display:flex;gap:6px}
+.mxe-pair figure{margin:0;display:grid;justify-items:center;gap:3px;width:70px}
+.mxe-pair figcaption{font:600 9.5px/1 var(--f-display,inherit);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mxe-lg{display:grid;gap:8px;min-width:0}
+.mxe-r{display:flex;gap:8px;align-items:flex-start}
+.mxe-sw{flex:none;width:11px;height:11px;border-radius:3px;margin-top:2px}
+.mxe-sw.p{background:var(--teal,#2FB3A3);box-shadow:0 0 8px color-mix(in srgb,var(--teal,#2FB3A3) 55%,transparent)}
+.mxe-sw.s{background:color-mix(in srgb,var(--teal,#2FB3A3) 38%,transparent);border:1px solid color-mix(in srgb,var(--teal,#2FB3A3) 60%,transparent)}
+.mxe-r b{display:block;margin:0 0 4px;font:700 10.5px/1 var(--f-display,inherit);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mxe-ch{display:flex;flex-wrap:wrap;gap:4px}
+.mxe-ch i{font-style:normal;padding:3px 8px;border-radius:999px;font-size:12.5px;line-height:1.3}
+.mxe-ch.p i{background:color-mix(in srgb,var(--teal,#2FB3A3) 18%,transparent);border:1px solid color-mix(in srgb,var(--teal,#2FB3A3) 50%,transparent);color:var(--fg)}
+.mxe-ch.s i{border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);color:var(--muted)}
+/* en la ficha de la biblioteca: algo más grande */
+.mxe.mxe-lib{margin:0 0 14px}
+.mxe.mxe-lib .mxe-pair figure{width:70px}
+@media (min-width:700px){.mxe.mxe-lib .mxe-pair figure{width:96px}}
+@media (max-width:360px){.mxe-b{flex-direction:column;align-items:stretch}.mxe-pair{justify-content:center}}
+/* las pastillas de texto (Todos, En mis planes) no se estiran a la altura de las de músculo */
+.lib-chips:has(.mxc){align-items:center}
+/* filtros de la biblioteca con su músculo dibujado (como los iconos de las apps de ejercicios) */
+.lib-chips .lchip.mxc{display:inline-grid;justify-items:center;gap:4px;padding:6px 8px 7px;border-radius:16px;min-width:66px;font-size:12px}
+.lchip.mxc .mxc-i{display:grid;place-items:center;width:50px;height:46px}
+.lchip.mxc .mxc-i svg{width:100%;height:100%}
+.lchip.mxc[aria-pressed="true"]{background:color-mix(in srgb,var(--teal,#2FB3A3) 16%,var(--surface));color:var(--fg);border-color:var(--teal,#2FB3A3);box-shadow:0 0 0 1px color-mix(in srgb,var(--teal,#2FB3A3) 40%,transparent)}
+.lr-b .mxc-i{flex:none;display:grid;place-items:center;width:22px;height:22px;margin-right:-2px;order:-1}
+.lr-b .mxc-i svg{width:100%;height:100%}
+.lr-b:has(.mxc-i){justify-content:flex-start}.lr-b:has(.mxc-i) b{margin-left:auto}
+/* dentro del ejercicio del cliente: ocupa todo el ancho bajo la foto y la técnica */
+.exo-l>.mxe{grid-column:1/-1;margin:6px 0 0}
+.tx-b .exo-l>.mxe{grid-row:auto}
+/* versión compacta del cliente: una línea que se abre */
+.mxe-cmp{grid-column:1/-1;margin:2px 0 0;border-radius:14px;background:color-mix(in srgb,var(--fg) 4%,transparent);border:.5px solid color-mix(in srgb,var(--fg) 10%,transparent);overflow:hidden}
+.mxe-cmp>summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:48px;padding:5px 12px 5px 8px;cursor:pointer;-webkit-user-select:none;user-select:none}
+.mxe-cmp>summary::-webkit-details-marker{display:none}
+.mxe-cmp>summary:active{background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.mxe-mini{flex:none;display:flex;gap:1px}
+.mxe-mini svg{width:21px;height:38px}
+.mxe-sm{flex:1;min-width:0;display:flex;align-items:baseline;gap:7px;font-size:13.5px;line-height:1.3}
+.mxe-sm b{flex:none;font:700 10.5px/1 var(--f-display,inherit);letter-spacing:.14em;text-transform:uppercase;color:var(--teal-ink,var(--teal))}
+.mxe-sm>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--fg)}
+.mxe-sm small{flex:none;font-size:12px;color:var(--muted)}
+.mxe-chev{flex:none;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.mxe-cmp[open]>summary .mxe-chev{transform:rotate(-135deg) translate(-2px,0)}
+.mxe-cmp[open]>summary .mxe-mini{opacity:0;transition:opacity .15s}
+.mxe-cmp>.mxe{margin:0;padding-top:0;border:0;background:none;border-radius:0}
+.mxe-cmp>.mxe>.mxe-t{display:none}
+.mxe-cmp[open]>.mxe{animation:mxe-in .22s ease-out}
+@keyframes mxe-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+/* ejercicio sin técnica: la línea va al lado de la foto (no deja un hueco vacío); al abrirla, a todo el ancho */
+.tx-b .exo-l:not(:has(.tech))>.mxe-cmp:not([open]){grid-column:2;grid-row:1;align-self:center;margin:0}
+.tx-b .exo-l:not(:has(.tech))>.mxe-cmp:not([open]) .mxe-sm b{display:none}
 
 /* 17 nov 2026 · discos por lado y calentamiento en la hoja de la serie (src/discos.js) */
 .dk{display:grid;gap:6px;margin:0;padding:8px 12px;border-radius:14px;background:color-mix(in srgb,var(--fg) 6%,transparent);font-size:13px;color:var(--muted)}
@@ -6834,6 +6933,204 @@ html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (pod
 .rpg-ks button.cx-k::after{content:'Ver ›';font-size:11.5px;color:var(--teal-ink,var(--teal));margin-top:2px}
 #rpgL{scroll-margin-top:90px}
 .rpg-fil{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--teal-soft);font-size:14px}
+
+/* 30 nov · series y cuadros del Entreno con acabado profesional (tabla Serie · Anterior · Hoy · Hecha) */
+/* «Tu turno»: la única tarjeta elevada; el resto, planos */
+#main .tx-b .exo-r.todo{--sp-ac:#EE8A5C;border:1px solid color-mix(in srgb,var(--fg) 11%,transparent)!important;border-left:1px solid color-mix(in srgb,var(--fg) 11%,transparent)!important;border-radius:18px!important;padding:12px 12px 12px!important;gap:0!important;background:linear-gradient(180deg,color-mix(in srgb,var(--fg) 7%,transparent),color-mix(in srgb,var(--fg) 3%,transparent))!important;box-shadow:0 14px 32px -20px rgba(0,0,0,.8),inset 0 1px 0 color-mix(in srgb,var(--fg) 8%,transparent)!important;position:relative}
+#main .tx-b .exo-r.todo::before{content:"";position:absolute;left:18px;right:18px;top:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--sp-ac),transparent);opacity:.9}
+#main .tx-b .exo-r.todo>*+*{margin-top:8px}
+#main .tx-b .exo-r.todo>.setrow2.sp2,#main .tx-b .exo-r.todo>.set-hd+.setrow2.sp2{margin-top:0!important}
+#main .tx-b .rx{border:0!important;background:color-mix(in srgb,var(--fg) 4%,transparent)!important;border-radius:16px!important}
+#main .tx-b .rx .rx-h,#main .tx-b .rx .rx-m,#main .tx-b .rx .rx-why{border-color:color-mix(in srgb,var(--fg) 7%,transparent)!important}
+/* cabecera de la tabla */
+.exo-r .set-hd{display:none}
+#main .tx-b .exo-r.todo:has(>.setrow2.sp2):not(:has(>.setrow2.uni))>.set-hd{display:grid;grid-template-columns:28px minmax(0,1fr) 136px 40px;gap:0 10px;padding:6px 6px 7px;margin-top:10px;border-bottom:1px solid color-mix(in srgb,var(--fg) 10%,transparent);font:700 9.5px/1.2 var(--f-body,inherit);letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--fg) 45%,transparent)}
+.exo-r .set-hd>span:nth-child(3),.exo-r .set-hd>span:nth-child(4){text-align:center}
+/* filas */
+#main .tx-b .exo-r.todo>.setrow2.sp2{grid-template-columns:28px minmax(0,1fr) 136px 40px!important;grid-template-rows:auto auto!important;gap:0 10px!important;padding:9px 6px!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;border-bottom:1px solid color-mix(in srgb,var(--fg) 6%,transparent)!important;opacity:1;position:relative;transition:background-color .2s,opacity .2s}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sn{display:grid!important;grid-column:1;grid-row:1/3;align-self:center;place-items:center;width:26px;height:26px;margin:0;padding:0;border:0;border-radius:8px;background:color-mix(in srgb,var(--fg) 8%,transparent);color:color-mix(in srgb,var(--fg) 75%,transparent);font:700 13px/1 var(--f-display,inherit);font-variant-numeric:tabular-nums}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{grid-column:2!important;grid-row:1/3!important;align-self:center;font-size:13px!important;color:var(--muted)}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small{font-size:0!important;letter-spacing:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small::after{content:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small .sg-pv i{font:500 13.5px var(--f-body,inherit);font-style:normal;font-variant-numeric:tabular-nums;color:color-mix(in srgb,var(--fg) 55%,transparent)}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.sg-pv))>.sgoal small::before{content:"—";font-size:13px;color:color-mix(in srgb,var(--fg) 30%,transparent)}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{grid-column:3!important;grid-row:1/3!important;justify-self:center;gap:4px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sok{grid-column:4!important;grid-row:1/3!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .sok input{width:34px!important;height:34px!important}
+/* casillas de kilos y reps: número grande, unidad pequeña debajo */
+#main .tx-b .exo-r.todo .esp{flex-direction:column;align-items:center;justify-content:center;gap:1px;width:60px;height:44px;padding:0;border:1px solid color-mix(in srgb,var(--fg) 9%,transparent)!important;border-radius:11px;background:color-mix(in srgb,var(--fg) 7%,transparent)!important;box-shadow:inset 0 1px 0 color-mix(in srgb,var(--fg) 6%,transparent),0 1px 2px rgba(0,0,0,.25)}
+#main .tx-b .exo-r.todo .esp b{font:700 18px/1 var(--f-display,inherit);font-variant-numeric:tabular-nums;color:var(--fg)!important}
+#main .tx-b .exo-r.todo .esp small{font:700 8.5px/1 var(--f-body,inherit);letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--c) 85%,#fff)!important}
+#main .tx-b .exo-r.todo .esx{font-size:12px;color:color-mix(in srgb,var(--fg) 35%,transparent)}
+/* la que toca ahora */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *){background:linear-gradient(90deg,color-mix(in srgb,var(--sp-ac) 14%,transparent),color-mix(in srgb,var(--sp-ac) 4%,transparent))!important;border-radius:12px!important;border-bottom-color:transparent!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--sp-ac)}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.sn{background:var(--sp-ac);color:#1b120c}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp{border-color:color-mix(in srgb,var(--sp-ac) 45%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .sok input{border-color:var(--sp-ac)!important}
+/* las que faltan, algo más apagadas */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)) ~ .setrow2.sp2:not(:has(.setok:checked)) .esp b{color:color-mix(in srgb,var(--fg) 70%,transparent)!important}
+/* hechas */
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked){background:transparent!important;box-shadow:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sn{background:color-mix(in srgb,var(--good) 22%,transparent);color:var(--good)}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp{background:color-mix(in srgb,var(--good) 12%,transparent)!important;border-color:color-mix(in srgb,var(--good) 35%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp b{color:var(--fg)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp small{color:var(--good)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sgoal::before{content:none!important}
+/* resto de la tarjeta */
+#main .tx-b .exo-r.todo>.btn.add-set{border-style:dashed;background:transparent}
+@media (max-width:360px){#main .tx-b .exo-r.todo>.setrow2.sp2,#main .tx-b .exo-r.todo:has(>.setrow2.sp2)>.set-hd{grid-template-columns:24px minmax(0,1fr) 124px 36px!important;gap:0 6px!important}#main .tx-b .exo-r.todo .esp{width:54px}}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sgoal small{display:inline!important}
+/* 30 nov 23:20 · centrado y números de otra forma: «Hoy» en una sola cápsula partida (kilos | reps), serie en círculo */
+#main .tx-b .exo-r.todo:has(>.setrow2.sp2):not(:has(>.setrow2.uni))>.set-hd,#main .tx-b .exo-r.todo>.setrow2.sp2{grid-template-columns:28px minmax(0,1fr) 140px 44px!important}
+.exo-r .set-hd>span{text-align:center}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{justify-content:center;text-align:center}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sok{justify-self:center}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sn{border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--fg) 25%,transparent)}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{width:140px;height:46px;justify-content:center;gap:0!important;border-radius:13px;border:1px solid color-mix(in srgb,var(--fg) 10%,transparent);background:color-mix(in srgb,var(--fg) 6%,transparent);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--fg) 6%,transparent),0 2px 6px -3px rgba(0,0,0,.5);overflow:hidden}
+#main .tx-b .exo-r.todo .esp{flex:1 1 0;flex-direction:row;align-items:baseline;justify-content:center;gap:3px;width:auto;height:auto;padding:0;border:0!important;border-radius:0;background:none!important;box-shadow:none}
+#main .tx-b .exo-r.todo .esp b{font-size:20px}
+#main .tx-b .exo-r.todo .esp small{font-size:10px;letter-spacing:.04em;text-transform:lowercase}
+#main .tx-b .exo-r.todo .esx{flex:none;width:1px;height:26px;background:color-mix(in srgb,var(--fg) 14%,transparent);font-size:0;color:transparent}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.sn{box-shadow:none}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.esv{border-color:color-mix(in srgb,var(--sp-ac) 55%,transparent);background:color-mix(in srgb,var(--sp-ac) 9%,transparent)}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sn{box-shadow:none}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.esv{border-color:color-mix(in srgb,var(--good) 40%,transparent);background:color-mix(in srgb,var(--good) 12%,transparent)}
+@media (max-width:360px){#main .tx-b .exo-r.todo>.setrow2.sp2,#main .tx-b .exo-r.todo:has(>.setrow2.sp2)>.set-hd{grid-template-columns:24px minmax(0,1fr) 126px 38px!important}#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{width:126px}#main .tx-b .exo-r.todo .esp b{font-size:18px}}
+/* deslizar la casilla para subir/bajar (series-gesto.js) */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{touch-action:pan-y}
+#main .tx-b .exo-r.todo .esp{position:relative;transition:background-color .15s}
+#main .tx-b .exo-r.todo .esp b{display:inline-block}
+#main .tx-b .exo-r.todo .esp::before,#main .tx-b .exo-r.todo .esp::after{position:absolute;top:50%;margin-top:-7px;font:600 11px/14px var(--f-body,inherit);color:color-mix(in srgb,var(--fg) 30%,transparent);pointer-events:none;transition:opacity .15s,transform .15s}
+#main .tx-b .exo-r.todo .esp::before{content:"‹";left:5px}
+#main .tx-b .exo-r.todo .esp::after{content:"›";right:5px}
+#main .tx-b .exo-r.todo .esp.sg-drag{background:color-mix(in srgb,var(--c) 22%,transparent)!important}
+#main .tx-b .exo-r.todo .esp.sg-drag::before{transform:translateX(-2px);color:var(--c)}
+#main .tx-b .exo-r.todo .esp.sg-drag::after{transform:translateX(2px);color:var(--c)}
+#main .tx-b .exo-r.todo .esp b.sg-up{animation:sgUp .14s ease-out}
+#main .tx-b .exo-r.todo .esp b.sg-dn{animation:sgDn .14s ease-out}
+@keyframes sgUp{from{transform:translateX(-45%);opacity:.2}to{transform:none;opacity:1}}
+@keyframes sgDn{from{transform:translateX(45%);opacity:.2}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){#main .tx-b .exo-r.todo .esp b.sg-up,#main .tx-b .exo-r.todo .esp b.sg-dn{animation:none}}
+
+/* 30 nov 23:50 · Robert eligió el estilo B «Línea de progreso» */
+#main .tx-b .exo-r.todo>.set-hd{display:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2{grid-template-columns:34px minmax(0,1fr) 44px!important;grid-template-rows:auto auto!important;border-bottom:0!important;padding:6px 6px 10px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sn{grid-row:1/3!important;width:22px!important;height:22px!important;font-size:11px!important;border-radius:50%!important;background:#141a19!important;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--fg) 25%,transparent)!important;z-index:1}
+#main .tx-b .exo-r.todo>.setrow2.sp2::after{content:"";position:absolute;left:16px;top:0;bottom:0;width:2px;background:color-mix(in srgb,var(--fg) 12%,transparent)}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)::after{background:var(--good)}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{grid-column:2!important;grid-row:1!important;justify-self:start!important;width:auto!important;height:auto!important;background:none!important;border:0!important;box-shadow:none!important;gap:14px!important}
+#main .tx-b .exo-r.todo .esp{flex:none!important}
+#main .tx-b .exo-r.todo .esp::before,#main .tx-b .exo-r.todo .esp::after{display:none}
+#main .tx-b .exo-r.todo .esp b{font-size:30px!important;font-weight:800!important;letter-spacing:-.02em}
+#main .tx-b .exo-r.todo .esp small{font-size:12px!important;font-weight:700!important;text-transform:lowercase!important}
+#main .tx-b .exo-r.todo .esx{width:auto!important;height:auto!important;background:none!important;font-size:18px!important;color:color-mix(in srgb,var(--fg) 30%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{grid-column:2!important;grid-row:2!important;justify-content:flex-start!important;text-align:left!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small{font-size:11px!important;letter-spacing:.12em!important;text-transform:uppercase}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small .sg-pv i{font-size:11px!important;letter-spacing:.06em}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sok{grid-column:3!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *){background:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)::before{display:none}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.sn{background:var(--sp-ac)!important;box-shadow:0 0 0 5px color-mix(in srgb,var(--sp-ac) 25%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp b{color:var(--fg)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp.mkg b{color:#7FE0CF!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp.mrp b{color:#F2A46B!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)) ~ .setrow2.sp2:not(:has(.setok:checked)) .esp b{font-size:22px!important;color:color-mix(in srgb,var(--fg) 55%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp b{font-size:22px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sn{background:var(--good)!important;color:#06221a!important;box-shadow:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.esv{background:none!important}
+/* sin fondo de color detrás de las cifras en las series hechas (ordenar.css lo ponía) */
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp,#main .tx-b .exo-r.todo>.setrow2.sp2 .esp{background:none!important;border:0!important;box-shadow:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp b{color:var(--fg)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp small{color:var(--good)!important}
+#main .tx-b .exo-r.todo .esp.sg-drag{background:color-mix(in srgb,var(--c) 16%,transparent)!important;border-radius:10px}
+@media (max-width:360px){#main .tx-b .exo-r.todo>.setrow2.sp2{grid-template-columns:30px minmax(0,1fr) 40px!important}#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp b{font-size:26px!important}}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{overflow:visible!important}#main .tx-b .exo-r.todo .esp small{padding-right:1px}
+/* pista de deslizar en la serie que toca (en B las demás no la llevan) */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::before,#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::after{display:block!important;font-size:15px!important;color:color-mix(in srgb,var(--c) 75%,transparent)!important;margin-top:-9px}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp{padding:0 13px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::before{left:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::after{right:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.esv{gap:6px!important;margin-left:-13px}
+/* 1 dic 00:00 · Robert: aprovechar el hueco hasta el ✓ y que se note hecha / actual / siguiente */
+#main .tx-b .exo-r.todo>.setrow2.sp2{--X:0;grid-template-columns:34px minmax(0,1fr) 46px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{display:grid!important;grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr);align-items:baseline;justify-self:stretch!important;width:100%!important;margin-left:0!important;gap:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv .esp{justify-self:center}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv .esx{justify-self:center}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{justify-content:center!important;text-align:center!important}
+/* HECHAS: fila baja y en verde, con «✓ Hecha» */
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked){padding:3px 6px 5px!important;opacity:.85}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp b{font-size:19px!important;color:color-mix(in srgb,var(--fg) 80%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esp small,#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .esx{color:color-mix(in srgb,var(--good) 80%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sgoal::before{content:"✓ Hecha · "!important;display:inline!important;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--good);margin-right:4px}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked) .sok input{width:30px!important;height:30px!important}
+/* ACTUAL: marco fino de su color, cifras grandes y etiqueta «Ahora» */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *){padding:14px 8px 12px!important;margin:6px 0!important;border-radius:16px!important;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--sp-ac) 55%,transparent),0 12px 26px -16px color-mix(in srgb,var(--sp-ac) 60%,transparent)!important;background:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp b{font-size:38px!important;line-height:1!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp small{font-size:14px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.sgoal::before{content:"Ahora";display:inline-block;margin-right:6px;padding:2px 8px;border-radius:99px;background:var(--sp-ac);color:#1b120c;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .sok input{width:42px!important;height:42px!important;border-width:2.5px!important}
+/* SIGUIENTE: tamaño normal, etiqueta «Siguiente» */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)+.setrow2.sp2 .esp b{font-size:24px!important;color:color-mix(in srgb,var(--fg) 75%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)+.setrow2.sp2>.sgoal::before{content:"Siguiente";display:inline-block;margin-right:6px;padding:1px 7px;border-radius:99px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 35%,transparent);color:color-mix(in srgb,var(--fg) 75%,transparent);font-size:9.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+/* LAS DEMÁS: pequeñas y apagadas */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)+.setrow2.sp2~.setrow2.sp2:not(:has(.setok:checked)){opacity:.5;padding:4px 6px 6px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)+.setrow2.sp2~.setrow2.sp2:not(:has(.setok:checked)) .esp b{font-size:19px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)+.setrow2.sp2~.setrow2.sp2:not(:has(.setok:checked)) .sok input{width:30px!important;height:30px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{flex-wrap:nowrap!important;white-space:nowrap;align-items:center!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal::before{letter-spacing:.06em!important;margin-right:5px!important}#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small{letter-spacing:.08em!important}
+/* 1 dic 00:15 · la línea «a nuestro estilo»: centrada en todos los círculos, recorrido hecho en degradado verde azulado,
+   lo que falta como ruta de puntos y la serie actual con anillo de atardecer */
+#main .tx-b .exo-r.todo>.setrow2.sp2{--lx:23px;padding-left:6px!important;padding-right:6px!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sn{justify-self:center!important;align-self:center!important;margin:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2::after{left:calc(var(--lx) - 1px)!important;width:2px!important;top:0!important;bottom:0!important;border-radius:2px;
+ background:radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)::after{background:linear-gradient(180deg,#2FB3A3,#4CC980)!important;box-shadow:0 0 8px rgba(76,201,128,.45)}
+/* la actual: llega en color hasta su círculo y sigue en puntos; se alarga hasta las filas vecinas para que no se corte */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)::after{display:block!important;top:-6px!important;bottom:-6px!important;
+ background:linear-gradient(180deg,#4CC980,#FF8A6B) 0 0/2px 50% no-repeat,radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:first-of-type:not(:has(.setok:checked))::after{background:radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.sn{width:28px!important;height:28px!important;font-size:13px!important;color:#2a1208!important;
+ background:linear-gradient(135deg,#FFC9AA,#FF8A6B)!important;box-shadow:0 0 0 3px #161c1b,0 0 0 5px rgba(255,138,107,.55),0 0 16px rgba(255,138,107,.55)!important;position:relative}
+/* círculos: hechos con ✓ verde, pendientes en hueco con su número */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sn{position:relative;z-index:1}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sn{background:linear-gradient(135deg,#7FE0CF,#4CC980)!important;color:#06221a!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked))>.sn{background:#161c1b!important}
+/* marco de la actual sin cortar la línea */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *){padding-left:6px!important;padding-right:6px!important}
+/* 1 dic · interacciones (solo transform y opacity; sin retardo al tocar) */
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp,#main .tx-b .exo-r.todo>.setrow2.sp2 .sok input{transition:transform .08s ease-out}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp:active{transform:scale(.94)}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .sok input:active{transform:scale(.88)}
+/* al marcar: la línea se rellena de arriba abajo, el círculo y el ✓ hacen pop */
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just::after{transform-origin:50% 0;animation:spFill .45s cubic-bezier(.2,.8,.2,1)}
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just>.sn{animation:spPop .5s cubic-bezier(.3,1.6,.5,1)}
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just .sok input{animation:spPop .45s cubic-bezier(.3,1.6,.5,1)}
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just .esp b{animation:spGlow .6s ease-out}
+/* la siguiente entra como «Ahora» */
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-arrive{animation:spIn .45s cubic-bezier(.2,.8,.2,1)}
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-arrive>.sn{animation:spPop .5s cubic-bezier(.3,1.6,.5,1) .1s both}
+/* la actual respira suave: anillo que se enciende y apaga */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.sn::after{content:"";position:absolute;inset:-7px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,138,107,.6);animation:spBreath 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes spFill{from{transform:scaleY(0)}to{transform:none}}
+@keyframes spPop{0%{transform:scale(.6)}60%{transform:scale(1.15)}100%{transform:none}}
+@keyframes spGlow{0%{opacity:.4}100%{opacity:1}}
+@keyframes spIn{from{opacity:.3;transform:scale(.97)}to{opacity:1;transform:none}}
+@keyframes spBreath{0%,100%{opacity:0;transform:scale(.85)}50%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just::after,#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just>.sn,#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just .sok input,#main .tx-b .exo-r.todo>.setrow2.sp2.sp-just .esp b,#main .tx-b .exo-r.todo>.setrow2.sp2.sp-arrive,#main .tx-b .exo-r.todo>.setrow2.sp2.sp-arrive>.sn,#main .tx-b .exo-r.todo>.setrow2.sp2>.sn::after{animation:none!important}}
+/* lo pautado (cuando cambias kilos o reps) va en su propia línea pequeña, sin cortar «Serie N · antes» */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{flex-wrap:wrap!important;row-gap:1px}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal small{overflow:visible;text-overflow:clip}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal .sg-r{flex-basis:100%;text-align:center;font-size:11px;color:var(--muted)}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal .sg-r::before{content:"Pautado: "}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal .sg-r b{font-weight:600;color:color-mix(in srgb,var(--fg) 70%,transparent)}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal .sg-ob{display:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) ~ .setrow2.sp2>.sgoal .sg-r,#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked)>.sgoal .sg-r{display:none!important}
+/* la primera serie no tiene línea por encima */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(.setrow2.sp2 ~ .setrow2.sp2)::after{top:50%!important;background:radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(.setrow2.sp2 ~ .setrow2.sp2):has(.setok:checked)::after{background:linear-gradient(180deg,#2FB3A3,#4CC980)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(.setrow2.sp2 ~ .setrow2.sp2):not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)::after{top:50%!important;background:radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

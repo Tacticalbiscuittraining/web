@@ -8385,6 +8385,7 @@ textarea.iv-in{min-height:2.6em}
 .iv-sgi{display:block;max-width:100%;height:110px;object-fit:contain;margin:0 auto}
 .iv-sgx{position:absolute;right:8px;bottom:4px;font-size:11px}
 .iv-warn.on{font-weight:700;font-style:normal;background:#FDECEA;border-left:3px solid #C0392B;padding:6px 10px}
+.iv-hint{font-style:normal;background:#EAF4F2;border-left:3px solid #2A9D8F;padding:6px 10px;color:#1B2A4A}
 .iv-old{display:inline-block;margin-top:4px;font-size:11.5px;color:#1B4F8A;background:#F0FAF8;border-radius:4px;padding:1px 6px}
 .iv-res{margin:0 0 14px}
 .iv-res .ps-t{margin-bottom:8px}

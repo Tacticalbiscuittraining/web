@@ -7307,6 +7307,14 @@ html[data-spv]::view-transition-new(spadj){animation:spAdjIn .38s cubic-bezier(.
 /* 1 dic: el temporizador entra/sale con src/suave.js (muelle suave); sin la entrada corta de antes */
 .rt2 .rt-sh{animation:none}
 .sv-gh{pointer-events:none!important}
+/* 1 dic (Robert: «las pestañas que salgan no sean del todo opacas, se ve todo muy cerrado»):
+   hojas que suben desde abajo y ventanas en cristal de verdad: se intuye lo de detrás, desenfocado para que se lea bien */
+html body .esh-p,html body .wsheet,html body .c2-sh,html body .cal-shc{
+  background:linear-gradient(180deg,color-mix(in srgb,#fff 8%,transparent),transparent 45%),color-mix(in srgb,var(--surface) 46%,transparent);
+  -webkit-backdrop-filter:blur(12px) saturate(190%);backdrop-filter:blur(12px) saturate(190%)}
+html body .wsheet.exn-s{background:linear-gradient(180deg,color-mix(in srgb,#fff 7%,transparent),transparent 40%),color-mix(in srgb,var(--surface) 58%,transparent)}
+html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradient(180deg,color-mix(in srgb,#fff 8%,transparent),transparent 45%),color-mix(in srgb,var(--surface) 58%,transparent)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){html body .esh-p,html body .wsheet,html body .c2-sh,html body .cal-shc,html body .pm-box,html body .impbox-c,html body .wz-card{background:var(--surface)}}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

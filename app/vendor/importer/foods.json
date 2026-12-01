@@ -451,6 +451,66 @@
 ]
 },
 {
+"n": "Huevos S",
+"g": "p",
+"p": 12.6,
+"c": 0.7,
+"f": 9.5,
+"fib": 0.0,
+"src": "USDA: Egg, whole, raw, fresh",
+"sw": true,
+"al": [
+"huevo s",
+"huevos s",
+"huevo pequeño",
+"huevos pequeños"
+],
+"ud": [
+45,
+"huevo S"
+]
+},
+{
+"n": "Huevos L",
+"g": "p",
+"p": 12.6,
+"c": 0.7,
+"f": 9.5,
+"fib": 0.0,
+"src": "USDA: Egg, whole, raw, fresh",
+"sw": true,
+"al": [
+"huevo l",
+"huevos l",
+"huevo grande",
+"huevos grandes"
+],
+"ud": [
+62,
+"huevo L"
+]
+},
+{
+"n": "Huevos XL",
+"g": "p",
+"p": 12.6,
+"c": 0.7,
+"f": 9.5,
+"fib": 0.0,
+"src": "USDA: Egg, whole, raw, fresh",
+"sw": true,
+"al": [
+"huevo xl",
+"huevos xl",
+"huevo muy grande",
+"huevos super grandes"
+],
+"ud": [
+70,
+"huevo XL"
+]
+},
+{
 "n": "Claras de huevo",
 "g": "p",
 "p": 10.9,

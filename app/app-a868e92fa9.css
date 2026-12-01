@@ -5185,10 +5185,10 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 /* filtros de la biblioteca con su músculo dibujado (como los iconos de las apps de ejercicios) */
 .lib-chips .lchip.mxc{display:inline-grid;justify-items:center;gap:4px;padding:6px 8px 7px;border-radius:16px;min-width:66px;font-size:12px}
 .lchip.mxc .mxc-i{display:grid;place-items:center;width:50px;height:46px}
-.lchip.mxc .mxc-i svg{width:100%;height:100%}
+.lchip.mxc .mxc-i svg,.lchip.mxc .mxc-i img{object-fit:contain;width:100%;height:100%}
 .lchip.mxc[aria-pressed="true"]{background:color-mix(in srgb,var(--teal,#2FB3A3) 16%,var(--surface));color:var(--fg);border-color:var(--teal,#2FB3A3);box-shadow:0 0 0 1px color-mix(in srgb,var(--teal,#2FB3A3) 40%,transparent)}
 .lr-b .mxc-i{flex:none;display:grid;place-items:center;width:22px;height:22px;margin-right:-2px;order:-1}
-.lr-b .mxc-i svg{width:100%;height:100%}
+.lr-b .mxc-i svg,.lr-b .mxc-i img{object-fit:contain;width:100%;height:100%}
 .lr-b:has(.mxc-i){justify-content:flex-start}.lr-b:has(.mxc-i) b{margin-left:auto}
 /* dentro del ejercicio del cliente: ocupa todo el ancho bajo la foto y la técnica */
 .exo-l>.mxe{grid-column:1/-1;margin:6px 0 0}
@@ -5199,7 +5199,7 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .mxe-cmp>summary::-webkit-details-marker{display:none}
 .mxe-cmp>summary:active{background:color-mix(in srgb,var(--fg) 6%,transparent)}
 .mxe-mini{flex:none;display:flex;gap:1px}
-.mxe-mini svg{width:21px;height:38px}
+.mxe-mini svg,.mxe-mini img.mxe-img{object-fit:contain;width:21px;height:38px}
 .mxe-sm{flex:1;min-width:0;display:flex;align-items:baseline;gap:7px;font-size:13.5px;line-height:1.3}
 .mxe-sm b{flex:none;font:700 10.5px/1 var(--f-display,inherit);letter-spacing:.14em;text-transform:uppercase;color:var(--teal-ink,var(--teal))}
 .mxe-sm>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--fg)}
@@ -5214,6 +5214,12 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 /* ejercicio sin técnica: la línea va al lado de la foto (no deja un hueco vacío); al abrirla, a todo el ancho */
 .tx-b .exo-l:not(:has(.tech))>.mxe-cmp:not([open]){grid-column:2;grid-row:1;align-self:center;margin:0}
 .tx-b .exo-l:not(:has(.tech))>.mxe-cmp:not([open]) .mxe-sm b{display:none}
+/* 1 dic: figuras como imagen (mxImg) */
+img.mxe-img{display:block;width:100%;height:auto;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;pointer-events:none}
+/* 1 dic: el mapa entra suave al abrir (solo opacity/transform) */
+details.mxe-cmp[open]>.mxe{animation:mxeIn .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes mxeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){details.mxe-cmp[open]>.mxe{animation:none}}
 
 /* 17 nov 2026 · discos por lado y calentamiento en la hoja de la serie (src/discos.js) */
 .dk{display:grid;gap:6px;margin:0;padding:8px 12px;border-radius:14px;background:color-mix(in srgb,var(--fg) 6%,transparent);font-size:13px;color:var(--muted)}

@@ -7315,6 +7315,26 @@ html body .esh-p,html body .wsheet,html body .c2-sh,html body .cal-shc{
 html body .wsheet.exn-s{background:linear-gradient(180deg,color-mix(in srgb,#fff 7%,transparent),transparent 40%),color-mix(in srgb,var(--surface) 58%,transparent)}
 html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradient(180deg,color-mix(in srgb,#fff 8%,transparent),transparent 45%),color-mix(in srgb,var(--surface) 58%,transparent)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){html body .esh-p,html body .wsheet,html body .c2-sh,html body .cal-shc,html body .pm-box,html body .impbox-c,html body .wz-card{background:var(--surface)}}
+/* 1 dic tarde (Robert): la rueda de la casilla gira EN VERTICAL, como la de la hoja (mantener un instante y subir/bajar) */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+#main .tx-b .exo-r.todo .esp .sg-drum{overflow:visible;z-index:5;-webkit-mask-image:linear-gradient(180deg,transparent,#000 32%,#000 68%,transparent)!important;mask-image:linear-gradient(180deg,transparent,#000 32%,#000 68%,transparent)!important}
+#main .tx-b .exo-r.todo .esp .sg-dr-in{display:flex;flex-direction:column;align-items:center}
+#main .tx-b .exo-r.todo .esp .sg-di{width:100%}
+/* enganchada: la cifra se ilumina un poco y aparecen sus vecinas arriba y abajo */
+#main .tx-b .exo-r.todo .esp.sg-arm b.sg-drb{transform:scale(1.04);transition:transform .15s}
+#main .tx-b .exo-r.todo .esp.sg-arm .sg-drum{animation:sgArm .18s ease-out}
+@keyframes sgArm{from{opacity:.4;transform:scaleY(.6)}to{opacity:1;transform:none}}
+#main .tx-b .exo-r.todo .esp:has(.sg-drb){overflow:visible!important;z-index:4}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.sg-drb),#main .tx-b .exo-r.todo>.setrow2.sp2:has(.sg-drb)>.esv{overflow:visible!important}
+/* señal discreta: una reglita VERTICAL a la derecha de la cifra que se mece arriba y abajo */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::after{
+  left:auto!important;right:-7px!important;top:50%!important;bottom:auto!important;width:5px!important;height:26px!important;margin:-13px 0 0 0!important;
+  background:repeating-linear-gradient(180deg,currentColor 0 1.5px,transparent 1.5px 5px)!important;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 35%,#000 65%,transparent)!important;mask-image:linear-gradient(180deg,transparent,#000 35%,#000 65%,transparent)!important;
+  transform:translateY(var(--sgx,0));animation-name:sgHintV!important}
+@keyframes sgHintV{0%,100%{transform:translateY(0)}20%{transform:translateY(-5px)}45%{transform:translateY(4px)}65%{transform:translateY(0)}}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{transition:opacity .18s}
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.esp.sg-arm)>.sgoal{opacity:.15}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

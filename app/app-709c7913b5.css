@@ -6495,6 +6495,12 @@ body.at-on:not(.at-lt) .tb-ch .rvc.late{color:#fff}
   .it-t td.it-x{position:absolute;top:4px;right:0}
   .it-t td.it-tm{white-space:normal;display:flex;flex-wrap:wrap;gap:2px 10px}}
 @media print{.it-q,.it-add,.it-x{display:none!important}}
+/* Perfil › Avisos: hora de las tomas */
+.it-hrs{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+.it-hrs>b,.it-hrs>small{grid-column:1/-1}
+.it-hrs>small{font-size:12px;color:var(--muted)}
+.it-hrs label{display:grid;gap:3px;font-size:12px;color:var(--muted)}
+.it-hrs .in{font-variant-numeric:tabular-nums;min-height:40px}
 
 /* 27 nov: cliente de otro entrenador (src/pro-cliente.js) */
 .pc-c{display:grid;gap:10px}

@@ -7363,6 +7363,14 @@ html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradi
 #main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.todo-h{padding-right:104px;min-height:30px;align-items:center!important;flex-wrap:nowrap!important;white-space:nowrap}
 #main .tx-b .exo-r.todo>.exo-opt>.x-swb b{font-size:0!important}
 #main .tx-b .exo-r.todo>.exo-opt>.x-swb b::after{content:"Cambiar";font-size:12.5px}
+/* 1 dic noche (Robert: «que los números de arriba y abajo estén siempre, no solo al tocar»): rueda fija en la serie de turno.
+   La tira va encima de la cifra (src/series-gesto.js); la cifra real se queda debajo, invisible, para que nada cambie de sitio */
+#main .tx-b .exo-r.todo .esp{position:relative}
+#main .tx-b .exo-r.todo .esp.sg-on>b{opacity:0!important}
+#main .tx-b .exo-r.todo .esp>.sg-drum{position:absolute!important;width:0!important;height:0!important;overflow:visible!important;pointer-events:none;z-index:3;-webkit-mask-image:none!important;mask-image:none!important;line-height:1;animation:none!important}
+#main .tx-b .exo-r.todo .esp>.sg-drum>.sg-di{position:absolute;left:0;top:0;width:auto!important;white-space:nowrap;line-height:1;opacity:0;will-change:transform,opacity;backface-visibility:hidden}
+/* hueco arriba y abajo para los números vecinos: así no chocan con la tarjeta ni con «Ahora · Serie 1» */
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)>.esv{padding-top:20px!important;padding-bottom:20px!important}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

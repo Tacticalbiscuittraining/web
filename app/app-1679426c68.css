@@ -3919,9 +3919,9 @@ body .td-pills .td-p.td-plus.on{color:#FF9068}
    2) «La última vez» ya sale en cada serie («antes 8×12»): el recuadro se quita y la fecha va junto a «Tu turno» */
 @media (max-width:880px){
   body #main .tx.open:not(.nx){position:relative}
-  body #main .tx.open:not(.nx)>.tx-b>.nx-full{position:absolute;top:17px;right:12px;z-index:2;width:38px;height:38px;margin:0;padding:0;justify-content:center;gap:0;font-size:0;line-height:0;border-radius:50%}
-  body #main .tx.open:not(.nx)>.tx-b>.nx-full svg{width:15px;height:15px}
-  body #main .tx.open:not(.nx):has(>.tx-b>.nx-full)>.tx-h{padding-right:58px}
+  body #main .tx.open:not(.nx)>.nx-full{position:absolute;top:17px;right:12px;z-index:2;width:38px;height:38px;margin:0;padding:0;justify-content:center;gap:0;font-size:0;line-height:0;border-radius:50%}
+  body #main .tx.open:not(.nx)>.nx-full svg{width:15px;height:15px}
+  body #main .tx.open:not(.nx):has(>.nx-full)>.tx-h{padding-right:58px}
 }
 .todo-lv{display:none}
 .tx-b .exo-r:has(.sg-pv) .todo-h{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:2px 10px}
@@ -5272,13 +5272,13 @@ details.mxe-cmp[open]>.mxe{animation:mxeIn .22s cubic-bezier(.2,.8,.2,1)}
   body[data-ct=entreno] #main .tx-l>.tx:not(.open){transition:scale .12s ease-out}
   body[data-ct=entreno] #main .tx-l>.tx:not(.open):has(>.tx-h:active){scale:.97}
   /* 19 nov: el ejercicio vuelve a desplegarse en la lista (flecha hacia abajo, como siempre); pantalla completa con su botón */
-  #main .tx.open:not(.nx)>.tx-b>.nx-full{display:flex;align-items:center;gap:6px;margin:2px 12px 0 auto;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 13px var(--f-body);cursor:pointer;transition:transform .12s}
+  #main .tx.open:not(.nx)>.nx-full{display:flex;align-items:center;gap:6px;margin:2px 12px 0 auto;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 13px var(--f-body);cursor:pointer;transition:transform .12s}
   #main .nx-mode{display:flex;gap:4px;margin:0 0 10px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
   .nx-mode button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 8px;border:0;border-radius:999px;background:none;color:var(--muted);font:500 13px var(--f-body);cursor:pointer;transition:transform .12s}
   .nx-mode button[aria-pressed=true]{background:color-mix(in srgb,var(--teal-ink,#56D6CB) 18%,transparent);color:var(--fg)}
   .nx-mode button:active{transform:scale(.96)}
   .nx-mode svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  #main .tx.open:not(.nx)>.tx-b>.nx-full:active{transform:scale(.95)}
+  #main .tx.open:not(.nx)>.nx-full:active{transform:scale(.95)}
   .nx-full svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   /* C · el ejercicio abierto es una pantalla entera encima de la lista */
   html.nx-on{overflow:hidden}
@@ -7335,6 +7335,34 @@ html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradi
 @keyframes sgHintV{0%,100%{transform:translateY(0)}20%{transform:translateY(-5px)}45%{transform:translateY(4px)}65%{transform:translateY(0)}}
 #main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal{transition:opacity .18s}
 #main .tx-b .exo-r.todo>.setrow2.sp2:has(.esp.sg-arm)>.sgoal{opacity:.15}
+/* 1 dic noche (Robert): la cifra se agarra al tocarla (sin esperar) y sin reglitas al lado (chocaban con el círculo en la serie por lado):
+   la pista ahora es la propia rueda que asoma un instante la primera vez (src/series-gesto.js, sgPeek) */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv .esp{touch-action:none}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp::after,#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::after{content:none!important;display:none!important}
+/* 1 dic noche (Robert: «el círculo podría ser más estético»): círculo de marcar más cuidado.
+   De turno: disco con luz suave del color de la serie, aro fino, halo y una ✓ tenue dentro (se entiende que es para marcar);
+   pendientes: aro fino con ✓ muy tenue; hecha: disco verde con degradado, ✓ blanca y sombra suave */
+#main .tx-b .exo-r.todo>.setrow2.sp2 .sok input:not(:checked){border:1.5px solid color-mix(in srgb,var(--fg) 22%,transparent)!important;
+  background:center/15px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-opacity='.22' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E"),color-mix(in srgb,var(--fg) 3%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .sok input:not(:checked){width:44px!important;height:44px!important;border:2px solid var(--sp-ac,#FF8A6B)!important;
+  background:center/19px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFB08F' stroke-opacity='.75' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--sp-ac,#FF8A6B) 30%,transparent),color-mix(in srgb,var(--sp-ac,#FF8A6B) 8%,transparent) 72%)!important;
+  box-shadow:0 0 0 5px color-mix(in srgb,var(--sp-ac,#FF8A6B) 13%,transparent),0 6px 18px color-mix(in srgb,var(--sp-ac,#FF8A6B) 28%,transparent),inset 0 1px 0 rgba(255,255,255,.18)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .sok input:checked{border:0!important;
+  background:center/17px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E"),linear-gradient(150deg,#6FE3A8,#27A86E)!important;
+  box-shadow:0 4px 12px color-mix(in srgb,var(--good) 35%,transparent),inset 0 1px 0 rgba(255,255,255,.35)!important}
+/* el botón de pantalla completa aparece en su sitio con un fundido (sin desplazarse) */
+#main .tx.open:not(.nx)>.nx-full{animation:nxfIn .35s ease-out both}
+@keyframes nxfIn{from{opacity:0;transform:scale(.85)}}
+@media (prefers-reduced-motion:reduce){#main .tx.open:not(.nx)>.nx-full{animation:none}}
+/* 1 dic noche (Robert: «eso podría ir ahí para ahorrar espacio»): «Cambiar ejercicio» en la misma línea que «Tu turno · Última vez» */
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb){position:relative}
+#main .tx-b .exo-r.todo>.exo-opt>.x-swb{position:absolute;top:9px;right:12px;z-index:2;width:auto;min-height:30px!important;margin:0!important;padding:3px 11px 3px 8px!important;gap:5px;font-size:12.5px}
+#main .tx-b .exo-r.todo>.exo-opt>.x-swb b{font-size:12.5px!important}
+#main .tx-b .exo-r.todo>.exo-opt>.x-swb .x-swi{font-size:15px}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.todo-h{padding-right:104px;min-height:30px;align-items:center!important;flex-wrap:nowrap!important;white-space:nowrap}
+#main .tx-b .exo-r.todo>.exo-opt>.x-swb b{font-size:0!important}
+#main .tx-b .exo-r.todo>.exo-opt>.x-swb b::after{content:"Cambiar";font-size:12.5px}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

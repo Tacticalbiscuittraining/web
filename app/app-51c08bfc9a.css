@@ -7241,10 +7241,42 @@ html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (pod
 /* 1 dic · tambor al deslizar kilos/reps (src/series-gesto.js): ventana de 3 números que sobresale arriba y abajo sin mover nada */
 #main .tx-b .exo-r.todo .esp b.sg-drb{position:relative;display:inline-block;text-align:center;vertical-align:bottom}
 #main .tx-b .exo-r.todo .esp .sg-ph{visibility:hidden}
-#main .tx-b .exo-r.todo .esp .sg-drum{position:absolute;left:-4px;right:-4px;overflow:hidden;pointer-events:none;z-index:3;
-  -webkit-mask-image:linear-gradient(180deg,transparent,#000 36%,#000 64%,transparent);mask-image:linear-gradient(180deg,transparent,#000 36%,#000 64%,transparent)}
-#main .tx-b .exo-r.todo .esp .sg-dr-in{display:block;will-change:transform}
-#main .tx-b .exo-r.todo .esp .sg-di{display:block;text-align:center;white-space:nowrap;will-change:transform,opacity;backface-visibility:hidden}
+#main .tx-b .exo-r.todo .esp .sg-drum{position:absolute;top:0;overflow:hidden;pointer-events:none;z-index:3;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
+#main .tx-b .exo-r.todo .esp .sg-dr-in{display:flex;will-change:transform}
+#main .tx-b .exo-r.todo .esp .sg-di{flex:none;text-align:center;white-space:nowrap;will-change:transform,opacity;backface-visibility:hidden}
+#main .tx-b .exo-r.todo .esp.sg-drag::before,#main .tx-b .exo-r.todo .esp.sg-drag::after{opacity:0}
+/* 1 dic · marcar / desmarcar con transición de vista (series-gesto.js) */
+html[data-spv]::view-transition-group(*){animation-duration:.38s;animation-timing-function:cubic-bezier(.2,.85,.25,1)}
+html[data-spv]::view-transition-old(*),html[data-spv]::view-transition-new(*){animation-duration:.26s;height:100%;object-fit:none;object-position:50% 50%}
+html[data-spv]::view-transition-old(root),html[data-spv]::view-transition-new(root){animation:none}
+html[data-spv]::view-transition-group(spf0),html[data-spv]::view-transition-group(spf1),html[data-spv]::view-transition-group(spf2),html[data-spv]::view-transition-group(spf3),html[data-spv]::view-transition-group(spf4){animation:none}
+html[data-spv]::view-transition-old(spf0),html[data-spv]::view-transition-old(spf1),html[data-spv]::view-transition-old(spf2),html[data-spv]::view-transition-old(spf3),html[data-spv]::view-transition-old(spf4){display:none}
+html[data-spv]::view-transition-new(spf0),html[data-spv]::view-transition-new(spf1),html[data-spv]::view-transition-new(spf2),html[data-spv]::view-transition-new(spf3),html[data-spv]::view-transition-new(spf4){animation:none}
+html[data-spv]::view-transition-new(spadj){animation:spAdjIn .38s cubic-bezier(.2,.85,.25,1) both}
+@keyframes spAdjIn{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+/* al desmarcar: la fila tiembla un poco y el círculo se vacía */
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-undo .sok input{animation:spUndo .4s cubic-bezier(.3,1.5,.5,1)}
+#main .tx-b .exo-r.todo>.setrow2.sp2.sp-undo>.sn{animation:spUndo .4s cubic-bezier(.3,1.5,.5,1)}
+@keyframes spUndo{0%{transform:scale(.8) rotate(-8deg)}60%{transform:scale(1.08) rotate(3deg)}100%{transform:none}}
+/* 1 dic · serie por lado (kg × izq / dcha) en UNA fila: tres columnas y cifras algo más pequeñas */
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2>.esv{grid-template-columns:minmax(0,1.15fr) 12px minmax(0,1fr) 10px minmax(0,1fr)!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2>.esv .esx{font-size:15px!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2 .esp b{font-size:20px!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2 .esp small{font-size:11px!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp b{font-size:30px!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp small{font-size:12px!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2:has(.setok:checked) .esp b{font-size:17px!important}
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2 .esp.mkg::before,#main .tx-b .exo-r.todo>.setrow2.uni.sp2 .esp.mkg::after,
+#main .tx-b .exo-r.todo>.setrow2.uni.sp2 .esp.mrp::before,#main .tx-b .exo-r.todo>.setrow2.uni.sp2 .esp.mrp::after{content:none!important}/* sin pistas ‹ ›: en una fila no caben; deslizar sigue igual */
+/* serie hecha: la mejora (▲ +10 kg) va en la misma línea que «✓ Hecha · Serie 1» y sin el «antes» repetido */
+#main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked):has(.dx-d) .sg-pv{display:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal .dx-d{display:inline!important;margin:0 0 0 6px!important}
+/* consejo de kilos: una línea fina con el botón a la derecha */
+#main .tx-b .exo-r.todo>.x-adj{flex-wrap:nowrap;gap:10px;margin:2px 0 6px 34px;padding:6px 6px 6px 10px;border:0;border-left:3px solid var(--teal);border-radius:10px;font-size:12.5px;line-height:1.3;color:var(--muted)}
+#main .tx-b .exo-r.todo>.x-adj b{color:var(--fg)}
+#main .tx-b .exo-r.todo>.x-adj svg{display:none}
+#main .tx-b .exo-r.todo>.x-adj .btn{flex:none;padding:7px 11px;min-height:0;font-size:12.5px;white-space:nowrap;border-radius:99px}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

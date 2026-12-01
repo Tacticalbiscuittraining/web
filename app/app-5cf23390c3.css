@@ -7238,6 +7238,13 @@ html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (pod
 #main .tx-b .exo-r.todo>.setrow2.sp2:not(.setrow2.sp2 ~ .setrow2.sp2)::after{top:50%!important;background:radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
 #main .tx-b .exo-r.todo>.setrow2.sp2:not(.setrow2.sp2 ~ .setrow2.sp2):has(.setok:checked)::after{background:linear-gradient(180deg,#2FB3A3,#4CC980)!important}
 #main .tx-b .exo-r.todo>.setrow2.sp2:not(.setrow2.sp2 ~ .setrow2.sp2):not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)::after{top:50%!important;background:radial-gradient(circle,color-mix(in srgb,var(--fg) 30%,transparent) 1.2px,transparent 1.6px) 50% 2px/2px 7px repeat-y!important}
+/* 1 dic · tambor al deslizar kilos/reps (src/series-gesto.js): ventana de 3 números que sobresale arriba y abajo sin mover nada */
+#main .tx-b .exo-r.todo .esp b.sg-drb{position:relative;display:inline-block;text-align:center;vertical-align:bottom}
+#main .tx-b .exo-r.todo .esp .sg-ph{visibility:hidden}
+#main .tx-b .exo-r.todo .esp .sg-drum{position:absolute;left:-4px;right:-4px;overflow:hidden;pointer-events:none;z-index:3;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 36%,#000 64%,transparent);mask-image:linear-gradient(180deg,transparent,#000 36%,#000 64%,transparent)}
+#main .tx-b .exo-r.todo .esp .sg-dr-in{display:block;will-change:transform}
+#main .tx-b .exo-r.todo .esp .sg-di{display:block;text-align:center;white-space:nowrap;will-change:transform,opacity;backface-visibility:hidden}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

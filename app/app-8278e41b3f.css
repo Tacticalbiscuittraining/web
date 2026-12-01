@@ -905,6 +905,9 @@ img:is(.exo-ph,.tx-ph,.phs-t,.bub-img,.rn-img,.exm-img),.ch-att img,.phv-img img
 /* 1 dic (Robert, foto iPhone): en Safari la máscara de la regla que se desliza no recorta y los números y la franja de color
    se salían por la derecha del recuadro. El recuadro recorta ahora su contenido (overflow + clip-path con sus esquinas). */
 .xm-whw{overflow:hidden;clip-path:inset(0 round 14px);-webkit-clip-path:inset(0 round 14px);isolation:isolate}
+/* 1 dic (Robert): la regla empieza en el 0 y acaba en el 10 (antes seguía media casilla más allá de los extremos) */
+.xm-whn[data-n="0"]{background:linear-gradient(var(--tk),var(--tk)) 50% calc(100% - 5px)/2px 15px no-repeat,linear-gradient(var(--tk2),var(--tk2)) 75% calc(100% - 5px)/1px 5px no-repeat,linear-gradient(color-mix(in srgb,var(--lc) 70%,transparent),color-mix(in srgb,var(--lc) 70%,transparent)) 100% 100%/50% 3px no-repeat}
+.xm-whn[data-n="10"]{background:linear-gradient(var(--tk),var(--tk)) 50% calc(100% - 5px)/2px 15px no-repeat,linear-gradient(var(--tk2),var(--tk2)) 0 calc(100% - 5px)/1px 9px no-repeat,linear-gradient(var(--tk2),var(--tk2)) 25% calc(100% - 5px)/1px 5px no-repeat,linear-gradient(color-mix(in srgb,var(--lc) 70%,transparent),color-mix(in srgb,var(--lc) 70%,transparent)) 0 100%/calc(50% + 1px) 3px no-repeat}
 
 /* ---------- logros ---------- */
 /* medalla de vitrina: canto de metal, centro con anillo punteado, brillo que pasa */
@@ -3293,6 +3296,9 @@ html.tm-has .portal{padding-bottom:64px}
 .tm-hid{display:none!important}
 /* 7 nov: el recuadro «Hoy · Semana · Día — Cambiar» vuelve a verse siempre (escondido, los clientes no sabían cambiar de día) */
 .tm-pick{cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:10px}
+/* 1 dic (Robert): en Entreno el título (que se puede tocar para cambiar de día) quedaba por encima de la foto de perfil
+   (will-change/translate del título lo pinta encima) y al tocar la foto se abría el selector de días y bajaba la página */
+.p-top .p-acts{z-index:3}
 .tm-pick:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .tm-car{display:inline-block;font-style:normal;font-size:.55em;margin-left:.35em;vertical-align:.18em;opacity:.8;transition:transform .2s}
 .tm-pick[aria-expanded=true] .tm-car{transform:rotate(180deg)}
@@ -7277,6 +7283,30 @@ html[data-spv]::view-transition-new(spadj){animation:spAdjIn .38s cubic-bezier(.
 #main .tx-b .exo-r.todo>.x-adj b{color:var(--fg)}
 #main .tx-b .exo-r.todo>.x-adj svg{display:none}
 #main .tx-b .exo-r.todo>.x-adj .btn{flex:none;padding:7px 11px;min-height:0;font-size:12.5px;white-space:nowrap;border-radius:99px}
+/* 1 dic 15:20 · Robert: señal pequeña de que el número se gira ahí mismo. En vez de ‹ ›, una mini regla de rayitas bajo cada
+   número de la serie actual (como el canto de una rueda); al girar, la regla corre con el dedo. La primera vez se mece sola. */
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp::before{content:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp::after{content:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp{position:relative}
+#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::after{content:""!important;display:block!important;position:absolute!important;
+  left:50%!important;right:auto!important;top:auto!important;bottom:-6px;width:34px;height:5px;margin:0 0 0 -17px!important;border-radius:2px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,currentColor 0 1.5px,transparent 1.5px 5px);color:color-mix(in srgb,var(--fg) 55%,transparent);opacity:.55;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 35%,#000 65%,transparent);mask-image:linear-gradient(90deg,transparent,#000 35%,#000 65%,transparent);
+  transform:translateX(var(--sgx,0));transition:opacity .2s;animation:sgHint 2.6s cubic-bezier(.45,0,.2,1) .8s 2}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp.mkg::after{color:color-mix(in srgb,var(--teal) 80%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp.mrp::after{color:color-mix(in srgb,var(--sp-ac,#FF8A6B) 80%,transparent)!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2 .esp.sg-drag::after{opacity:1!important;animation:none!important}
+@keyframes sgHint{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}45%{transform:translateX(4px)}65%{transform:translateX(0)}}
+/* rueda más limpia: sin fondo al girar, el número central nítido y los de los lados se apagan */
+#main .tx-b .exo-r.todo .esp.sg-drag{background:none!important}
+#main .tx-b .exo-r.todo .esp .sg-drum{-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%,#000 74%,transparent)!important;mask-image:linear-gradient(90deg,transparent,#000 26%,#000 74%,transparent)!important}
+/* al encajar el número final: pequeño rebote */
+#main .tx-b .exo-r.todo .esp b.sg-set{animation:sgSet .32s cubic-bezier(.3,1.6,.5,1)}
+@keyframes sgSet{0%{transform:scale(.92)}60%{transform:scale(1.06)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){#main .tx-b .exo-r.todo .esp::after,#main .tx-b .exo-r.todo .esp b.sg-set{animation:none!important}}
+/* 1 dic: el temporizador entra/sale con src/suave.js (muelle suave); sin la entrada corta de antes */
+.rt2 .rt-sh{animation:none}
+.sv-gh{pointer-events:none!important}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

@@ -6586,6 +6586,7 @@ body.at-lt #ciM .ci-th.off button{background:color-mix(in srgb,#7a3a28 6%,transp
 #ciM .ci-ev2{flex-direction:row;justify-content:flex-start}
 #ciM .ci-vs{height:52px}
 #ciM .ci-vs{height:auto}#ciM .ci-vs button{min-height:44px}
+#ciM .ci-mo{touch-action:pan-y}
 
 /* ---------- 25 nov: panel del entrenador «Atardecer» (ver atardecer.js) ----------
    Mismos colores que la app de clientes: degradado de atardecer arriba, granate profundo abajo, acento coral/melocotón y botones verde azulado.

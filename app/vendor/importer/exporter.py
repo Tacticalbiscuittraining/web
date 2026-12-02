@@ -541,6 +541,10 @@ def fill_training(J):
         ss = etree.fromstring(zin.read('xl/sharedStrings.xml'))
         shared = [''.join(t.text or '' for t in si.iter(qs('t'))) for si in ss.findall(qs('si'))]
     cache_formulas(sh, [n for n in path if n == 'Resumen' or n.startswith('Día')], shared)
+    # descarga del cliente: los días que su plan no usa (p. ej. «Día D» con 3 días) no salen ni se imprimen vacíos
+    if J.get('client') and days:
+        for s in wb.find(qs('sheets')):
+            if s.get('name') in day_sheets[len(days):]: s.set('state', 'hidden')
     # Excel/LibreOffice recalculan las fórmulas al abrir
     cp = wb.find(qs('calcPr'))
     if cp is None: cp = etree.SubElement(wb, qs('calcPr'))

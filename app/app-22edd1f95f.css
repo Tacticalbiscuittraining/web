@@ -4401,27 +4401,29 @@ span.fx-ch{display:inline-flex;align-items:center;cursor:default}
 :root{--cm:#B8891A;--cm-l:color-mix(in srgb,#C9A227 10%,var(--surface))}
 :root[data-theme="dark"]{--cm:#E7C35A;--cm-l:color-mix(in srgb,#E7C35A 10%,var(--surface))}
 /* 3 dic · «¿Has comido algo más?»: una comida (dorado) o un picoteo (lila), lado a lado */
-.cm-add2{margin:18px 0 0}
-.cm-a2-h{margin:0 0 8px 2px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.cm-a2-g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.cm-a2{--k:var(--cm);--kl:var(--cm-l);position:relative;display:grid;align-content:start;gap:10px;min-height:118px;padding:14px 12px 13px 14px;border:1px solid color-mix(in srgb,var(--k) 38%,transparent);border-radius:22px;background:linear-gradient(160deg,color-mix(in srgb,var(--k) 16%,var(--surface)),var(--kl));color:inherit;font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.cm-add2{margin:14px 0 0}
+.cm-a2-h{margin:0 0 6px 2px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cm-a2-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cm-a2{--k:var(--cm);--kl:var(--cm-l);position:relative;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px;min-height:60px;padding:9px 10px;border:1px solid color-mix(in srgb,var(--k) 38%,transparent);border-radius:18px;background:linear-gradient(160deg,color-mix(in srgb,var(--k) 16%,var(--surface)),var(--kl));color:inherit;font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s}
 .cm-a2:active{transform:scale(.97)}
 .cm-a2:focus-visible{outline:2px solid var(--k);outline-offset:2px}
 .cm-pico{--k:var(--fx,#B7A8EC);--kl:var(--fx-l,var(--surface))}
-.cm-a2-i{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 20%,transparent);color:var(--k)}
-.cm-a2-i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cm-a2-i{position:relative;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 20%,transparent);color:var(--k)}
+.cm-a2-i svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .cm-add .cm-a2-i{background:linear-gradient(145deg,#E7C35A,#B8891A);color:#1d1503;box-shadow:0 4px 12px -4px color-mix(in srgb,#B8891A 60%,transparent)}
 .cm-a2-t{display:grid;gap:2px;min-width:0}
-.cm-a2-t b{font-size:16px;color:var(--fg)}
-.cm-a2-t small{font-size:12.5px;line-height:1.3;color:var(--muted)}
-.cm-a2-p{position:absolute;top:12px;right:12px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:700;color:var(--k);border:1px solid color-mix(in srgb,var(--k) 45%,transparent)}
+.cm-a2-t b{font-size:15px;line-height:1.2;color:var(--fg);white-space:nowrap}
+.cm-a2-t small{font-size:12px;line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cm-a2-p{position:absolute;right:-4px;bottom:-4px;width:17px;height:17px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;line-height:1;color:var(--surface);background:var(--k);box-shadow:0 0 0 2px color-mix(in srgb,var(--k) 14%,var(--surface))}
 @media (prefers-reduced-motion:reduce){.cm-a2{transition:none}}
 /* su círculo y su tarjeta */
 .sx-eat.sx-cm{color:#fff}
 .mx[data-st="cm"]{--mc:#C9A227!important}
 .mx[data-st="cm"]>.mx-h .mx-t>span{color:var(--cm);font-weight:600}
 /* pie de la comida abierta */
-.cm-ft{display:flex;gap:8px;margin-top:12px}
+.cm-done{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;margin-top:14px;font-size:16px;font-weight:700}
+.cm-done>span{font-size:17px}
+.cm-ft{display:flex;gap:8px;margin-top:10px}
 .cm-ft .btn{flex:1;min-height:42px}
 .cm-del{color:var(--danger,#C4483B)}
 /* hoja de crear */

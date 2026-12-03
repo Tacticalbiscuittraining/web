@@ -6286,7 +6286,7 @@ html.ci-on,html.ci-on body{overflow:hidden}
 .ci-tx b{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ci-tx small{color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis}
 .ci-cd .avatar{flex:none}
-.ci-cdr{cursor:default}
+.ci-cdr{cursor:pointer}
 .ci-dh{flex:none;border:1.5px solid var(--teal);color:var(--teal-ink,var(--teal));background:none;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .ci-nada{font-size:14px;margin:0 2px 6px}
 .ci-fin{font-size:12.5px;margin:14px 2px 0}

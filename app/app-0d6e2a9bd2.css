@@ -5291,10 +5291,10 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .cx-ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex:none;font-size:18px;background:color-mix(in srgb,var(--gold,#d8b14a) 13%,transparent)}
 .cx-t{display:grid;min-width:0;flex:1;line-height:1.3}
 .cx-t small{color:var(--mut,#9a9a9a);font-size:12.5px}
-.cx-pf .cx-row.on .cx-t small{color:var(--teal,#4fc6b4)}
+.cx-pf .cx-row.on .cx-t small,.cx-fp .cx-row.on .cx-t small{color:var(--teal,#4fc6b4)}
 .cx-row .btn{flex:none}
 .cx-go{display:grid;gap:10px;padding:2px 2px 4px}
-.cx-pf .cx-off{text-decoration:none;font-weight:600;justify-self:start;color:var(--coral,#e57361);margin:-2px 0 2px 12px;font-size:13px}
+.cx-pf .cx-off,.cx-fp .cx-off{text-decoration:none;font-weight:600;justify-self:start;color:var(--coral,#e57361);margin:-2px 0 2px 12px;font-size:13px}
 .cx-cal{display:flex;flex-wrap:wrap;gap:8px}
 .cx-cal .btn{text-decoration:none}
 .cx-ag{display:grid;gap:10px}
@@ -5307,6 +5307,14 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .cx-df span{font-size:12px;color:var(--mut,#9a9a9a)}
 .cx-df.dn b{color:var(--teal,#4fc6b4)}
 .cx-df.up b{color:var(--gold,#d8b14a)}
+/* 3 dic: icono propio (Polar) en filas, tarjeta y junto al nombre */
+.cx-ic.cx-img{background:none;padding:0;overflow:hidden}
+.cx-ic.cx-img img{width:100%;height:100%;display:block}
+.gm-mk+.cx-mk{margin-left:3px}
+/* 3 dic: icono propio (Polar) en filas, tarjeta y junto al nombre */
+.cx-ic.cx-img{background:none;padding:0;overflow:hidden}
+.cx-ic.cx-img img{width:100%;height:100%;display:block}
+.gm-mk+.cx-mk{margin-left:3px}
 
 /* 14 nov: contenido de un desplegable de Perfil al abrirlo (src/perfil-fold.js) */
 @keyframes pfIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}

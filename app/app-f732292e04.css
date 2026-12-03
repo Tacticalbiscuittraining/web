@@ -7062,6 +7062,17 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 .fp-or{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-size:12.5px;font-weight:700;color:var(--muted)}
 .fp-or::before,.fp-or::after{content:"";flex:1;height:1px;background:var(--line)}
 
+/* 3 dic: dictar con la voz */
+.fp-ai-w{position:relative}
+.fp-ai-wm .fp-ai-t{padding-right:56px}
+.fp-mic{position:absolute;right:8px;bottom:8px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(231,185,62,.55);background:rgba(231,185,62,.12);color:var(--cm,#E7B93E);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.fp-mic:active{transform:scale(.92)}
+.fp-mic[disabled]{opacity:.5}
+.fp-mic.on{background:#E7B93E;color:#1d1503;border-color:#E7B93E}
+.fp-mic.on::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid #E7B93E;animation:fpMic 1.2s ease-out infinite;pointer-events:none}
+@keyframes fpMic{from{transform:scale(1);opacity:.8}to{transform:scale(1.55);opacity:0}}
+@media (prefers-reduced-motion:reduce){.fp-mic.on::after{animation:none}}
+
 /* 2 dic 2026 · recorrido guiado para clientes nuevos (ver tutorial.js). Tarjeta «Atardecer» con el color de cada pestaña.
    Movimiento solo con transform y opacity: el foco viaja (FLIP), se tapa y destapa con un fundido, la tarjeta entra de lado. */
 #tbTour{position:fixed;inset:0;z-index:9998;touch-action:none;overscroll-behavior:contain;opacity:0;transition:opacity .3s ease;

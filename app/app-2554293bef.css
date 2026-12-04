@@ -749,6 +749,15 @@ img:is(.exo-ph,.tx-ph,.phs-t,.bub-img,.rn-img,.exm-img),.ch-att img,.phv-img img
 :is(.exo-ph,.tx-h) img:not([data-ld]),img:is(.exm-img,.tx-ph):not([data-ld]){animation:tbImgWait .9s ease-in-out 8 alternate}
 @media (prefers-reduced-motion:reduce){:is(.exo-ph,.tx-h) img:not([data-ld]),img:is(.exm-img,.tx-ph):not([data-ld]){animation:none}}
 
+/* 3 dic (M1): en la pantalla de entrar el logo y «Team Biscuit» ya están en la tarjeta: sin la cabecera de arriba (salían dos veces) */
+body[data-screen="login"] .shell>header.top{display:none}
+/* 3 dic (M4): en el ordenador el botón de perfil igual en todas las pestañas que en Inicio («LG Mi perfil»), con fondo de cristal para que no asome el dibujo de la cabecera */
+@media (min-width:900px){
+  .p-top .p-me{display:inline-flex;align-items:center;gap:8px;width:auto;height:44px;padding:5px 12px 5px 5px;border-radius:999px;background:rgba(20,20,28,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff;font:700 13.5px var(--f-body)}
+  .p-top .p-me::after{content:'Mi perfil'}
+  .p-top .p-me:hover{background:rgba(40,40,52,.65)}
+}
+
 /* ---------- molestias ---------- */
 :root{--xm-g:#3BA776;--xm-a:#E9A23B;--xm-r:#D9534F}
 .xm-fig{--xm-mus:#383d45;--xm-head:#2b2f35;--xm-hair:#1c1f23}
@@ -2458,7 +2467,9 @@ body[data-ct=entreno]{--cl-mas:var(--pz-e)}
 body[data-desk="1"]{--dk-side:252px;--dk-mesa:0px;background:var(--bg);margin:0}
 body[data-desk="1"].dk-mo{--dk-mesa:clamp(300px,24vw,380px)}
 body[data-desk="1"]:not(.dk-mo) .dk-mesa{--dk-w:56px}
-body[data-desk="1"] .shell{max-width:none;margin:0;padding:0;display:grid;grid-template-columns:var(--dk-side) minmax(0,1fr) max(var(--dk-mesa),56px);align-items:start;min-height:100vh}
+/* 3 dic: sin mesa (Panel, Biblioteca) no se reserva la franja de 56 px de la derecha */
+body[data-desk="1"].dk-nm{--dk-rl:0px}
+body[data-desk="1"] .shell{max-width:none;margin:0;padding:0;display:grid;grid-template-columns:var(--dk-side) minmax(0,1fr) max(var(--dk-mesa),var(--dk-rl,56px));align-items:start;min-height:100vh}
 body[data-desk="1"] .shell>*{grid-column:2}
 body[data-desk="1"] #app,body[data-desk="1"] #app>.app{display:contents}
 body[data-desk="1"] #app>.app>*{grid-column:2}
@@ -2472,7 +2483,7 @@ body[data-desk="1"] .dk-crumb:hover{color:var(--teal-ink)}
 body[data-desk="1"] .shell>.notice{margin:14px 28px 0}
 body[data-desk="1"] #main{padding:20px 28px 0;min-width:0}
 body[data-desk="1"] .shell>.tb-copy,body[data-desk="1"] .shell~.app-ver{grid-column:2}
-body[data-desk="1"] .app-ver{margin-left:var(--dk-side);margin-right:max(var(--dk-mesa),56px)}
+body[data-desk="1"] .app-ver{margin-left:var(--dk-side);margin-right:max(var(--dk-mesa),var(--dk-rl,56px))}
 
 /* barra lateral oscura: sus propios colores, así lo que va dentro (lista, buscador, alta de cliente) se adapta solo */
 body[data-desk="1"] .rail{grid-column:1!important;grid-row:1/span 60;position:sticky;top:0;height:100vh;height:100dvh;display:flex!important;flex-direction:column;gap:10px;margin:0;border:0;border-radius:0;padding:0 12px 12px;overflow:hidden;
@@ -2542,7 +2553,7 @@ button.dk-row:hover,.dk-tk:hover{background:var(--surface-2)}
 .dk-r1 small{color:var(--muted);flex:none}
 .dk-r2{color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dk-tk input{width:18px;height:18px;flex:none;accent-color:var(--teal)}
-body[data-desk="1"] .toast{left:calc(var(--dk-side) + (100vw - var(--dk-side) - max(var(--dk-mesa),56px))/2)}
+body[data-desk="1"] .toast{left:calc(var(--dk-side) + (100vw - var(--dk-side) - max(var(--dk-mesa),var(--dk-rl,56px)))/2)}
 @media (prefers-reduced-motion:no-preference){body[data-desk="1"] .rail .seg>button,body[data-desk="1"] #clist .client{transition:background-color .15s}}
 
 /* 31 oct: escritorio compacto (más información en pantalla, mismos botones) */
@@ -3355,6 +3366,9 @@ html.tm-bar .esub:not(.tr-bars>.esub),html.tm-bar .tr-bars{top:calc(66px + env(s
 img.tm-ld{background:color-mix(in srgb,currentColor 16%,transparent);animation:tmLd 1s ease-in-out infinite alternate}
 @keyframes tmLd{from{opacity:.55}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.p-dock,#tmDock,.tm-ses,.tms-ar,.tms-p,#tmBar,.tmm-bg,.tmm-c,.tmm-l,.tm-seg>.tm-ind,img.tm-ld{transition:none!important;animation:none!important}}
+
+/* 3 dic (M2): en móviles estrechos la barra fina solo lleva fecha y saludo (la fase sigue en la cabecera) (salía «BUENAS NOCHES,...» sin el nombre) */
+@media (max-width:360px){#tmBar .tmb-s{display:none}}
 
 /* 28 nov: ordenar ejercicios arrastrando (ordenar.js). Solo transform/opacity animados */
 .tx-l>.tx.ord-lift{position:relative;z-index:30;box-shadow:0 18px 40px rgba(0,0,0,.45);transition:none!important;will-change:transform}
@@ -6886,7 +6900,7 @@ body.at-on:not(.at-lt) .tb-ch .rvc.late{color:#fff}
 .pc-t{flex:1;min-width:0;display:grid;gap:2px}
 .pc-t small{color:var(--muted,#888)}
 .pc-p{color:#d64545}
-.pc-bg{position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center}
+.pc-bg{position:fixed;inset:0;z-index:9900;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center}
 .pc-box{background:var(--bg,#fff);color:var(--ink,#111);width:100%;max-width:560px;max-height:92vh;border-radius:20px 20px 0 0;display:flex;flex-direction:column}
 @media (min-width:700px){.pc-bg{align-items:center}.pc-box{border-radius:20px}}
 .pc-b{overflow:auto;padding:20px 18px 8px}
@@ -7258,7 +7272,7 @@ html.tb-pro body::before,html.tb-pro .hub::before,html.tb-pro .chat-card.cli .ch
 html.tb-pro .nv-hl,html.tb-pro #mopPeek i{background-image:var(--pro-logo)!important;background-color:#fff!important;background-size:contain!important}
 /* 28 nov: la IA (análisis, planes, leer capturas de carrera) va con la cuenta de Team Biscuit: de momento no para otros entrenadores ni sus clientes */
 html.tb-pro .ai-c,html.tb-pro .ai-note,html.tb-pro .alta-ai,html.tb-pro .shot.rf-shot{display:none!important}
-.pl-n{margin:4px 0 8px}
+.pl-cn{margin:4px 0 8px}
 .pl-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:8px}
 .pl-bar i{display:block;height:100%;background:var(--teal);border-radius:inherit}
 .pl-bar.full i{background:var(--coral,#d9534f)}
@@ -11462,6 +11476,8 @@ body:has(.p-dock) .rt-sh{bottom:calc(96px + env(safe-area-inset-bottom))}
 .rt-l{font-family:var(--f-display);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--rc2);white-space:nowrap}
 .rt-chip{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:99px;background:rgba(255,255,255,.08);color:#DFF3F0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .rt-chip[hidden],.rt-n2[hidden],.rt-nx[hidden]{display:none}
+/* 3 dic: al acabar el descanso el título «¡A por la siguiente!» es más largo y la etiqueta quedaba en «Se…»: se quita (abajo ya dice la serie siguiente) */
+#rt.done .rt-chip{display:none}
 .rt-sd{display:flex;gap:5px;margin-top:5px}.rt-sd[hidden]{display:none}
 .rt-sd i{width:22px;height:4px;border-radius:4px;background:rgba(255,255,255,.18)}.rt-sd i.on{background:var(--rc)}
 .rt-nx{display:block;width:100%;margin:3px 0 0;padding:0;border:0;background:none;color:#fff;text-align:left;font:inherit;cursor:pointer}

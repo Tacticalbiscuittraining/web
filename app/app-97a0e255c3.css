@@ -5078,12 +5078,12 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 #gmx .gh5-hero.gh5-a{background:radial-gradient(120% 140% at 0 0,rgba(242,184,75,.16),transparent 60%),var(--gx-c)}
 #gmx .gh5-hero.gh5-r{background:radial-gradient(120% 140% at 0 0,rgba(255,107,122,.16),transparent 60%),var(--gx-c)}
 .gh5-ring{position:relative;width:118px;height:118px}
-.gh5-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.gh5-ring circle{fill:none;stroke-width:11}.gh5-ring .bg{stroke:rgba(255,255,255,.08)}
-.gh5-ring .fg{stroke:#4cc9b0;stroke-linecap:round}
-.gh5-a .gh5-ring .fg{stroke:#f2b84b}.gh5-r .gh5-ring .fg{stroke:#ff6b7a}
-@media (prefers-reduced-motion:no-preference){.gh5-ring .fg{animation:gh5in .9s cubic-bezier(.2,.8,.3,1) both}}
-@keyframes gh5in{from{stroke-dashoffset:327}}
+.gh5-ring svg{width:100%;height:100%;overflow:visible}
+.gh5-ring .bg{fill:none;stroke:rgba(255,255,255,.06);stroke-width:11}
+.gh5-ring .tk{stroke:rgba(0,0,0,.35);stroke-width:.8}
+.gh5-ring .arc path{fill:none;stroke-width:11}.gh5-ring .arc .gl{stroke-width:20;stroke-opacity:.16;stroke-linecap:round}
+@media (prefers-reduced-motion:no-preference){.gh5-ring .arc{transform-box:view-box;transform-origin:50% 50%;animation:gh5in .9s cubic-bezier(.2,.8,.3,1) both}}
+@keyframes gh5in{from{transform:rotate(-70deg) scale(.92);opacity:0}}
 .gh5-ring span{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
 .gh5-ring b{font-size:40px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
 .gh5-ring small{color:var(--gx-m);font-size:11.5px}
@@ -7169,6 +7169,9 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 .fp-rv-tot b{color:var(--cm,#E7B93E)}
 .dsh .fp-rv .fp-rv-back{min-height:42px;background:none;border:1px solid var(--line);color:var(--fg);font-weight:600}
 @media (max-width:340px){.fp-rv-i{grid-template-columns:1fr}.fp-rv-q{justify-content:flex-end}}
+/* 4 dic noche: lo manual, como opción discreta (un solo botón principal: «Calcular») */
+.dsh .fp-man{display:block;width:100%;margin:12px 0 2px;min-height:44px;padding:8px 12px;border:0;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;text-decoration:underline;text-decoration-color:rgba(231,185,62,.5);text-underline-offset:4px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.dsh .fp-man:active{opacity:.7}
 
 /* 2 dic 2026 · recorrido guiado para clientes nuevos (ver tutorial.js). Tarjeta «Atardecer» con el color de cada pestaña.
    Movimiento solo con transform y opacity: el foco viaja (FLIP), se tapa y destapa con un fundido, la tarjeta entra de lado. */

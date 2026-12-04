@@ -7140,6 +7140,36 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 @keyframes fpMic{from{transform:scale(1);opacity:.8}to{transform:scale(1.55);opacity:0}}
 @media (prefers-reduced-motion:reduce){.fp-mic.on::after{animation:none}}
 
+/* 4 dic: progreso mientras calcula y revisión de cantidades antes de guardar */
+.fp-ai-tip{line-height:1.4}
+.fp-pg{display:grid;gap:6px}
+.fp-pg-b{position:relative;display:block;height:4px;border-radius:2px;overflow:hidden;background:rgba(231,185,62,.18)}
+.fp-pg-b i{position:absolute;inset:0;background:#E7B93E;border-radius:2px;transform-origin:0 50%;transform:scaleX(.04);animation:fpPg 16s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes fpPg{to{transform:scaleX(.94)}}
+.fp-pg-t{font-size:13px;color:var(--fg);opacity:.85}
+.fp-rv-d{margin:0;font-size:13px;line-height:1.4;color:var(--muted)}
+.fp-rv-h{margin:0;font-size:13px;line-height:1.4;color:var(--cm,#E7B93E);font-weight:600}
+.fp-rv-l{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.fp-rv-i{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;padding:8px 8px 8px 10px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.fp-rv-i.sup{border-color:rgba(231,185,62,.55);background:rgba(231,185,62,.08)}
+.fp-rv-n{min-width:0;display:grid;gap:2px}
+.fp-rv-n b{font-size:14px;line-height:1.25;color:var(--fg);overflow-wrap:anywhere}
+.fp-rv-n small{font-size:12px;color:var(--muted)}
+.fp-rv-u{color:var(--fg);font-weight:600}
+.fp-rv-s{color:var(--cm,#E7B93E);font-weight:700}
+.fp-rv-q{display:flex;align-items:center;gap:4px}
+.fp-rv-b,.fp-rv-x{width:34px;height:34px;border-radius:17px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--fg);font:inherit;font-size:18px;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s}
+.fp-rv-b:active,.fp-rv-x:active{transform:scale(.9)}
+.fp-rv-x{border-color:transparent;background:none;font-size:14px;color:var(--muted);width:28px}
+.fp-rv-gw{display:flex;align-items:baseline;gap:2px;padding:0 6px;height:34px;border-radius:10px;border:1px solid rgba(231,185,62,.45);background:rgba(231,185,62,.06)}
+.fp-rv-g{width:46px;border:0;background:none!important;box-shadow:none!important;color:var(--fg);font:inherit;font-size:16px;font-weight:700;text-align:right;padding:0;height:32px;outline:none}
+.fp-rv-gw span{font-size:12px;color:var(--muted)}
+.fp-rv-gw:focus-within{border-color:#E7B93E}
+.fp-rv-tot{margin:2px 0 0;font-size:14px;color:var(--fg)}
+.fp-rv-tot b{color:var(--cm,#E7B93E)}
+.dsh .fp-rv .fp-rv-back{min-height:42px;background:none;border:1px solid var(--line);color:var(--fg);font-weight:600}
+@media (max-width:340px){.fp-rv-i{grid-template-columns:1fr}.fp-rv-q{justify-content:flex-end}}
+
 /* 2 dic 2026 · recorrido guiado para clientes nuevos (ver tutorial.js). Tarjeta «Atardecer» con el color de cada pestaña.
    Movimiento solo con transform y opacity: el foco viaja (FLIP), se tapa y destapa con un fundido, la tarjeta entra de lado. */
 #tbTour{position:fixed;inset:0;z-index:9998;touch-action:none;overscroll-behavior:contain;opacity:0;transition:opacity .3s ease;

@@ -3409,6 +3409,12 @@ body.ord-on{-webkit-user-select:none;user-select:none}
 .ses-more[open]>summary::after{transform:rotate(180deg)}
 .ses-more[open]>summary{margin-bottom:10px}
 .ses-more>.dx-card{margin-top:12px}
+/* 4 dic: con un nombre de día largo la tarjeta ocupaba todo el ancho y se cortaba: máx. 220 px y «…» */
+.wk-ses-b{max-width:220px}
+.wk-ses-b b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 4 dic (mejora 6): pastillas de día con nombre largo: «…» */
+.td-pills .td-p{max-width:min(240px,72vw)}
+.td-p .td-pn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 /* ---------- 6 nov 2026 (noche) · Dieta compacta y fija ----------
    Cada alimento es una fila de alto fijo: nombre (+ una línea debajo) · gramos · ↺ · ✕.
@@ -3984,6 +3990,8 @@ body .hub-grid .hc .hc-ic,body .hub-grid .hc.big .hc-ic{grid-row:1/-1;align-self
   :root body[data-screen="client"][data-who="client"] .hub-hero{padding-top:calc(18px + env(safe-area-inset-top))}
   :root body[data-screen="client"][data-who="client"] .p-top{padding-top:calc(12px + env(safe-area-inset-top));min-height:calc(124px + env(safe-area-inset-top))}
   :root body[data-screen="client"][data-who="client"] :is(.hub-acts,.p-top .p-acts){top:calc(14px + env(safe-area-inset-top))}
+  /* 4 dic: en tablet (601-880 px) seguía el translateY(-50%) de la regla general y el calendario salía cortado por arriba en Entreno, Dieta y Progreso */
+  :root body[data-screen="client"][data-who="client"] .p-top .p-acts{transform:none}
   :root body[data-screen="client"][data-who="client"] .tb-copy{display:none}
 }
 /* 9 nov (2): lo mismo en el administrador (móvil): sin margen alrededor y la cabecera verde del Panel de borde a borde,
@@ -4207,6 +4215,10 @@ body .sx-sel.sx-ph .sx-sb .tw{background:none;box-shadow:none;clip-path:none;pad
 .nv-wbsc.on{border-color:#c78ce0;background:#a46ab933}
 .nv-wbsc:focus-visible{outline:2px solid #efbc77;outline-offset:2px}
 .nv-wbft{display:flex;align-items:center;justify-content:space-between;gap:10px}
+/* 4 dic: en ordenador las 5 caritas de «¿Qué tal has dormido?» salían de más de 200 px cada una */
+@media (min-width:761px){.nv-wbs,.nv-wbl{width:100%;max-width:620px}}
+/* 4 dic: con un nombre de día largo el título ocupaba 3-4 líneas y «CUANDO QUIERAS» se salía por arriba de la foto: máx. 2 líneas */
+.nv-hc strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
 
 /* 11 nov: campanita de avisos (src/campana.js) */
 .cp-bell{position:relative;flex:none;width:42px;height:42px;display:grid;place-items:center;padding:0;cursor:pointer;color:#f5f3f7;border-radius:15px;
@@ -5108,6 +5120,24 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .gh5-bbr .gh5-n{font-size:24px}
 .gh5-bat{flex:1;height:14px;border-radius:8px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
 .gh5-bat i{position:absolute;top:0;bottom:0;border-radius:8px;background:linear-gradient(90deg,#3fb6ff,#4cd39a)}
+/* 4 dic: tarjetas que se tocan para ver qué significan + aviso de día incompleto */
+#gmx [data-xa="gh5Inf"]{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s ease,opacity .12s ease}
+#gmx [data-xa="gh5Inf"]:active{transform:scale(.97);opacity:.85}
+#gmx .gh5-part{margin:0;padding:10px 13px;font-size:12.5px;line-height:1.4;color:var(--gx-m);border-color:rgba(242,184,75,.35)}
+#gmx .gh5-part b{display:block;color:var(--gh5-w,#f2b84b);font-size:13px;margin-bottom:2px}
+.gh5-inf{display:grid;gap:10px;font-size:14px;line-height:1.45}
+.gh5-inf p{margin:0}
+.gh5-ic{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gh5-ic span{display:grid;gap:2px;padding:9px 10px;border-radius:12px;background:rgba(127,127,127,.1);min-width:0}
+.gh5-ic small{font-size:11.5px;opacity:.75}
+.gh5-ic b{font-size:20px;font-variant-numeric:tabular-nums}
+.gh5-ic em{font-style:normal;font-size:11.5px;opacity:.75}
+.gh5-ic .w b{color:#d9962a}.gh5-ic .g b{color:#2fae78}
+.gh5-ib{padding:10px 12px;border-radius:12px;background:rgba(127,127,127,.1)}
+.gh5-ib b{display:block;margin-bottom:2px}
+.gh5-ib.w{background:rgba(242,184,75,.14)}.gh5-ib.g{background:rgba(76,211,154,.14)}
+.gh5-ih{margin:4px 0 -4px;font-size:13px;letter-spacing:.02em}
+.gh5-src{font-size:12px;opacity:.65}
 
 /* 2 dic 2026: ficha de actividad profesional (src/garmin6.js). Siempre oscura como el espacio Garmin. Animación solo transform/opacidad. */
 #gmx .gx6{display:grid;gap:12px;min-width:0;--x6c:#121a1b;--x6l:rgba(255,255,255,.075);--x6m:#8a9b99;--x6t:#eef2f1;--x6a:#4fc6b4;--x6g:#d8b14a;--x6o:#f08a4b}
@@ -6765,6 +6795,8 @@ body.at-on:not(.at-lt) .tb-ch .rvc.late{color:#fff}
 .at-hero .at-ci .ci-tr{color:#fff;padding:6px 2px}
 .at-hero .at-ci .ci-tr small,.at-hero .at-ci .ci-nx{color:rgba(255,255,255,.72)}
 .at-hero .at-ci .ci-nx{margin:4px 0 0;text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+/* 4 dic: franja de resumen del Escritorio en claro: fondo granate como las tarjetas (antes letra clara sobre el melocotón, no se leía) */
+body.at-on.at-lt .tb-brief{background:linear-gradient(90deg,rgba(255,138,107,.14),rgba(255,138,107,0) 70%),#22111A}
 
 /* 25/11 · pulido visual del entrenador */
 #newform .nf-p>label.btn{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;width:auto;text-align:center}
@@ -11871,6 +11903,8 @@ html[data-tbl] .p-dock .pd-ic svg{filter:drop-shadow(0 1px 0 #fff) drop-shadow(0
 .rn-row.rn-row-no{border-left-color:var(--line);background:transparent}
 .rn-row.rn-row-no .rn-row-t{opacity:.55}
 .rn-row.rn-row-pend{border-left-color:var(--line)}
+/* 4 dic: en ordenador, con solo 2 tarjetas en «¿Por dónde empezamos hoy?» quedaba un hueco vacío a la derecha: ahora ocupan media fila cada una */
+@media (min-width:1001px){.hub-grid>.hc:first-child:nth-last-child(2),.hub-grid>.hc:first-child:nth-last-child(2)+.hc{grid-column:span 3}}
 .rp{--rp-fg:#1d2b30;--rp-mu:#6B7C85;--rp-ln:#E3E9EA;--rp-ac:#2A9D8F;--rp-nv:#264653;--rp-up:#1B7F47;--rp-dn:#C2410C;color:var(--rp-fg);font:400 11.5px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .rp *{box-sizing:border-box}
 .rp-pg{position:relative;width:210mm;min-height:297mm;padding:15mm 15mm 20mm;background:#fff;margin:0 auto 16px;box-shadow:0 2px 14px rgba(0,0,0,.12);overflow:hidden}

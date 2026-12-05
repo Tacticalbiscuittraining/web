@@ -4234,6 +4234,11 @@ body .sx-sel.sx-ph .sx-sb .tw{background:none;box-shadow:none;clip-path:none;pad
 .nv-hc>span:not(.nv-go){font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .nv-hc .nv-go{margin:2px 0 0;padding:8px 18px;font-size:14.5px}
 .nv-hero:has(.nv-hp) .nv-hc small{padding-right:215px}
+/* 5 dic · línea de Garmin dentro del resultado de «¿Cómo estás hoy?» */
+.nv-wbgx{display:flex;align-items:center;gap:11px;width:100%;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:inherit;font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.nv-wbgx:active{transform:scale(.98)}
+.nv-wbgx .nv-wbr{display:flex;flex-direction:column;gap:1px}.nv-wbgx b{color:#f9f6ff;font-size:14px}.nv-wbgx small{font-size:13px}
+.nv-wbgr{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;color:#fff;background:radial-gradient(closest-side,#23122f 76%,transparent 78%),conic-gradient(var(--nvk) var(--p),rgba(255,255,255,.12) 0)}
 
 /* 11 nov: campanita de avisos (src/campana.js) */
 .cp-bell{position:relative;flex:none;width:42px;height:42px;display:grid;place-items:center;padding:0;cursor:pointer;color:#f5f3f7;border-radius:15px;

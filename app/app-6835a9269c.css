@@ -7580,6 +7580,22 @@ a.hx-pl{text-decoration:none;color:inherit}
 .rs-ch button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}
 .rs-ch button[aria-pressed=true]{background:var(--pro-c,#2f7de1);border-color:var(--pro-c,#2f7de1);color:#fff}
 
+/* 5 dic 2026 · «Tu próxima cita» con confirmar, pedir cambio, lista de espera y hueco libre (src/pro-recordar-cli.js) */
+.ci-cc .rc-cx,.ci-cc .rc-of{flex:1 0 100%;min-width:0}
+.rc-cx .rc-bt,.rc-of .rc-bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.rc-cx .rc-bt .btn,.rc-of .rc-bt .btn{flex:1 1 0;min-height:42px}
+.rc-cf{margin:0;font-size:14px;line-height:1.4}
+.rc-cf.rc-ok{color:#2f9a68;font-weight:700}
+.rc-cf.rc-cb{opacity:.85}
+.rc-cf .linkbtn{margin-left:6px;font-weight:600}
+.rc-wl{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;opacity:.85}
+.rc-wl input{width:18px;height:18px;accent-color:var(--pro-c,#2f7de1)}
+.rc-of{display:flex;flex-direction:column;gap:6px;margin-top:4px;padding:12px 14px;border-radius:14px;background:color-mix(in oklab,var(--pro-c,#2f7de1) 13%,transparent);border:1px solid color-mix(in oklab,var(--pro-c,#2f7de1) 35%,transparent)}
+.rc-of>b{font-size:15px}
+.rc-of>span{font-size:14px;opacity:.85}
+.rc-of.rc-of-no{background:color-mix(in oklab,#c2412d 10%,transparent);border-color:color-mix(in oklab,#c2412d 30%,transparent)}
+.rc-cf.rc-lt .linkbtn{margin-left:0}
+
 /* 28 nov: aviso de ejercicios nuevos de otros entrenadores (solo Robert, en el Panel) */
 .la-c h2{display:flex;align-items:center;gap:8px}
 .la-s{margin:0 0 10px;font-size:13px}

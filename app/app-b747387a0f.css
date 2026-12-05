@@ -8593,7 +8593,7 @@ details.d5-mac{margin-top:-6px;animation:d5In .3s cubic-bezier(.32,.72,0,1)}
   .lp-chip.on{border-color:#ffb38a;background:rgba(255,179,138,.14)}}
 /* 5 dic noche: cabecera de Inicio (opción B de Robert): foto del cliente grande + saludo, logo pequeño arriba a la derecha, botones con nombre debajo */
 .hub .hub-hero.lp-hd{display:flex;flex-direction:column}
-.hub .lp-hd>.lp-lg{position:absolute;top:14px;right:14px;z-index:2;width:44px!important;height:44px!important;border-radius:50%;margin:0!important}
+.hub .lp-hd>.lp-lg{position:absolute;top:14px;right:14px;z-index:2;width:52px;height:52px;border-radius:50%;margin:0}
 .hub .lp-hd .hub-id{padding-right:0!important}
 .hub .lp-hd .hub-eye{padding-right:52px}
 .hub .lp-hd .hub-id h2,.hub .lp-hd .hub-goal{padding-right:0!important}
@@ -8625,6 +8625,24 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me .avatar{width:42px!
 html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none!important}
 /* el logo baja con la zona segura del iPhone, como los iconos de antes */
 .hub .lp-hd>.lp-lg{top:calc(14px + env(safe-area-inset-top,0px))!important}
+/* 5 dic noche: el entreno de hoy dentro de «Tu día», con el mismo aire que «Ahora toca» */
+.pe-day .nv-hero.lp-tr{height:auto!important;min-height:0!important;margin:12px 0 0!important;border-radius:18px;background:rgba(14,12,9,.72);box-shadow:inset 0 0 0 1px rgba(95,211,196,.22)!important;overflow:hidden}
+.pe-day .nv-hero.lp-tr>img{inset:auto!important;left:14px!important;top:14px!important;width:64px!important;height:64px!important;border-radius:14px;z-index:0!important;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.pe-day .nv-hero.lp-tr>.nv-hs,.pe-day .nv-hero.lp-tr>.nv-hl{display:none!important}
+.pe-day .nv-hero.lp-tr .nv-hc{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:4px;padding:14px 14px 14px 92px!important;min-height:92px;box-sizing:border-box}
+.pe-day .nv-hero.lp-tr .nv-hc small{grid-column:1/-1;margin:0!important;padding:0!important;font-size:11.5px;line-height:1.2;letter-spacing:.08em}
+.pe-day .nv-hero.lp-tr .nv-hc strong{grid-column:1/-1;font-size:19px!important;line-height:1.15!important;text-shadow:none}
+.pe-day .nv-hero.lp-tr .lp-trp{position:static!important;grid-column:1/-1;justify-self:start;margin:2px 0 0;font-size:11.5px;line-height:16px;padding:3px 10px;white-space:normal}
+.pe-day .nv-hero.lp-tr .nv-hc>span:not(.nv-go):not(.lp-trp){grid-column:1;margin:2px 0 0!important}
+.pe-day .nv-hero.lp-tr .nv-hc .nv-go{grid-column:2;margin:2px 0 0!important;padding:7px 14px!important;font-size:14px!important;white-space:nowrap}
+/* logo de arriba a la derecha (Robert): un pelín más grande, con relieve y siempre vivo (balanceo suave + brillo que cruza despacio). Solo transform/opacity */
+.hub .lp-hd>.lp-lg{display:block;overflow:hidden;isolation:isolate;box-shadow:0 0 0 1.5px rgba(255,255,255,.55),0 0 0 4px rgba(0,0,0,.25),0 10px 22px rgba(30,0,15,.55),0 3px 6px rgba(0,0,0,.45);animation:lpLgF 7s ease-in-out infinite;will-change:transform}
+.hub .lp-hd>.lp-lg>.emblem{position:absolute;inset:0;width:100%!important;height:100%!important;margin:0!important;border-radius:50%;box-shadow:none!important;display:block}
+.hub .lp-hd>.lp-lg::before{content:'';position:absolute;inset:0;border-radius:50%;z-index:1;pointer-events:none;background:radial-gradient(120% 80% at 50% -10%,rgba(255,255,255,.42) 0%,rgba(255,255,255,.08) 45%,transparent 60%),radial-gradient(90% 60% at 50% 115%,rgba(0,0,0,.45),transparent 70%);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),inset 0 -2px 4px rgba(0,0,0,.45)}
+.hub .lp-hd>.lp-lg::after{content:'';position:absolute;top:-20%;bottom:-20%;left:0;width:45%;z-index:2;pointer-events:none;background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.55) 50%,transparent 100%);transform:translateX(-160%) skewX(-18deg);opacity:.85;animation:lpLgS 6s cubic-bezier(.45,0,.25,1) infinite 1.2s}
+@keyframes lpLgF{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-2px) rotate(3deg)}}
+@keyframes lpLgS{0%,62%{transform:translateX(-160%) skewX(-18deg)}88%,100%{transform:translateX(330%) skewX(-18deg)}}
+@media (prefers-reduced-motion:reduce){.hub .lp-hd>.lp-lg,.hub .lp-hd>.lp-lg::after{animation:none}}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

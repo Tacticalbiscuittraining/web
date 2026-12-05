@@ -8226,6 +8226,145 @@ body .xm-fig.xm-atl .xm-z.la{fill:var(--xm-a,#e9a23b);stroke:#b8791f}
 body .xm-fig.xm-atl .xm-z.lr{fill:var(--xm-r,#d9534f);stroke:#a8332f}
 body .xm-fig.xm-atl .xm-z.sel{fill:var(--teal,#2FB3A3);stroke:#fff;stroke-width:4}
 
+/* ---------- 5 dic 2026 · Entreno: mejoras 1, 2 y 3 (src/entreno-mas.js) ---------- */
+/* 2 · aviso del dolor plegado: una línea con zona, número y lo que hay que hacer; abierto, lo de siempre */
+.xm-ex.xm-fold{display:block;padding:0;overflow:hidden}
+.xm-fold>.xm-sum{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.xm-fold>.xm-sum:focus-visible{outline:2px solid var(--teal);outline-offset:-2px;border-radius:10px}
+.xm-fold>.xm-sum>.xi{flex:none;width:20px;height:20px}
+.xm-fold .xm-sx{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.xm-fold .xm-sx b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xm-fold .xm-sx small{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xm-fold.lr .xm-sx small{color:var(--xm-r)}
+.xm-chv{flex:none;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);opacity:.55;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.xm-fold.open>.xm-sum .xm-chv,.exo-l.xl-open>.xl-t .xm-chv{transform:rotate(-135deg) translate(-2px,-2px)}
+.xm-fold>.xm-bd{display:none;gap:8px;padding:0 12px 12px}
+.xm-fold.open>.xm-bd{display:grid;grid-template-columns:minmax(0,1fr);animation:xmIn .28s cubic-bezier(.22,1,.36,1) both}
+.xm-fold.open>.xm-sum .xm-sx small{opacity:0}
+@keyframes xmIn{from{opacity:0;transform:translateY(-6px)}}
+/* 2 · técnica y foto en una píldora, al lado de «Trabaja …» */
+.tx-b .exo-l.xl-f:not(.xl-open){display:flex!important;flex-direction:row!important;flex-wrap:wrap;align-items:center;gap:8px}
+.tx-b .exo-l.xl-f:not(.xl-open)>.exo-m,.tx-b .exo-l.xl-f:not(.xl-open)>.tech{display:none!important}
+.tx-b .exo-l.xl-f:not(.xl-open)>.mxe-cmp{flex:1 1 170px;margin:0!important;min-width:0}
+.tx-b .exo-l.xl-f:not(.xl-open)>.mxe-cmp[open]{flex-basis:100%}
+.exo-l.xl-f>.xl-t{all:unset;flex:none!important;width:auto!important;box-sizing:border-box;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;font:600 13.5px/1 var(--font,inherit);color:var(--fg);background:color-mix(in srgb,var(--fg) 5%,transparent);border:1px solid color-mix(in srgb,var(--fg) 12%,transparent);cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.exo-l.xl-f>.xl-t:focus-visible{outline:2px solid var(--teal)}
+.exo-l.xl-f>.xl-t .xm-chv{margin-left:2px}
+.tx-b .exo-l.xl-f.xl-open>.xl-t{grid-column:1/-1;justify-self:start;margin-bottom:6px}
+.tx-b .exo-l.xl-f.xl-open>.exo-m,.tx-b .exo-l.xl-f.xl-open>.tech{animation:xmIn .28s cubic-bezier(.22,1,.36,1) both}
+@media (prefers-reduced-motion:reduce){.xm-fold.open>.xm-bd,.tx-b .exo-l.xl-f.xl-open>.exo-m,.tx-b .exo-l.xl-f.xl-open>.tech{animation:none}.xm-chv{transition:none}}
+/* 2 · técnica + pauta en UNA tarjeta con la foto del ejercicio de fondo (oscurecida, se funde hacia la izquierda) */
+@media (max-width:899px){
+  #main .tx-b .exo-body.xl-c{display:grid!important;grid-template-columns:minmax(0,1fr);row-gap:0}
+  #main .tx-b .exo-body.xl-c>.exo-l{grid-row:1;grid-column:1;position:relative;z-index:1;padding:12px 12px 4px;margin:0!important}
+  #main .tx-b .exo-body.xl-c>.rx{grid-row:2;grid-column:1;position:relative;z-index:1;background:none!important;margin:0 0 12px!important}
+  #main .tx-b .exo-body.xl-c>:not(.exo-l):not(.rx){grid-column:1}
+  #main .tx-b .exo-body.xl-c::before,#main .tx-b .exo-body.xl-c::after{content:'';grid-row:1/3;grid-column:1;align-self:stretch;border-radius:18px;margin-bottom:12px;pointer-events:none}
+  #main .tx-b .exo-body.xl-c::before{background:color-mix(in srgb,var(--fg) 5%,var(--surface,#0f1f21));border:1px solid color-mix(in srgb,var(--fg) 8%,transparent)}
+  #main .tx-b .exo-body.xl-c::after{justify-self:end;width:68%;background:var(--xl-img) center 30%/cover no-repeat;opacity:.42;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%);filter:saturate(.8);transition:opacity .3s}
+  #main .tx-b .exo-body.xl-c:has(.xl-open)::after{opacity:.1}
+  #main .tx-b .exo-body.xl-c .xl-t,#main .tx-b .exo-body.xl-c .mxe-cmp:not([open])>summary{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  #main .tx-b .exo-body.xl-c .mxe-cmp:not([open]){background:color-mix(in srgb,var(--fg) 6%,transparent)!important;border:1px solid color-mix(in srgb,var(--fg) 12%,transparent)!important;border-radius:999px!important}
+  #main .tx-b .exo-body.xl-c .mxe-cmp:not([open])>summary{min-height:44px;padding:0 12px 0 8px;border-radius:999px}
+  #main .tx-b .exo-body.xl-c .rx-why,#main .tx-b .exo-body.xl-c .rx-h,#main .tx-b .exo-body.xl-c .rx-m{background:none!important}
+}
+#main .tx-b .exo-body.xl-c .mxe-cmp:not([open]) .mxe-mini,#main .tx-b .exo-body.xl-c .mxe-cmp:not([open]) .mxe-sm>b:first-child{display:none!important}
+/* A · «Peso corporal» como píldora pequeña en la línea de «Tu turno», a la izquierda de «Cambiar»; «Última vez» debajo del título */
+#main .tx-b .exo-r.todo:has(>.exo-opt>.bw-t):has(>.exo-opt>.x-swb)>.todo-h{flex-direction:column!important;align-items:flex-start!important;padding-right:212px;gap:1px}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.bw-t):has(>.exo-opt>.x-swb)>.todo-h .todo-lv{font-size:11.5px;margin:0!important}
+#main .tx-b .exo-r.todo>.exo-opt>.x-swb{width:94px;justify-content:center}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.exo-opt>.bw-t{position:absolute;top:9px;right:112px;z-index:2;margin:0!important;min-height:30px!important;height:30px;padding:0 11px 0 6px!important;gap:6px;font-size:0!important;border-radius:999px;display:inline-flex;align-items:center;width:auto}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.exo-opt>.bw-t::after{content:"Corporal";font-size:12.5px;font-weight:600}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.exo-opt>.bw-t .tsw{transform:scale(.72);transform-origin:left center;margin-right:-8px}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.exo-opt:not(:has(>:not(.x-swb):not(.bw-t))){display:contents}
+/* C · una sola línea por serie: sin «· objetivo» y sin «Pautado …» cuando lo que marcas es lo pautado */
+#main .tx-b .exo-r.todo>.setrow2.sp2 .sg-ob{display:none}
+#main .tx-b .exo-r.todo>.setrow2.sp2.xl-eq .sg-r{display:none!important}
+/* B · cifra rara en ámbar con «¿Seguro?» */
+#main .tx-b .esv .esp.xl-odd b,#main .tx-b .esv .esp.xl-odd .sg-drum{color:#F2B33D!important}
+#main .tx-b .esv .esp.xl-odd{position:relative}
+#main .tx-b .esv .esp.xl-odd::before{content:"¿Seguro?";position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);font:700 9.5px/1 var(--f-body,inherit);letter-spacing:.06em;color:#F2B33D;white-space:nowrap;pointer-events:none}
+#main .tx-b .setrow2.xl-ask{animation:xlAsk .5s cubic-bezier(.36,.07,.19,.97)}
+@keyframes xlAsk{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+/* D · final del ejercicio compacto: «+ Añadir serie» y «Nota y RIR» en una fila; sin la frase de ayuda */
+#main .tx-b .exo-r.todo{flex-direction:row!important;flex-wrap:wrap!important}
+#main .tx-b .exo-r.todo>*{flex:0 0 100%;min-width:0}
+#main .tx-b .exo-r.todo>.add-set,#main .tx-b .exo-r.todo>.add-set+.exo-more:not([open]){flex:1 1 0}
+#main .tx-b .exo-r.todo>.add-set+.exo-more:not([open]){margin-left:8px}
+#main .tx-b .exo-r.todo>.add-set+.exo-more:not([open])>summary{min-height:44px;padding-top:6px;padding-bottom:6px}
+#main .tx-b .exo-r.todo>.add-set+.exo-more:not([open]) .nb-t small{display:none}
+#main .tx-b .exo-r.todo>.fin-h{display:none}
+@media (prefers-reduced-motion:reduce){#main .tx-b .setrow2.xl-ask{animation:none}}
+#main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.ex-skip{display:none}
+#xSheet .x-shb>.xl-skip{width:100%;margin-top:16px;min-height:46px;color:var(--muted);background:transparent;border:1px dashed color-mix(in srgb,var(--fg) 18%,transparent)}
+/* 1 · progreso del ejercicio (dentro de la tarjeta de la pauta) */
+.tx-b .rx>.xl-prog{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:10px 12px 4px}
+.xl-prog .xl-pt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
+.xl-prog .xl-pt small{font-size:11.5px;color:var(--muted)}
+.xl-prog .xl-pt small:first-child{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:10px;color:var(--teal,#40E0D0)}
+.xl-prog .xl-pt b{font:700 22px/1.1 var(--f-disp,'Barlow Condensed',sans-serif);color:var(--fg)}
+.xl-prog .xl-sp{flex:none;overflow:visible}
+.xl-prog .xl-sp polyline{stroke-dasharray:400;stroke-dashoffset:400;animation:xlDraw .9s .1s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes xlDraw{to{stroke-dashoffset:0}}
+.xl-prog .xl-rec{flex:0 0 auto;max-width:100%;padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:600;color:#FFD38A;background:linear-gradient(90deg,rgba(255,196,87,.18),rgba(255,138,107,.14));border:1px solid rgba(255,196,87,.35)}
+@media (prefers-reduced-motion:reduce){.xl-prog .xl-sp polyline{animation:none;stroke-dashoffset:0}}
+.tx-b .rx:has(>.xl-prog)>.xl-prog{grid-row:1}
+.tx-b .rx:has(>.xl-prog)>.rx-why{grid-row:2!important}
+.tx-b .rx:has(>.xl-prog)>.rx-h{grid-row:3!important}
+.tx-b .rx:has(>.xl-prog)>.rx-m{grid-row:3!important}
+/* 3 · lista viva */
+#main .xl-bar{margin:2px 2px 12px}
+.xl-bar .xl-bt{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.xl-bar small{display:block;font-size:11.5px;color:var(--muted)}
+.xl-bar .xl-bt>div:first-child small{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:10px;color:var(--teal,#40E0D0)}
+.xl-bar b{display:block;font:700 21px/1.15 var(--f-disp,'Barlow Condensed',sans-serif);color:var(--fg)}
+.xl-bar .xl-br{text-align:right}.xl-bar .xl-br b{color:var(--teal,#40E0D0)}
+.xl-bar.all .xl-br b{color:#2FD27A}
+.xl-bar .xl-bp{height:6px;margin-top:8px;border-radius:9px;background:color-mix(in srgb,var(--fg) 9%,transparent);overflow:hidden}
+.xl-bar .xl-bp>i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#40E0D0,#2FD27A);transition:width .6s cubic-bezier(.22,1,.36,1)}
+#main .tx-l .xl-rg{position:relative;flex:none;display:inline-grid;place-items:center;padding:3px;border-radius:50%;background:conic-gradient(var(--xl-rc,#FF8A6B) var(--p,0%),color-mix(in srgb,var(--fg) 13%,transparent) 0);transition:--p .5s}
+#main .tx-l .xl-rg[data-st=d]{--xl-rc:#2FD27A}
+#main .tx-l .xl-rg>.tx-ph{border-radius:50%!important;border:2px solid var(--bg,#0b1a1c);display:block;object-fit:cover}
+#main .tx-l .xl-rg>.xl-rn{display:none}
+#main .tx-l .tx.xl-now:not(.open){box-shadow:0 0 0 1.5px rgba(255,138,107,.6),0 10px 28px -10px rgba(255,138,107,.35);animation:xlBr 2.6s ease-in-out infinite}
+@keyframes xlBr{50%{box-shadow:0 0 0 1.5px rgba(255,138,107,.35),0 10px 34px -8px rgba(255,138,107,.5)}}
+#main .tx-l .xl-ah{display:block;margin-bottom:1px;font:700 10px/1 var(--f-body,inherit);letter-spacing:.14em;text-transform:uppercase;color:#FF8A6B}
+#main .tx-l .tx.done:not(.open)>.tx-h{opacity:.78}
+@media (prefers-reduced-motion:reduce){#main .tx-l .tx.xl-now:not(.open){animation:none}.xl-bar .xl-bp>i{transition:none}}
+/* chips en una fila (sustituye al aviso plegado y a las píldoras con flecha) */
+#main .tx-b .exo:has(>.exo-body.xl-c)>.xm-ex.xm-fold{display:none!important}
+#main .tx-b .exo-body.xl-c .exo-l>.xl-t,#main .tx-b .exo-body.xl-c .exo-l>.mxe-cmp,#main .tx-b .exo-body.xl-c .exo-l>.exo-m,#main .tx-b .exo-body.xl-c .exo-l>.tech{display:none!important}
+#main .tx-b .exo-body.xl-hc>.exo-l{padding-bottom:0}
+.xl-chips{flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:1px}
+.xl-chips::-webkit-scrollbar{display:none}
+.xl-ch{all:unset;box-sizing:border-box;flex:none;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;font:600 13px/1 var(--f-body,inherit);color:var(--fg);white-space:nowrap;cursor:pointer;
+  background:color-mix(in srgb,var(--fg) 8%,transparent);border:1px solid color-mix(in srgb,var(--fg) 13%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);-webkit-tap-highlight-color:transparent;transition:transform .12s}
+.xl-ch:active{transform:scale(.96)}.xl-ch:focus-visible{outline:2px solid var(--teal)}
+.xl-ch .xi{width:16px;height:16px}
+.xl-ch.xl-mol.la{color:#FFC98A;background:rgba(224,160,48,.16);border-color:rgba(224,160,48,.45)}
+.xl-ch.xl-mol.lr{color:#FFB3A6;background:rgba(229,83,61,.2);border-color:rgba(229,83,61,.6);animation:xlBr 2.6s ease-in-out infinite}
+.xl-ch.xl-mol.lg{color:#9FE3C4}
+#xSheet .xl-sh .xm-fold>.xm-sum{display:none}
+#xSheet .xl-sh .xm-fold{border:0;background:none;margin:0}
+#xSheet .xl-sh .xm-fold>.xm-bd{padding:0}
+#xSheet .xl-ims{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin:6px 0 12px}
+#xSheet .xl-ims img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+#xSheet .xl-tx{margin:0;font-size:15.5px;line-height:1.5}
+#xSheet .xl-mxs>summary{display:none}
+#xSheet .xl-mxs{border:0!important;background:none!important}
+@media (prefers-reduced-motion:reduce){.xl-ch.xl-mol.lr{animation:none}}
+.xl-ch small{font-size:12px;opacity:.6;font-weight:600}
+/* 5 dic (Robert): series sin texto de más: sin «Ahora», «Siguiente», «Serie N» ni «✓ Hecha»; «antes» solo si esa serie fue distinta */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal::before{content:none!important;display:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal>small{font-size:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal>small .sg-pv{font-size:0!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal>small .sg-pv i{font-size:11.5px;font-style:normal;letter-spacing:.04em;opacity:.7}
+#main .tx-b .exo-r.todo>.setrow2.sp2>.sgoal>small .sg-pv i::before{content:"antes "}
+#main .tx-b .exo-r.todo>.setrow2.sp2.xl-pvs .sg-pv{display:none!important}
+#main .tx-b .exo-r.todo>.setrow2.sp2.xl-ng>.sgoal{display:none!important}
+#main .tx-b .exo-r.todo .todo-lv .xl-lvp{white-space:nowrap}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

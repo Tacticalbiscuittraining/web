@@ -8619,6 +8619,12 @@ details.d5-mac{margin-top:-6px;animation:d5In .3s cubic-bezier(.32,.72,0,1)}
 .hub .lp-hd .hub-id>.lp-me{position:relative!important;top:auto!important;right:auto!important;left:auto!important;bottom:auto!important}
 .hub .lp-hd .hub-id>.lp-me .avatar:not(.av-ph){background:linear-gradient(140deg,#ffb36b 0%,#e8576f 55%,#7d2a63 100%)!important;color:#fff!important;font-family:var(--f-head,inherit);font-weight:700;letter-spacing:.02em;text-shadow:0 1px 6px rgba(60,0,30,.45);box-shadow:0 0 0 2px rgba(255,255,255,.85),0 0 0 6px rgba(255,255,255,.14),0 10px 24px rgba(40,0,20,.45)!important}
 .hub .lp-hd .hub-id>.lp-me:has(.avatar:not(.av-ph))::after{content:'';position:absolute;right:-3px;bottom:-3px;width:24px;height:24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237d2a63' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 8h3l2-3h6l2 3h3v11H4z'/%3E%3Ccircle cx='12' cy='13' r='3.5'/%3E%3C/svg%3E") center/15px no-repeat;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+/* 5 dic noche: con marco/medalla de vestuario (solo clientes de Robert) la foto se encoge y el marco cabe en su hueco de 84 px, sin pisar el texto */
+html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me{width:84px!important;height:84px!important;display:grid!important;place-items:center}
+html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me .avatar{width:42px!important;height:42px!important;font-size:15px!important}
+html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none!important}
+/* el logo baja con la zona segura del iPhone, como los iconos de antes */
+.hub .lp-hd>.lp-lg{top:calc(14px + env(safe-area-inset-top,0px))!important}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

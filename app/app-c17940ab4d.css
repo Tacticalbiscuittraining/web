@@ -8591,6 +8591,34 @@ details.d5-mac{margin-top:-6px;animation:d5In .3s cubic-bezier(.32,.72,0,1)}
   .lp-chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 15px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:inherit;font-weight:600;font-size:15px;line-height:1;font-family:inherit;cursor:pointer}
   .lp-chip b{color:#ffb38a}
   .lp-chip.on{border-color:#ffb38a;background:rgba(255,179,138,.14)}}
+/* 5 dic noche: cabecera de Inicio (opción B de Robert): foto del cliente grande + saludo, logo pequeño arriba a la derecha, botones con nombre debajo */
+.hub .hub-hero.lp-hd{display:flex;flex-direction:column}
+.hub .lp-hd>.lp-lg{position:absolute;top:14px;right:14px;z-index:2;width:44px!important;height:44px!important;border-radius:50%;margin:0!important}
+.hub .lp-hd .hub-id{padding-right:0!important}
+.hub .lp-hd .hub-eye{padding-right:52px}
+.hub .lp-hd .hub-id h2,.hub .lp-hd .hub-goal{padding-right:0!important}
+.hub .lp-hd .hub-id>.lp-me{position:static!important;flex:none;padding:0!important;border:0!important;background:none!important;width:auto;height:auto}
+.hub .lp-hd .hub-id>.lp-me>span:not(.avatar){display:none!important}
+.hub .lp-hd .hub-id>.lp-me .avatar{width:64px!important;height:64px!important;font-size:22px!important}
+.hub .lp-hd .hub-eye .hub-ph{display:block}
+.hub .lp-hd>.hub-acts.lp-btns{position:static!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap;align-items:center;gap:8px!important;margin-top:16px;grid-template-areas:none!important;transform:none!important}
+.hub .lp-hd>.lp-btns>*{grid-area:auto!important;margin:0!important;position:relative!important;top:auto!important;right:auto!important;left:auto!important}
+.hub .lp-hd>.lp-btns>.gx7-go,.hub .lp-hd>.lp-btns>.nv-ghq{order:1}.hub .lp-hd>.lp-btns>.p-cal{order:2}.hub .lp-hd>.lp-btns>.cp-bell:not(.gx7-go):not(.nv-ghq){order:3}
+.hub .lp-hd>.lp-btns>.gx7-go,.hub .lp-hd>.lp-btns>.p-cal{width:auto!important;height:42px!important;border-radius:999px!important;display:inline-flex!important;flex-direction:row!important;align-items:center;gap:8px;padding:0 15px 0 6px!important;background:rgba(20,10,20,.42)!important;border:1px solid rgba(255,255,255,.16)!important;color:#fff!important;font-family:var(--f-body,system-ui);font-size:14px;font-weight:600;box-shadow:none!important}
+.hub .lp-hd>.lp-btns>.p-cal{padding-left:12px!important}
+.hub .lp-hd>.lp-btns>.p-cal svg{width:22px!important;height:22px!important}
+.hub .lp-hd>.lp-btns>.p-cal span{display:inline!important}
+.hub .lp-hd>.lp-btns>.gx7-go img{position:static!important;width:30px!important;height:30px!important;border-radius:8px;flex:none}
+.hub .lp-hd>.lp-btns>.gx7-go::before,.hub .lp-hd>.lp-btns>.gx7-go::after{display:none!important}
+.hub .lp-hd>.lp-btns>.gx7-go .lp-bl{position:relative;z-index:3}
+.hub .lp-hd>.lp-btns{flex-wrap:nowrap!important}
+.hub .lp-hd>.lp-btns>.gx7-go,.hub .lp-hd>.lp-btns>.p-cal{flex:1 1 0;max-width:172px;justify-content:center;padding:0 14px 0 6px!important}
+.hub .lp-hd>.lp-btns>.p-cal svg{width:30px!important;height:30px!important;padding:3px;box-sizing:border-box}
+.hub .lp-hd .hub-eye .lp-sep{display:none}
+/* sin foto: iniciales sobre degradado cálido con aro y un 📷 pequeño que invita a poner la foto */
+.hub .lp-hd .hub-id>.lp-me{position:relative!important;top:auto!important;right:auto!important;left:auto!important;bottom:auto!important}
+.hub .lp-hd .hub-id>.lp-me .avatar:not(.av-ph){background:linear-gradient(140deg,#ffb36b 0%,#e8576f 55%,#7d2a63 100%)!important;color:#fff!important;font-family:var(--f-head,inherit);font-weight:700;letter-spacing:.02em;text-shadow:0 1px 6px rgba(60,0,30,.45);box-shadow:0 0 0 2px rgba(255,255,255,.85),0 0 0 6px rgba(255,255,255,.14),0 10px 24px rgba(40,0,20,.45)!important}
+.hub .lp-hd .hub-id>.lp-me:has(.avatar:not(.av-ph))::after{content:'';position:absolute;right:-3px;bottom:-3px;width:24px;height:24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237d2a63' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 8h3l2-3h6l2 3h3v11H4z'/%3E%3Ccircle cx='12' cy='13' r='3.5'/%3E%3C/svg%3E") center/15px no-repeat;box-shadow:0 2px 6px rgba(0,0,0,.35)}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

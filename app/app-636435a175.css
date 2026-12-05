@@ -7349,6 +7349,54 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 @keyframes splGlow{0%,100%{box-shadow:0 0 0 6px rgba(255,255,255,.06),0 20px 60px -10px rgba(42,157,143,.6)}50%{box-shadow:0 0 0 9px rgba(255,255,255,.09),0 20px 70px -6px rgba(63,193,176,.8)}}
 @media (prefers-reduced-motion:reduce){#tbSpl .spl-e,#tbSpl h1,#tbSpl p,#tbSpl .emblem{animation:none}.fx-flash{display:none}}
 
+/* 5 dic 2026 · teclado numérico propio (src/teclado.js), modelo A «Calculadora». Solo transform/opacity (y translate de la hoja). */
+.kp{position:fixed;left:0;right:0;bottom:0;z-index:3000;pointer-events:none;display:flex;justify-content:center}
+.kp-p{position:relative;overflow:hidden;pointer-events:auto;box-sizing:border-box;width:min(560px,calc(100% - 16px));margin:0 8px max(8px,env(safe-area-inset-bottom));padding:10px;border-radius:30px;
+  background:color-mix(in srgb,var(--surface) 80%,transparent);-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);
+  border:.5px solid color-mix(in srgb,#fff 22%,transparent);box-shadow:inset 0 .5px 0 color-mix(in srgb,#fff 50%,transparent),0 -10px 40px rgba(0,0,0,.28);
+  transform:translateY(calc(100% + 24px));transition:transform .46s cubic-bezier(.22,1,.36,1);will-change:transform;touch-action:none}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.kp-p{background:var(--surface)}}
+.kp.on .kp-p{transform:none}
+.kp.off .kp-p{transform:translateY(calc(100% + 24px));transition:transform .3s cubic-bezier(.4,0,1,1) .09s}
+/* brillo dorado que cruza el cristal al abrirse */
+.kp-sh{position:absolute;inset:-20% auto -20% 0;width:45%;pointer-events:none;opacity:0;transform:translateX(-120%) skewX(-18deg);
+  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--btn-bg) 30%,#fff 40%) 50%,transparent);mix-blend-mode:soft-light}
+.kp.on .kp-sh{animation:kpSh 1s cubic-bezier(.3,.6,.2,1) .16s both}
+@keyframes kpSh{0%{opacity:0;transform:translateX(-120%) skewX(-18deg)}25%{opacity:1}100%{opacity:0;transform:translateX(330%) skewX(-18deg)}}
+.kp-g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kp-k{position:relative;overflow:hidden;appearance:none;-webkit-appearance:none;border:0;margin:0;padding:0;height:54px;border-radius:16px;font-family:inherit;font-size:26px;font-weight:600;line-height:1;color:var(--fg);
+  background:color-mix(in srgb,var(--fg) 7%,var(--surface));box-shadow:inset 0 .5px 0 color-mix(in srgb,#fff 45%,transparent),0 1px 0 color-mix(in srgb,#000 10%,transparent);
+  display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none;-webkit-user-select:none;
+  opacity:0;transform:translateY(14px) scale(.9);transition:transform .14s cubic-bezier(.3,1.4,.5,1),opacity .14s}
+.kp.on .kp-k{opacity:1;transform:none;transition:transform .5s cubic-bezier(.34,1.56,.64,1) calc(var(--r)*32ms + 60ms),opacity .28s ease calc(var(--r)*32ms + 60ms)}
+.kp.on .kp-k.dn{transform:scale(.92);transition:transform .05s}
+/* al cerrar, las teclas se recogen (de abajo arriba) y luego baja el panel */
+.kp.off .kp-k{opacity:0;transform:translateY(8px) scale(.86);transition:transform .2s cubic-bezier(.4,0,1,1) calc((3 - var(--r))*22ms),opacity .18s ease calc((3 - var(--r))*22ms)}
+.kp-k.kp-fn{font-size:24px;color:var(--teal-ink,var(--fg));background:color-mix(in srgb,var(--fg) 4%,transparent)}
+.kp-k.kp-no{opacity:.25!important}
+.kp-k.kp-ok{grid-column:span 2;background:var(--btn-bg);color:var(--btn-fg);font-size:19px;letter-spacing:.2px;
+  box-shadow:inset 0 .5px 0 color-mix(in srgb,#fff 45%,transparent),0 6px 18px color-mix(in srgb,var(--btn-bg) 35%,transparent)}
+.kp-k svg{width:26px;height:26px}
+/* onda desde el dedo */
+.kp-rp{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;pointer-events:none;background:var(--btn-bg);opacity:.32;transform:scale(0);animation:kpRp .5s cubic-bezier(.2,.7,.3,1) forwards}
+.kp-ok .kp-rp{background:#fff}
+@keyframes kpRp{to{transform:scale(7);opacity:0}}
+/* cuadro que se está escribiendo: aro del color de la sección; recién abierto, todo «seleccionado» (la primera cifra lo sustituye) */
+input.kp-in{caret-color:transparent;box-shadow:0 0 0 2px var(--btn-bg)!important}
+input.kp-in::selection{background:transparent}
+input.kp-in.kp-sel{background:color-mix(in srgb,var(--btn-bg) 20%,var(--surface))!important;color:var(--fg)!important}
+/* la hoja sube a la vez que el teclado (translate, no margen: sin saltos) */
+.kp-up{translate:0 var(--kpy,0px);transition:translate .46s cubic-bezier(.22,1,.36,1)}
+.kp-up.kp-st{transition:none}
+.kp-up.kp-dn{transition:translate .3s cubic-bezier(.4,0,1,1) .09s}
+body.kp-pad{padding-bottom:var(--kp,320px)}
+@media (prefers-reduced-motion:reduce){
+  .kp-p,.kp.off .kp-p,.kp-k,.kp.on .kp-k,.kp.off .kp-k,.kp-up,.kp-up.kp-st{transition:none}
+.kp-up.kp-dn{transition:none}
+  .kp.on .kp-sh,.kp-rp{animation:none;opacity:0}}
+/* la copia que deja src/fluido.js de la hoja subida sobra: la hoja nueva ya baja con el teclado */
+.fl-gh.kp-up,.fl-gh .kp-up{visibility:hidden!important}
+
 /* generado por tools/atardecer_desk.py */
 body:where(.at-on)[data-desk="1"] .rail{--surface-2:#24111A;--line:#3E2129;--line-strong:#5C3340;--fg:#FBEFE8;--muted:#C9A69C;--ink-btn:#FBEFE8;box-shadow:inset -1px 0 0 #2D1720}
 body:where(.at-on)[data-desk="1"] .dk-brand img{box-shadow:0 0 0 2px #E9765A}

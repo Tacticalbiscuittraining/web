@@ -7183,6 +7183,11 @@ html.tb-pro .nv-wbx{color:#fff;border-color:color-mix(in oklab,var(--pro-c,#0e8a
 html.tb-pro .nv-wbx:active{background:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,#111)}
 html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,transparent);background:color-mix(in oklab,var(--pro-c,#0e8a8a) 12%,transparent);color:color-mix(in oklab,var(--pro-c,#0e8a8a) 40%,#fff)}
 
+/* 6 dic · «Ya he pagado» (src/pro-cobros-cli.js) */
+.pc-c .zy-bt{display:flex;justify-content:flex-end;margin:-2px 0 6px}
+.pc-c .zy-ok{margin:-2px 0 6px;font-size:13px;opacity:.85;text-align:right}
+#pcCard .pc-c .pc-t small .pc-p,.pc-c .pc-t small b.pc-p{font-size:inherit;font-weight:700;color:#FF9A7A}
+
 /* 28 nov 2026: revisión del plan con la evidencia (src/evplan.js) */
 .evp{margin:0 0 14px;padding:0;overflow:hidden}
 .evp>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;min-height:44px}
@@ -8662,9 +8667,9 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none
 .pe-day .nv-hero.lp-tr .lp-trr{grid-column:1/-1;display:block;margin:8px 0 0;padding:7px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px!important;color:rgba(255,255,255,.88)!important;line-height:1.35;white-space:normal!important}
 .pe-day .nv-hero.lp-tr .lp-trr small{display:block;font:inherit!important;font-size:12px!important;letter-spacing:0!important;color:rgba(255,255,255,.6)!important;margin:1px 0 0!important}
 /* suplementos/medicación ya tomados: una sola línea («✓ todo tomado»); tocarla abre lo de siempre */
-.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx])>:not(.sp-l):not(.lp-spx){display:none!important}
-.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]){padding-top:12px!important;padding-bottom:12px!important;min-height:0!important}
-.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]) .sp-l::after{content:" · todo tomado ✓"}
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]):not([data-lpw])>:not(.sp-l):not(.lp-spx){display:none!important}
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]):not([data-lpw]){padding-top:12px!important;padding-bottom:12px!important;min-height:0!important}
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]):not([data-lpw]) .sp-l::after{content:" · todo tomado ✓"}
 .pe-day .nv-hero.lp-tr .lp-trh>.lp-trp{overflow:visible;text-overflow:clip}
 .pe-day .nv-hero.lp-tr .nv-hc>span:not(.nv-go):not(.lp-trh):not(.lp-trr){white-space:normal!important}
 .pe-day .nv-hero.lp-tr .lp-trt{display:block;margin:2px 0 0;font:600 12.5px/1.25 var(--f-body,inherit)!important;letter-spacing:0!important;color:#f3a38e!important;text-transform:none}

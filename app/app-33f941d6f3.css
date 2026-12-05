@@ -8643,6 +8643,13 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none
 @keyframes lpLgF{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-2px) rotate(3deg)}}
 @keyframes lpLgS{0%,62%{transform:translateX(-160%) skewX(-18deg)}88%,100%{transform:translateX(330%) skewX(-18deg)}}
 @media (prefers-reduced-motion:reduce){.hub .lp-hd>.lp-lg,.hub .lp-hd>.lp-lg::after{animation:none}}
+/* 5 dic noche (Robert): el entreno en «Tu día» con su foto de fondo (como comida/suplementos) y sin espacio muerto */
+.pe-day .nv-hero.lp-tr>img{inset:0!important;left:0!important;top:0!important;width:100%!important;height:100%!important;border-radius:0;z-index:-2!important;box-shadow:none;object-fit:cover}
+.pe-day .nv-hero.lp-tr>.nv-hs{display:block!important;z-index:-1;background:linear-gradient(90deg,rgba(12,11,9,.9) 0%,rgba(12,11,9,.72) 55%,rgba(12,11,9,.35) 100%)!important}
+.pe-day .nv-hero.lp-tr .nv-hc{padding:12px 14px!important;min-height:0;row-gap:3px}
+.pe-day .nv-hero.lp-tr .nv-hc strong{font-size:18px!important;-webkit-line-clamp:2}
+.pe-day .nv-hero.lp-tr .lp-trp{margin:3px 0 1px}
+.pe-day .nv-hero.lp-tr .nv-hc .nv-go{align-self:end}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

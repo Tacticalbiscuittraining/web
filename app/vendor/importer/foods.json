@@ -12624,5 +12624,29 @@
 6.8,
 "tortita"
 ]
+},
+{
+"n": "Leche desnatada sin lactosa +Proteínas & Calcio Hacendado",
+"g": "k",
+"p": 6,
+"c": 4.6,
+"f": 0.2,
+"fib": 0,
+"src": "Mercadona: etiqueta por 100 ml (44 kcal; saturadas 0,1 g; azúcares 4,6 g; sal 0,13 g; vaso 250 ml = 15 g proteína; envase 1 L)",
+"sw": false,
+"al": [
+"leche proteinas",
+"leche +proteinas",
+"leche con proteinas",
+"leche proteica",
+"leche proteinas hacendado",
+"leche sin lactosa",
+"leche desnatada sin lactosa",
+"leche calcio"
+],
+"ud": [
+250,
+"vaso"
+]
 }
 ]

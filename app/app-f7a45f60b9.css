@@ -5348,7 +5348,7 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 @media (prefers-reduced-motion:reduce){.gx6-hud,.gx6-mt button{transition:none}}
 
 /* 5 dic: diagnóstico (mantener pulsado el mapa) */
-.gx6-box{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.gx6-box,.gx-mapw,.gx-mapw *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .gx6-dg{position:absolute;left:8px;right:8px;top:56px;z-index:9;margin:0;padding:10px 12px;background:rgba(0,0,0,.88);color:#e8f0ee;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;border-radius:10px;max-height:calc(100% - 70px);overflow:auto}
 
 /* 5 dic 2026: src/garmin7.js. Color por tipo/modalidad en --k. Solo transform/opacity animados. */

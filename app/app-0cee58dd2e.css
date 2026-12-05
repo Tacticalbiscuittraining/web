@@ -4219,17 +4219,21 @@ body .sx-sel.sx-ph .sx-sb .tw{background:none;box-shadow:none;clip-path:none;pad
 @media (min-width:761px){.nv-wbs,.nv-wbl{width:100%;max-width:620px}}
 /* 4 dic: con un nombre de día largo el título ocupaba 3-4 líneas y «CUANDO QUIERAS» se salía por arriba de la foto: máx. 2 líneas */
 .nv-hc strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
-/* 5 dic (Robert, opción A): tarjeta del entreno de hoy en Inicio más baja (220 → 168 px en iPhone), logo pequeño que ya no pisa «CUANDO QUIERAS»
-   y «Empezar ›» a la derecha, en la línea de ejercicios · minutos */
-.nv-hero{height:clamp(160px,43vw,190px)}
-.nv-hs{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.25) 35%,rgba(0,0,0,.9) 100%)}
-.nv-hl{width:32px;height:32px;left:12px;top:12px}
-.nv-hp{top:14px;right:12px;font-size:11.5px;padding:4px 10px}
-.nv-hc{left:16px;right:16px;bottom:14px;gap:3px}
-.nv-hc small{font-size:10px;letter-spacing:.14em}
-.nv-hc strong{font-size:21px;line-height:1.08}
-.nv-hc>span:not(.nv-go){font-size:12.5px;line-height:34px;margin-top:-2px;padding-right:118px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nv-hc .nv-go{position:absolute;right:0;bottom:0;margin:0;padding:9px 20px;font-size:14.5px}
+/* 5 dic (Robert, opción A): tarjeta del entreno de hoy en Inicio más baja, con «Empezar ›» a la derecha en la línea de ejercicios · minutos.
+   5 dic tarde (Robert: «no está del todo cuadrada»): todo a 16 px de los bordes (píldora, textos y botón), etiqueta y píldora centradas
+   en la misma línea; fuera el logo pequeño (ya está en la cabecera) para que «CUANDO QUIERAS» suba a la línea de la píldora; la tarjeta
+   mide lo que su contenido y «Empezar ›» va centrado con «ejercicios · minutos» */
+.nv-hero{height:auto;min-height:0}
+.nv-hs{background:linear-gradient(180deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.9) 100%)}
+.nv-hl{display:none}
+.nv-hp{top:14px;right:16px;font-size:11.5px;line-height:18px;padding:4px 10px}
+.nv-hc{position:relative;left:auto;right:auto;bottom:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;row-gap:3px;padding:18px 16px 16px}
+.nv-hc small,.nv-hc strong{grid-column:1/-1}
+.nv-hc small{font-size:10px;letter-spacing:.14em;line-height:18px;margin-bottom:10px}
+.nv-hc strong{font-size:21px;line-height:1.1}
+.nv-hc>span:not(.nv-go){font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.nv-hc .nv-go{margin:2px 0 0;padding:8px 18px;font-size:14.5px}
+.nv-hero:has(.nv-hp) .nv-hc small{padding-right:215px}
 
 /* 11 nov: campanita de avisos (src/campana.js) */
 .cp-bell{position:relative;flex:none;width:42px;height:42px;display:grid;place-items:center;padding:0;cursor:pointer;color:#f5f3f7;border-radius:15px;

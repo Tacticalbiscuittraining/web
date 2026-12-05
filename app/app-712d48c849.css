@@ -7251,6 +7251,22 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 .ci-ccb.on{border-color:color-mix(in srgb,var(--teal) 55%,transparent);color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,var(--surface-2))}
 .cx-cal a.btn:not(.primary){color:var(--fg)}
 
+/* 5 dic: efectos (src/efectos.js) */
+.fx-tgs{margin-top:12px}
+/* récord: destello dorado que sale del centro y se apaga */
+.fx-flash{position:fixed;inset:0;z-index:400;pointer-events:none;background:radial-gradient(60% 45% at 50% 42%,rgba(255,214,102,.55),rgba(212,175,55,.18) 55%,transparent 80%);animation:fxFlash .8s cubic-bezier(.2,.8,.3,1) both}
+@keyframes fxFlash{0%{opacity:0;transform:scale(.6)}18%{opacity:1}100%{opacity:0;transform:scale(1.25)}}
+/* 9 · arranque: el escudo entra con un pequeño rebote, el nombre sube y, al irse, el escudo crece mientras se funde */
+#tbSpl .spl-e{animation:splIn .7s cubic-bezier(.2,1.3,.4,1) both}
+#tbSpl h1{animation:splUp .5s .18s cubic-bezier(.2,.9,.3,1) both}
+#tbSpl p{animation:splUp .5s .3s cubic-bezier(.2,.9,.3,1) both}
+#tbSpl .emblem{animation:splGlow 2.4s .7s ease-in-out infinite}
+#tbSpl.out .spl-e{transform:scale(1.12);opacity:0;transition:transform .45s cubic-bezier(.4,0,.2,1),opacity .35s ease}
+@keyframes splIn{from{opacity:0;transform:scale(.72)}to{opacity:1;transform:none}}
+@keyframes splUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes splGlow{0%,100%{box-shadow:0 0 0 6px rgba(255,255,255,.06),0 20px 60px -10px rgba(42,157,143,.6)}50%{box-shadow:0 0 0 9px rgba(255,255,255,.09),0 20px 70px -6px rgba(63,193,176,.8)}}
+@media (prefers-reduced-motion:reduce){#tbSpl .spl-e,#tbSpl h1,#tbSpl p,#tbSpl .emblem{animation:none}.fx-flash{display:none}}
+
 /* generado por tools/atardecer_desk.py */
 body:where(.at-on)[data-desk="1"] .rail{--surface-2:#24111A;--line:#3E2129;--line-strong:#5C3340;--fg:#FBEFE8;--muted:#C9A69C;--ink-btn:#FBEFE8;box-shadow:inset -1px 0 0 #2D1720}
 body:where(.at-on)[data-desk="1"] .dk-brand img{box-shadow:0 0 0 2px #E9765A}
@@ -7334,7 +7350,7 @@ body:where(.at-on).tb-on #main{background:
 .ad-full{color:var(--coral,#d9534f);font-weight:600}
 
 /* 25 nov: plataforma de entrenadores (src/pro.js). Solo con html.tb-pro (otro entrenador o su cliente). */
-html.tb-pro [data-nsrc="subir"],html.tb-pro .nf-p[data-np="subir"],html.tb-pro .pl-dl,html.tb-pro label:has(#upImp),html.tb-pro label:has([data-phadd]){display:none!important}
+html.tb-pro [data-nsrc="subir"],html.tb-pro .nf-p[data-np="subir"],html.tb-pro label:has(#upImp),html.tb-pro label:has([data-phadd]){display:none!important}
 html.tb-pro img.pro-logo{object-fit:contain;border-radius:22%}
 .pro-sws{display:flex;flex-wrap:wrap;gap:8px}
 .pro-sw{width:34px;height:34px;border-radius:50%;border:2px solid transparent;box-shadow:0 0 0 1px var(--line);cursor:pointer}
@@ -7350,6 +7366,7 @@ html.tb-pro .ai-c,html.tb-pro .ai-note,html.tb-pro .alta-ai,html.tb-pro .shot.rf
 .pl-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:8px}
 .pl-bar i{display:block;height:100%;background:var(--teal);border-radius:inherit}
 .pl-bar.full i{background:var(--coral,#d9534f)}
+.pl-fi.pdf{background:#c23b26}
 
 /* 28 nov 2026: especialidades de los profesionales (src/pro-espec.js) */
 html.esp-nt [data-act=tab][data-t=fuerza],html.esp-nt [data-act=tab][data-t=entreno],html.esp-nt [data-act=tab][data-t=carga],html.esp-nt [data-act=tab][data-t=carrera],
@@ -7439,6 +7456,88 @@ html.esp-nt .ze-f:has(>select[data-zt-za=tr]),html.esp-nf .ze-f:has(>select[data
 .pp-zt2 td{padding:7px 6px;border-top:1px solid var(--line,rgba(127,127,127,.2))}
 .pp-zt2 td:first-child{font-weight:600}
 html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (podólogo): «Tu día» no tiene nada que contar */
+
+/* 5 dic 2026 · «¿Cómo llegas hoy?» del deportista de un preparador físico */
+.pf-cl .pp-pi{color:var(--pro-c,#1FB5A5);background:color-mix(in oklab,var(--pro-c,#1FB5A5) 16%,transparent)}
+.pfc-q{display:grid;gap:10px;margin-top:10px}
+.pfc-r>span{display:block;font-size:14px;margin-bottom:5px}
+.pfc-n{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.pfc-rp{grid-template-columns:repeat(11,1fr);gap:3px;margin-top:8px}
+.pfc-n button{min-height:38px;border-radius:10px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-weight:700;font-size:15px;padding:0;font-variant-numeric:tabular-nums}
+.pfc-n button[aria-pressed=true]{background:var(--pro-c,#1FB5A5);border-color:var(--pro-c,#1FB5A5);color:#fff}
+.pfc-go{margin-top:12px;width:100%}
+.pfc-ok{margin:10px 0 0;font-size:14.5px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 6px}
+.pfc-ok .linkbtn{margin-left:auto}
+.pfc-ps{margin-top:12px;border-top:1px solid var(--line,rgba(127,127,127,.2));padding-top:6px}
+.pfc-rw{margin:6px 0 0;font-size:13px;opacity:.75;min-height:18px}
+.pfc-mn{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:14px}
+.pfc-mn input{width:90px;border-radius:10px;padding:8px 10px;font:inherit;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit}
+
+/* 5 dic 2026 · «¿Cómo te ha sentado la sesión?» del paciente de un osteópata */
+.os-cl .pp-pi{color:var(--pro-c,#8A6FD1);background:color-mix(in oklab,var(--pro-c,#8A6FD1) 16%,transparent)}
+.os-o{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.os-o button{border-radius:99px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-size:14px;padding:8px 12px}
+.os-o button[aria-pressed=true]{background:var(--pro-c,#8A6FD1);border-color:var(--pro-c,#8A6FD1);color:#fff}
+.os-112{margin:8px 0 0;font-size:13px;color:#b3261e}
+
+/* 5 dic 2026 · «Tus clases» del alumno de pilates o yoga */
+.pa-cl .pp-pi{color:var(--pro-c,#C2547F);background:color-mix(in oklab,var(--pro-c,#C2547F) 16%,transparent)}
+.pa-bn{margin:6px 0 2px;font-size:14px}
+.pa-l{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:2px}
+.pa-l li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line,rgba(127,127,127,.18))}
+.pa-l li:first-child{border-top:0}
+.pa-t{display:flex;flex-direction:column;min-width:0}
+.pa-t small{opacity:.7;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pa-a{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.pa-st{font-size:12.5px;font-weight:700;color:#1b8a52;white-space:nowrap}
+.pa-st.pa-w{color:#9a5c06}.pa-st.pa-f{color:inherit;opacity:.7;font-weight:600}
+.pa-dg{background:#b3261e!important;border-color:#b3261e!important;color:#fff!important}
+.pa-h{margin:14px 0 0;font-size:13px;text-transform:uppercase;letter-spacing:.04em;opacity:.65}
+.pa-mo{margin-top:6px}
+@media (max-width:380px){.pa-l li{flex-wrap:wrap}.pa-a{width:100%;justify-content:flex-end}}
+@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .pa-st{color:#5fd39a}:where(:root:not([data-theme="light"])) .pa-st.pa-w{color:#f0b85a}}
+:where(:root[data-theme="dark"]) .pa-st{color:#5fd39a}:where(:root[data-theme="dark"]) .pa-st.pa-w{color:#f0b85a}
+
+/* 5 dic 2026 · deportista de resistencia: próxima carrera y ritmos */
+.rs-cc .pp-pi{color:var(--pro-c,#1E5FA8);background:color-mix(in oklab,var(--pro-c,#1E5FA8) 16%,transparent)}
+.rs-cn{display:flex;align-items:center;gap:14px;margin:8px 0 2px}
+.rs-cn>b{font-size:28px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rs-cn>span{display:flex;flex-direction:column;font-weight:700;min-width:0}
+.rs-cn small{font-weight:500;opacity:.7;font-size:12.5px}
+.rs-cc .pp-zt2{margin-top:8px}
+
+/* 5 dic 2026 · paciente de suelo pélvico: diario de vejiga y ejercicios con temporizador */
+.sp-cc .pp-pi{color:var(--pro-c,#9B4FA8);background:color-mix(in oklab,var(--pro-c,#9B4FA8) 16%,transparent)}
+.sp-g{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.sp-g2 .btn{flex:1 1 calc(50% - 8px);min-height:44px}
+.sp-q{margin:10px 0 0;font-weight:700}
+.sp-tdy{margin:12px 0 0;font-size:14px}
+.sp-dots{display:flex;align-items:center;gap:6px;margin:10px 0}
+.sp-dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--pro-c,#9B4FA8)}
+.sp-dots i.on{background:var(--pro-c,#9B4FA8)}
+.sp-dots span{margin-left:6px;font-size:14px;font-weight:600}
+.sp-go{width:100%;min-height:46px}
+.sp-t{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:color-mix(in oklab,#0d0f14 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff}
+.sp-tw{display:flex;flex-direction:column;align-items:center;gap:18px;padding:24px;text-align:center}
+.sp-tc{margin:0;opacity:.75;font-size:15px}
+.sp-tl{margin:0;font-size:24px;font-weight:800}
+.sp-tr{width:200px;height:200px;border-radius:50%;display:grid;place-items:center;background:color-mix(in oklab,var(--pro-c,#9B4FA8) 35%,transparent);border:3px solid var(--pro-c,#9B4FA8);transition:transform .9s ease,opacity .9s ease}
+.sp-tr.sp-h,.sp-tr.sp-f{transform:scale(.78)}
+.sp-tr.sp-rel{transform:scale(1);opacity:.75}
+.sp-tr.sp-end{transform:scale(1);background:#2f9a68;border-color:#2f9a68}
+.sp-tn{font-size:64px;font-weight:800;font-variant-numeric:tabular-nums}
+.sp-t .sp-tb{min-width:160px;min-height:46px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);font-weight:700}
+@media (prefers-reduced-motion:reduce){.sp-tr{transition:none}}
+
+/* 5 dic 2026 · cliente de un masajista: ficha antes del masaje y cómo le sentó */
+.ma-cc .pp-pi{color:var(--pro-c,#4E8C9A);background:color-mix(in oklab,var(--pro-c,#4E8C9A) 16%,transparent)}
+.ma-q{display:block;margin:12px 0 6px;font-weight:700;font-size:14px}
+.ma-ch{display:flex;flex-wrap:wrap;gap:6px}
+.ma-ch button{border-radius:99px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-size:14px;padding:8px 12px;text-align:left}
+.ma-ch button[aria-pressed=true]{background:var(--pro-c,#4E8C9A);border-color:var(--pro-c,#4E8C9A);color:#fff}
+.ma-f{display:block}
+.ma-f input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit}
+.ma-go{margin-top:14px}
 
 /* 28 nov: aviso de ejercicios nuevos de otros entrenadores (solo Robert, en el Panel) */
 .la-c h2{display:flex;align-items:center;gap:8px}
@@ -7921,6 +8020,23 @@ html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradi
   html body #main .tx.open:not(.nx)>.nx-full::after{bottom:9px;left:9px;transform:rotate(180deg)}
   html body #main .tx.open:not(.nx):has(>.nx-full)>.tx-h{padding-right:12px}
 }
+
+/* 4 dic 2026 · mapa de molestias del cliente con el aspecto «atlas en relieve» (igual que el del fisio). Mismas zonas y colores de intensidad. */
+body .xm-pair figure,body .xm-figw{background:radial-gradient(120% 90% at 50% 10%,#fbf8f3 0%,#efe8de 70%);border-radius:18px;box-shadow:inset 0 0 0 1px rgba(122,86,70,.12)}
+body .xm-pair figure{padding:10px 6px 6px}
+body .xm-figw{padding:26px 10px 10px;box-sizing:border-box}
+body .xm-pair figcaption{color:#7a5646}
+body .xm-figw .xm-side{color:#7a5646;top:8px}body .xm-figw .xm-side.l{left:12px}body .xm-figw .xm-side.r{right:12px}
+body .xm-fig.xm-atl{filter:drop-shadow(0 5px 8px rgba(90,60,40,.16))}
+body .xm-fig.xm-atl .xm-dec .c{fill:#e3c4b1}
+body .xm-fig.xm-atl .xm-dec .h{fill:#5a3d30}
+body .xm-fig.xm-atl .xm-z{fill:var(--xm-sk,#e8c9b6);stroke:#b48b76;stroke-width:2.5;stroke-linejoin:round;filter:none}
+@media (hover:hover){body .xm-fig.xm-atl .xm-z[data-xa]:hover{fill:#dcb39c}}
+body .xm-fig.xm-atl .xm-z:focus-visible{fill:#dcb39c;stroke:#5a3d30}
+body .xm-fig.xm-atl .xm-z.lg{fill:var(--xm-g,#3ba776);stroke:#2b7d58}
+body .xm-fig.xm-atl .xm-z.la{fill:var(--xm-a,#e9a23b);stroke:#b8791f}
+body .xm-fig.xm-atl .xm-z.lr{fill:var(--xm-r,#d9534f);stroke:#a8332f}
+body .xm-fig.xm-atl .xm-z.sel{fill:var(--teal,#2FB3A3);stroke:#fff;stroke-width:4}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

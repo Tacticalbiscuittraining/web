@@ -8364,6 +8364,18 @@ body .xm-fig.xm-atl .xm-z.sel{fill:var(--teal,#2FB3A3);stroke:#fff;stroke-width:
 #main .tx-b .exo-r.todo>.setrow2.sp2.xl-pvs .sg-pv{display:none!important}
 #main .tx-b .exo-r.todo>.setrow2.sp2.xl-ng>.sgoal{display:none!important}
 #main .tx-b .exo-r.todo .todo-lv .xl-lvp{white-space:nowrap}
+/* 5 dic (Robert: «muy sencillo, que no esté cargada»): series sin la columna de círculos numerados ni la línea que los une.
+   El marco naranja dice cuál toca y el ✓ verde las hechas. */
+html body #main .tx-b .exo-r.todo>.setrow2.sp2::after,html body #main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)::after,html body #main .tx-b .exo-r.todo>.setrow2.sp2:first-of-type:not(:has(.setok:checked))::after{display:none!important}
+html body #main .tx-b .exo-r.todo>.setrow2.sp2{grid-template-columns:0 minmax(0,1fr) 46px!important;column-gap:0!important;padding-left:10px!important}
+html body #main .tx-b .exo-r.todo>.setrow2.sp2>.sn{display:none!important}
+/* un margen a la izquierda sin cifras: deslizar desde ahí sigue sirviendo para volver (pantalla completa) */
+html body #main .tx-b .exo-r.todo>.setrow2.sp2>.esv{margin-left:12px!important;width:calc(100% - 12px)!important}
+/* 5 dic (Robert: «que sea más evidente cuál es la serie actual»): la de ahora con fondo cálido y brillo; las demás, apagadas */
+html body #main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *){background:linear-gradient(180deg,color-mix(in srgb,#FF8A6B 16%,transparent),color-mix(in srgb,#FF8A6B 6%,transparent))!important;box-shadow:inset 0 0 0 2px color-mix(in srgb,#FF8A6B 80%,transparent),0 14px 34px -14px rgba(255,138,107,.55)!important;opacity:1!important}
+html body #main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)~.setrow2.sp2{opacity:.42!important}
+html body #main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked){opacity:.55}
+html body #main .tx-b .exo-r.todo>.setrow2.sp2{transition:opacity .3s}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

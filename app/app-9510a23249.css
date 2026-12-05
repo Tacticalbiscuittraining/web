@@ -4499,6 +4499,45 @@ span.fx-ch{display:inline-flex;align-items:center;cursor:default}
 .cm-hr .cm-hi{width:auto;min-width:112px;min-height:42px;padding:0 34px 0 14px;border-radius:21px;border:1px solid var(--cm,#E7B93E);background:var(--cm-l,rgba(231,185,62,.1));color:var(--fg);font-size:16px;font-weight:700;text-align:center}
 .cm-hr .cm-hi::-webkit-calendar-picker-indicator{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
 .cm-hr-e{position:absolute;right:13px;font-size:14px;color:var(--cm,#E7B93E);pointer-events:none}
+/* 5 dic (Robert: «arriba queda muy vacío», «la pestaña, muy sosa»): cabecera compacta con nombre, anillo de kcal por macros y cifras */
+.d4-hph.cm-hv{height:auto;display:flex;align-items:center;gap:14px;padding:18px 16px 16px;background:radial-gradient(80% 140% at 100% 0%,color-mix(in srgb,#C9A227 22%,transparent),transparent 62%),linear-gradient(160deg,#241f16,#0f0d0a)}
+.d4-hph.cm-hv::after{display:none}
+.d4-hph.cm-hv>.cm-hx{position:relative;inset:auto;z-index:1;flex:1;min-width:0}
+.cm-hv h2{overflow-wrap:anywhere}
+.d4-hph .cm-mp{display:flex;flex-wrap:wrap;gap:4px 12px;margin:10px 0 0;color:#BDB6A8}
+.cm-mp>span{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;white-space:nowrap}
+.cm-mp b{color:#fff;font-variant-numeric:tabular-nums}
+.cm-mp i{width:7px;height:7px;border-radius:50%}
+.cm-rg{position:relative;z-index:1;flex:none;width:100px;height:100px;animation:cmRg .55s cubic-bezier(.2,.8,.2,1) both}
+.cm-rg svg{width:100%;height:100%;overflow:visible}
+.cm-rg circle{fill:none;stroke-width:9;stroke-linecap:round}
+.cm-rg .cm-rg-b{stroke:rgba(255,255,255,.08);stroke-linecap:butt}
+.cm-rg>span{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1}
+.cm-rg b{font-size:25px;font-weight:800;color:#fff;font-variant-numeric:tabular-nums}
+.cm-rg small{margin-top:3px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#BDB6A8}
+@keyframes cmRg{from{opacity:0;transform:scale(.82) rotate(-25deg)}}
+/* con foto del plato: la foto de fondo y el texto encima */
+.d4-hph.cm-hv.fp-has{min-height:220px;align-items:flex-end}
+.d4-hph.cm-hv.fp-has::after{display:block}
+/* cada alimento: kcal y macros, y su parte de la comida en una barrita con los colores */
+.mx.cm-o .fl.d2 .fl-s .cm-rk{display:block;font-size:12.5px;font-weight:500;color:var(--muted)}
+.mx.cm-o .fl.d2 .fl-s{height:auto;overflow:visible}
+.mx.cm-o .fl.d2 .fl-s .cm-kc{font-style:normal;font-weight:700;color:var(--cm)}
+.cm-rb,.mx.cm-o .fl.d2 .fl-s .cm-rb{display:flex;max-width:100%;gap:1px;height:4px;margin-top:7px;border-radius:3px;overflow:hidden;transform-origin:left;animation:cmRb .5s cubic-bezier(.2,.8,.2,1) both}
+.cm-rb>i{min-width:2px}
+@keyframes cmRb{from{transform:scaleX(0)}}
+.mx.open.cm-o .mx-mac{display:none}
+@media (prefers-reduced-motion:reduce){.cm-rg,.cm-rb{animation:none}}
+@media (max-width:360px){.cm-rg{width:84px;height:84px}.cm-rg b{font-size:21px}.cm-hv h2{font-size:28px}}
+/* miniatura de «Tu día»: anillo pequeño con las kcal */
+.d4-th.cm-thr{position:relative;background:radial-gradient(120% 120% at 30% 20%,#2c261b,#12100c)}
+.cm-thr svg{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);overflow:visible}
+.cm-thr circle{fill:none;stroke-width:10;stroke-linecap:round}
+.cm-thr .cm-rg-b{stroke:rgba(255,255,255,.1);stroke-linecap:butt}
+.cm-thr>b{position:relative;font-size:11.5px;font-weight:800;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* foto del plato: botón y nota en una sola línea */
+.d4-o .fp-row{flex-wrap:nowrap}
+.d4-o .fp-row small{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* 14 nov 2026: Dieta › «Cómo prepararlo» */
 .rc-b{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;margin:8px 0 2px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:color-mix(in srgb,var(--gold,#d8b14a) 12%,transparent);color:var(--gold,#d8b14a);font-weight:600;font-size:14px;cursor:pointer}

@@ -8110,7 +8110,8 @@ html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradi
 #main .tx-b .exo-r.todo>.setrow2.sp2:has(.esp.sg-arm)>.sgoal{opacity:.15}
 /* 1 dic noche (Robert): la cifra se agarra al tocarla (sin esperar) y sin reglitas al lado (chocaban con el círculo en la serie por lado):
    la pista ahora es la propia rueda que asoma un instante la primera vez (src/series-gesto.js, sgPeek) */
-#main .tx-b .exo-r.todo>.setrow2.sp2>.esv .esp{touch-action:none}
+/* 5 dic: sin touch-action:none — si el dedo pasa por la cifra al bajar, la página baja; el giro se agarra en el 1.er movimiento (series-gesto.js) */
+#main .tx-b .exo-r.todo>.setrow2.sp2>.esv .esp{touch-action:pan-y}
 #main .tx-b .exo-r.todo>.setrow2.sp2 .esp::after,#main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *) .esp::after{content:none!important;display:none!important}
 /* 1 dic noche (Robert: «el círculo podría ser más estético»): círculo de marcar más cuidado.
    De turno: disco con luz suave del color de la serie, aro fino, halo y una ✓ tenue dentro (se entiende que es para marcar);

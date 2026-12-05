@@ -8650,6 +8650,28 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none
 .pe-day .nv-hero.lp-tr .nv-hc strong{font-size:18px!important;-webkit-line-clamp:2}
 .pe-day .nv-hero.lp-tr .lp-trp{margin:3px 0 1px}
 .pe-day .nv-hero.lp-tr .nv-hc .nv-go{align-self:end}
+/* píldora de intensidad en la misma línea que «Cuando quieras»; carrera de hoy como línea fina dentro del bloque */
+.pe-day .nv-hero.lp-tr .lp-trh{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.pe-day .nv-hero.lp-tr .lp-trh>small{flex:none}
+.pe-day .nv-hero.lp-tr .lp-trh>.lp-trp{margin:0!important;min-width:0;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;font-size:11px;padding:3px 9px}
+.pe-day .nv-hero.lp-tr .lp-trr{grid-column:1/-1;display:block;margin:8px 0 0;padding:7px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px!important;color:rgba(255,255,255,.88)!important;line-height:1.35;white-space:normal!important}
+.pe-day .nv-hero.lp-tr .lp-trr small{display:block;font:inherit!important;font-size:12px!important;letter-spacing:0!important;color:rgba(255,255,255,.6)!important;margin:1px 0 0!important}
+/* suplementos/medicación ya tomados: una sola línea («✓ todo tomado»); tocarla abre lo de siempre */
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx])>:not(.sp-l):not(.lp-spx){display:none!important}
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]){padding-top:12px!important;padding-bottom:12px!important;min-height:0!important}
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]) .sp-l::after{content:" · todo tomado ✓"}
+.pe-day .nv-hero.lp-tr .lp-trh>.lp-trp{overflow:visible;text-overflow:clip}
+.pe-day .nv-hero.lp-tr .nv-hc>span:not(.nv-go):not(.lp-trh):not(.lp-trr){white-space:normal!important}
+.pe-day .nv-hero.lp-tr .lp-trt{display:block;margin:2px 0 0;font:600 12.5px/1.25 var(--f-body,inherit)!important;letter-spacing:0!important;color:#f3a38e!important;text-transform:none}
+.pe-day .nv-hero.lp-tr .lp-trt::first-letter{text-transform:uppercase}
+.pe-day .sp-row[data-spw=home]{position:relative}
+.pe-day .sp-row[data-spw=home]>.lp-spx{display:none}
+.pe-day .sp-row[data-spw=home].sp-all>.lp-spx{display:grid!important;place-items:center;position:absolute;right:8px;top:4px;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#F6D27A;cursor:pointer;z-index:3}
+.pe-day .sp-row[data-spw=home][data-spk=med].sp-all>.lp-spx{color:#9CC2EE}
+.pe-day .sp-row[data-spw=home]>.lp-spx svg{width:20px;height:20px;transition:transform .25s}
+.pe-day .sp-row[data-spw=home][data-lpx]>.lp-spx svg{transform:rotate(180deg)}
+.pe-day .sp-row[data-spw=home].sp-all[data-lpx]{padding-right:50px!important}
+.pe-day .sp-row[data-spw=home].sp-all[data-lpx]>.lp-spx{width:34px;height:34px;top:8px}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

@@ -5336,6 +5336,10 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .gx6-db span{font-size:11px;color:var(--x6m);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (prefers-reduced-motion:reduce){.gx6-hud,.gx6-mt button{transition:none}}
 
+/* 5 dic: diagnóstico (mantener pulsado el mapa) */
+.gx6-box{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.gx6-dg{position:absolute;left:8px;right:8px;top:56px;z-index:9;margin:0;padding:10px 12px;background:rgba(0,0,0,.88);color:#e8f0ee;font:11px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;border-radius:10px;max-height:calc(100% - 70px);overflow:auto}
+
 /* 30 nov 2026: Perfil › «Conexiones» (src/conex.js), mismo estilo que «Garmin Connect» */
 .cx-pf .pf-cb{display:grid;gap:12px}
 .cx-list{display:grid;gap:8px}

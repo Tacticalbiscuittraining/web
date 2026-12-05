@@ -32,6 +32,12 @@ button:disabled{opacity:.6}
 .err{color:#d64545;font-size:14px;min-height:20px;margin:6px 0 0}
 .priv{font-size:12px;color:var(--mut);margin-top:10px}
 footer{text-align:center;color:var(--mut);font-size:12px;margin-top:22px}
+.bk h3{font-size:15px;margin:16px 0 4px;color:var(--ink)}.bk p{margin:0 0 8px;font-size:14px;color:var(--mut)}
+.chs{display:flex;gap:8px;overflow-x:auto;padding:4px 0;scrollbar-width:none}.chs::-webkit-scrollbar{display:none}
+.bk button{width:auto;margin:0;padding:9px 12px;border-radius:12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:600;flex:none}
+.bk button[aria-pressed=true]{background:var(--c);color:#fff;border-color:var(--c)}
+.dy{display:flex;flex-direction:column;align-items:center;min-width:54px}.dy small{font-size:11px;font-weight:400;text-transform:capitalize}
+.hs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:8px}
 .nf{text-align:center;padding:60px 10px;color:var(--mut)}
 </style>
 </head>
@@ -52,6 +58,17 @@ rpc('coach_page',{p_slug:slug}).then(r=>r.ok?r.json():null).then(P=>{
   const ini=String(P.n).trim().split(/\s+/).slice(0,2).map(w=>w[0]||'').join('').toUpperCase();
   const logo=/^data:image\/(png|jpeg|webp);base64,/.test(P.logo||'')?'<img class="lg" src="'+P.logo+'" alt="">':'<div class="lg" aria-hidden="true">'+esc(ini)+'</div>';
   const S=Array.isArray(P.svc)?P.svc:[];
+  /* 5 dic: si tiene la reserva activada, horas libres (cit.S [hora, tipo]) para pedir cita a la vez */
+  const CT=P.cit&&Array.isArray(P.cit.T)?P.cit.T:[],CS=P.cit&&Array.isArray(P.cit.S)?P.cit.S.filter(x=>x[0]>Date.now()+36e5):[],BK=CT.length&&CS.length;
+  const bk={ty:CT.length===1?CT[0].id:null,day:null,s:null},D0=t=>{const d=new Date(t);d.setHours(0,0,0,0);return d.getTime()},HM=t=>String(new Date(t).getHours()).padStart(2,'0')+':'+String(new Date(t).getMinutes()).padStart(2,'0');
+  const DL=t=>new Date(t).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+  function bkDraw(){const w=document.getElementById('bk');if(!w)return;const L=CS.filter(x=>!bk.ty||x[1]===bk.ty),days=[];L.forEach(x=>{const d=D0(x[0]);if(days.indexOf(d)<0)days.push(d)});
+    if(bk.day==null||days.indexOf(bk.day)<0)bk.day=days[0];
+    w.innerHTML='<h3>¿Quieres pedir cita ya? <small style="font-weight:400;color:var(--mut)">(si quieres)</small></h3><p>Elige día y hora. Te confirmaremos la cita por teléfono o email.</p>'+
+      (CT.length>1?'<div class="chs">'+CT.map(t=>'<button type="button" data-ty="'+esc(t.id)+'" aria-pressed="'+(bk.ty===t.id)+'">'+esc(t.n)+' · '+t.min+' min</button>').join('')+'</div>':'<p><b style="color:var(--ink)">'+esc(CT[0].n)+'</b> · '+CT[0].min+' min</p>')+
+      (bk.ty?'<div class="chs">'+days.slice(0,12).map(d=>'<button type="button" class="dy" data-dy="'+d+'" aria-pressed="'+(d===bk.day)+'"><small>'+new Date(d).toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')+'</small>'+new Date(d).getDate()+'</button>').join('')+'</div>'+
+        '<div class="hs">'+L.filter(x=>D0(x[0])===bk.day).map(x=>'<button type="button" data-s="'+x[0]+'" aria-pressed="'+(bk.s===x[0])+'">'+HM(x[0])+'</button>').join('')+'</div>'+
+        (bk.s?'<p style="margin-top:10px;color:var(--ink)">Pides el <b>'+esc(DL(bk.s))+' a las '+HM(bk.s)+'</b> · <a href="#" data-no="1">quitar</a></p>':''):'')}
   m.innerHTML='<header class="hd">'+logo+'<div><h1>'+esc(P.n)+'</h1>'+(P.who?'<div class="who">con '+esc(P.who)+'</div>':'')+'</div></header>'+
     (P.bio?'<section class="card bio">'+esc(P.bio)+'</section>':'')+
     (S.length?'<section class="card"><h2>Cómo puedo ayudarte</h2>'+S.map(s=>'<div class="sv">'+(s.p?'<span class="p">'+esc(s.p)+'</span>':'')+'<b>'+esc(s.n)+'</b>'+(s.inc?'<small>'+esc(s.inc)+'</small>':'')+'</div>').join('')+'</section>':'')+
@@ -61,16 +78,20 @@ rpc('coach_page',{p_slug:slug}).then(r=>r.ok?r.json():null).then(P=>{
     '<label>Tu objetivo<select name="obj"><option value="">Elige uno</option>'+OBJ.map(o=>'<option>'+o+'</option>').join('')+'</select></label>'+
     (S.length?'<label>Lo que te interesa<select name="svc"><option value="">Aún no lo sé</option>'+S.map(s=>'<option>'+esc(s.n)+'</option>').join('')+'</select></label>':'')+
     '<label>¿Algo que quieras contarme? <small>(si quieres)</small><textarea name="msg" rows="3" maxlength="600"></textarea></label>'+
+    (BK?'<div class="bk" id="bk"></div>':'')+
     '<button type="submit">'+esc(P.cta||'Quiero empezar')+'</button><p class="err" id="er" role="alert"></p>'+
     '<p class="priv">Tus datos solo los recibe '+esc(P.who||P.n)+' para contactarte. No se usan para nada más.</p></form></section>'+
     '<footer>con Team Biscuit</footer>';
   const f=document.getElementById('fm'),er=document.getElementById('er');
+  if(BK){bkDraw();document.getElementById('bk').addEventListener('click',e=>{const b=e.target.closest('[data-ty],[data-dy],[data-s],[data-no]');if(!b)return;e.preventDefault();
+    if(b.dataset.ty){bk.ty=b.dataset.ty;bk.s=null;bk.day=null}else if(b.dataset.dy){bk.day=+b.dataset.dy;bk.s=null}else if(b.dataset.s){bk.s=+b.dataset.s}else bk.s=null;bkDraw()})}
   f.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f).entries());
     if(!String(d.name||'').trim()){er.textContent='Pon tu nombre.';return}
     if(!String(d.tel||'').trim()&&!String(d.email||'').trim()){er.textContent='Pon un teléfono o un email para que pueda contactarte.';return}
-    const b=f.querySelector('button');b.disabled=true;er.textContent='';
+    if(BK&&bk.s){d.when=String(bk.s);d.ty=bk.ty||''}
+    const b=f.querySelector('button[type=submit]');b.disabled=true;er.textContent='';
     rpc('lead_add',{p_slug:slug,p_data:d}).then(r=>{if(!r.ok)return r.json().then(x=>{throw new Error(x&&x.message||'error')});
-      document.getElementById('f').innerHTML='<div class="ok"><div>✓</div><h2 style="color:var(--ink)">¡Recibido!</h2><p>'+esc(P.who?P.who.split(' ')[0]:P.n)+' te escribirá muy pronto.</p></div>'})
+      document.getElementById('f').innerHTML='<div class="ok"><div>✓</div><h2 style="color:var(--ink)">¡Recibido!</h2><p>'+(d.when?'Has pedido el <b>'+esc(DL(+d.when))+' a las '+HM(+d.when)+'</b>. ':'')+esc(P.who?P.who.split(' ')[0]:P.n)+(d.when?' te confirmará la cita muy pronto.':' te escribirá muy pronto.')+'</p></div>'})
      .catch(x=>{b.disabled=false;er.textContent=/Demasiados/.test(x.message)?'Ahora mismo no se pueden enviar más. Prueba mañana.':'No se ha podido enviar. Revisa la conexión y prueba otra vez.'})});
 }).catch(nf);
 })();

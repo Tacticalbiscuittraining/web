@@ -7539,6 +7539,43 @@ html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (pod
 .ma-f input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit}
 .ma-go{margin-top:14px}
 
+/* 5 dic 2026 · «Tus ejercicios para casa» (app del cliente de otro profesional) */
+.hx-cc .pp-pi{color:var(--pro-c,#2f7de1);background:color-mix(in oklab,var(--pro-c,#2f7de1) 16%,transparent)}
+.hx-cl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.hx-cl li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line,rgba(127,127,127,.15))}
+.hx-ck{width:34px;height:34px;flex:none;border-radius:50%;border:2px solid var(--pro-c,#2f7de1);background:transparent;color:#fff;font:inherit;font-weight:800;cursor:pointer;transition:transform .15s ease}
+.hx-ck:active{transform:scale(.92)}
+.hx-ck[aria-pressed=true]{background:var(--pro-c,#2f7de1)}
+.hx-ct{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.hx-ct em{font-style:normal;font-weight:700;color:var(--pro-c,#2f7de1);font-size:14px}
+.hx-ct small{opacity:.7}
+.hx-pl{flex:none}
+.hx-wk{margin:10px 0 0;font-size:14px}
+.hx-vm{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px;background:color-mix(in oklab,#0d0f14 88%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff}
+.hx-vb{width:min(560px,100%);display:grid;gap:10px}
+.hx-vh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hx-vb video{width:100%;max-height:70vh;border-radius:14px;background:#000}
+a.hx-pl{text-decoration:none;color:inherit}
+
+/* 5 dic 2026 · «Pedir cita» (app del cliente de otro profesional) */
+.rs-cc .pp-pi{color:var(--pro-c,#2f7de1);background:color-mix(in oklab,var(--pro-c,#2f7de1) 16%,transparent)}
+.rs-ch{margin-top:10px}
+.rs-days{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
+.rs-days::-webkit-scrollbar{display:none}
+.rs-d{flex:none;width:52px;padding:8px 0;border-radius:14px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.rs-d small{font-size:11px;opacity:.7;text-transform:capitalize}
+.rs-d b{font-size:18px}
+.rs-d[aria-pressed=true]{background:var(--pro-c,#2f7de1);border-color:var(--pro-c,#2f7de1);color:#fff}
+.rs-sl{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px;margin-top:8px}
+.rs-sl button{min-height:42px;border-radius:12px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.rs-sl button[aria-pressed=true]{background:var(--pro-c,#2f7de1);border-color:var(--pro-c,#2f7de1);color:#fff}
+.rs-pend{margin:6px 0;font-size:14px;opacity:.8}
+.rs-ok{margin:8px 0;color:#2f9a68;font-size:15px}
+.rs-no{margin:8px 0 0;color:#c2412d;font-size:14px}
+.rs-ch{display:flex;flex-wrap:wrap;gap:8px}
+.rs-ch button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.rs-ch button[aria-pressed=true]{background:var(--pro-c,#2f7de1);border-color:var(--pro-c,#2f7de1);color:#fff}
+
 /* 28 nov: aviso de ejercicios nuevos de otros entrenadores (solo Robert, en el Panel) */
 .la-c h2{display:flex;align-items:center;gap:8px}
 .la-s{margin:0 0 10px;font-size:13px}

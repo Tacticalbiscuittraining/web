@@ -6104,6 +6104,11 @@ li.cs>b{color:var(--muted);font-weight:500;font-size:.86em}
 .s9.s9-c3 h2{font-size:32px}
 .s9.s9-c3 .sx-t b{font-size:20px}
 .s9.s9-c3 .sx-ts>.sx-t{padding:6px}
+/* 6 dic (Robert): el cuadro del «Reto de hoy» con su foto de fondo (fila de mancuernas, df/reto.webp), sutil y fundida hacia los anillos */
+.dx-card{position:relative;isolation:isolate;overflow:hidden}
+.dx-card::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:url(df/reto.webp) 70% 45%/cover no-repeat;opacity:.3;
+  -webkit-mask:linear-gradient(105deg,transparent 25%,rgba(0,0,0,.65) 60%,#000 100%);mask:linear-gradient(105deg,transparent 25%,rgba(0,0,0,.65) 60%,#000 100%)}
+body.at-lt .dx-card::before{opacity:.16}
 
 /* ---------- 18 nov 2026 · el estilo nuevo de Entreno/Dieta en el resto de pestañas (src/pestanas.js). Solo transform y opacity ---------- */
 .pe-rg .pe-rt{fill:none;opacity:.2}
@@ -6254,6 +6259,18 @@ html body[data-ct=mensajes] .chat-card.cli .chat:has(>.tb-lsc)::before{display:n
 .tb-lsc i{position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,236,190,.55) 50%,transparent 62%);opacity:0;transform:translateX(-70%)}
 @media (prefers-reduced-motion:no-preference){html body[data-ctin=mensajes] .tb-lsc i{animation:tbLsS .9s cubic-bezier(.45,.05,.3,1) .12s both}}
 @media print{.tb-lsc{display:none}}
+/* 6 dic (Robert): el logo de la pestaña se intuye un poco a través de los cuadros (#tbLso, pestanas.js): copia tenue por encima del contenido */
+#tbLso{display:none;position:fixed;inset:-10vh 0;z-index:40;pointer-events:none;will-change:transform;opacity:.42;-webkit-mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat;mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat}
+:is(html body[data-ct=entreno],html body[data-ct=dieta],html body[data-ct=seguimiento],html body[data-ct=perfil],html body[data-ct=calendario],html body[data-ct=inicio]) #tbLso{display:block}
+html body[data-ct=entreno] #tbLso{background:rgba(63,224,204,.09)}
+html body[data-ct=dieta] #tbLso{background:rgba(241,207,106,.09)}
+html body[data-ct=seguimiento] #tbLso{background:rgba(156,194,238,.09)}
+html body[data-ct=perfil] #tbLso{background:rgba(215,222,230,.09)}
+html body[data-ct=calendario] #tbLso{background:rgba(185,174,255,.09)}
+html body[data-ct=inicio] #tbLso{background:rgba(255,190,165,.16)}
+body.at-lt #tbLso{opacity:.3}
+@media (prefers-reduced-motion:reduce){#tbLso{transform:none!important}}
+@media print{#tbLso{display:none!important}}
 
 /* 18 nov (Robert, A + B): botones fáciles de tocar en el móvil y más contraste en textos que se leían mal */
 /* A · botones pequeños a 40 px de alto en pantallas táctiles */
@@ -8550,6 +8567,24 @@ body.at-lt .cm-add2.d5-acc .cm-a2::before,body.at-lt .cm-add2.d5-acc .rcb-in::be
 label.fp-b.d5-cam{color:#fff;line-height:0}
 label.fp-b.d5-cam .d5-cami{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
 label.fp-b.d5-cam .d5-cami svg{display:block;transform:translateY(-.5px)}
+.fp-ai-w>label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* fotos de las comidas plegadas (public/df/m-*.webp, licencia Unsplash): m-desayuno photo-1700798981894 (Kealeboga Lethebe, miel y té);
+   m-media photo-1549614614-bf52db337b9e (Nicholas Ergemla, fruta); m-comida photo-1474979266404 (Roberta Sorge, aceite de oliva);
+   m-merienda photo-1545246909 (Daily Slowdown, miel); m-cena photo-1634114236822 (Florian Pinkert, vela); m-x1 photo-1634657443172 (Melina Kiefer, aceitunas);
+   m-x3 photo-1509358271058 (Pratiksha Mohanty, especias). public/df/reto.webp (Entreno) photo-1734630341082 (Jason Grant, mancuernas) */
+/* 6 dic (Robert): foto de fondo en cada comida plegada (--mbg, dieta4.js), suave, a la derecha y fundida hacia el texto, sobre el brillo de su color */
+.d4-tl>.mx:not(.open)>.mx-h::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:var(--mbg,none) 60% 50%/cover no-repeat;opacity:.34;
+  -webkit-mask:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.6) 55%,#000 100%);mask:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.6) 55%,#000 100%)}
+body.at-lt .d4-tl>.mx:not(.open)>.mx-h::after{opacity:.2}
+/* iconos de las casillas de abajo: de cristal con su color, como el de Picoteo, para que encajen con la foto */
+.cm-add2.d5-acc .cm-add .cm-a2-i{background:color-mix(in srgb,#E7C35A 20%,rgba(10,8,4,.35))!important;color:#F3D57A!important;box-shadow:none!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.cm-add2.d5-acc .cm-add .cm-a2-p{color:#1d1503}
+.cm-add2.d5-acc .rcb-in .rcb-ic{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+/* la foto de Recetas sin la tabla redonda justo detrás del icono: se ven las especias y las hierbas */
+.cm-add2.d5-acc .rcb-in::before{background-position:100% 100%!important;background-size:190% auto!important}
+/* «712» de la comida extra: de cristal, no un cuadro opaco */
+.d4-tl>.mx:not(.open) .d4-th.cm-thr{background:rgba(20,17,12,.38)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 
 /* 5 dic 2026 · resto de la app más limpia (src/limpio.js) */
 .lp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

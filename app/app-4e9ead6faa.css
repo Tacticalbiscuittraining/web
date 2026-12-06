@@ -8425,6 +8425,8 @@ html body #main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.se
 html body #main .tx-b .exo-r.todo>.setrow2.sp2:not(:has(.setok:checked)):not(.setrow2.sp2:not(:has(.setok:checked)) ~ *)~.setrow2.sp2{opacity:.42!important}
 html body #main .tx-b .exo-r.todo>.setrow2.sp2:has(.setok:checked){opacity:.55}
 html body #main .tx-b .exo-r.todo>.setrow2.sp2{transition:opacity .3s}
+/* 6 dic: la miniatura del ejercicio abierto y las fotos de «Técnica» se amplían al tocarlas */
+#main .tx.open>.tx-h .tx-ph,#xSheet .xl-ims img{cursor:zoom-in}
 
 /* 5 dic 2026: Dieta › Hoy más limpia (src/dieta5.js) */
 .d5-hid{display:none!important}
@@ -8507,6 +8509,47 @@ label.fp-b.d5-cam{position:absolute;right:14px;top:14px;width:46px;height:46px;m
 .d5-o .eatg{margin:14px 0 18px}
 @media (prefers-reduced-motion:reduce){.d5-h .dh2-act.d5-act,.sx-alt.d5-alt{animation:none}}
 details.d5-mac{margin-top:-6px;animation:d5In .3s cubic-bezier(.32,.72,0,1)}
+/* 6 dic (Robert): fondos sutiles en Dieta › Hoy (la tarjeta del anillo se queda sin foto: no le gustó)
+/* 2 · comidas plegadas: brillo suave del color de cada comida (--mc), sin fotos repetidas; vale para cualquier número de comidas */
+.d4-tl>.mx>.mx-h{position:relative;isolation:isolate}
+.d4-tl>.mx:not(.open)>.mx-h::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(130% 160% at 100% 50%,color-mix(in srgb,var(--mc,#E7B93E) 22%,transparent) 0%,transparent 62%),linear-gradient(90deg,transparent 40%,color-mix(in srgb,var(--mc,#E7B93E) 7%,transparent))}
+body.at-lt .d4-tl>.mx:not(.open)>.mx-h::before{opacity:.7}
+/* 3 · «Siguiente»: menos hueco; la foto baja y queda detrás del título, con el texto siempre legible */
+.d4-nx.d5-nx .d4-nx-ph{height:150px;background-position:78% 50%}
+.d4-nx.d5-nx .d4-nx-ph::after{background:linear-gradient(90deg,rgba(17,17,17,.9) 0%,rgba(17,17,17,.55) 45%,rgba(17,17,17,.05) 80%),linear-gradient(180deg,rgba(17,17,17,0) 45%,#111 100%)}
+.d4-nx.d5-nx h3{margin-top:22px;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.d4-nx.d5-nx .d4-nx-d{text-shadow:0 1px 8px rgba(0,0,0,.7)}
+/* 6 dic (Robert): Comida · Picoteo · Recetas con el mismo brillo sutil de su color */
+.cm-add2.d5-acc .cm-a2,.cm-add2.d5-acc .rcb-in{position:relative;isolation:isolate;overflow:hidden}
+.cm-add2.d5-acc .cm-a2::before,.cm-add2.d5-acc .rcb-in::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--k,#C9A25A) 26%,transparent) 0%,transparent 65%),radial-gradient(90% 70% at 50% 110%,color-mix(in srgb,var(--k,#C9A25A) 12%,transparent),transparent 70%)}
+body.at-lt .cm-add2.d5-acc .cm-a2::before,body.at-lt .cm-add2.d5-acc .rcb-in::before{opacity:.75}
+/* 6 dic (Robert): «todos los cuadros con una imagen de fondo adaptada, sutil, sin repetir».
+   Fotos propias de cada cuadro en public/df (ninguna se repite con dt/ ni con las recetas), licencia Unsplash:
+   df/kcal.webp    = https://unsplash.com/photos/wtevVfGYwnM (NordWood Themes): verduras y fruta sobre mármol negro → nutrientes del día
+   df/comida.webp  = https://unsplash.com/photos/a-fork-on-a-plate (Seval Torun, photo-1666475877314) → apuntar una comida
+   df/picoteo.webp = photo-1769255484233 (Naveena V): cuencos de frutos secos → picoteo
+   df/recetas.webp = https://unsplash.com/photos/AqEtPR8ahdQ (Sergey Kotenev): tabla, hierbas y especias → recetas
+   df/semana.webp  = https://unsplash.com/photos/YB9VU4necQo (Leanna Myers): táperes preparados → tu semana */
+.dh2.d5-h,.d4-rts.d5-rts .d5-rg{position:relative;isolation:isolate;overflow:hidden}
+.dh2.d5-h::before,.d4-rts.d5-rts .d5-rg::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background-size:cover;background-repeat:no-repeat}
+.dh2.d5-h::before{background-image:url(df/kcal.webp);background-position:50% 30%;opacity:.3;
+  -webkit-mask:linear-gradient(100deg,transparent 18%,#000 75%);mask:linear-gradient(100deg,transparent 18%,#000 75%)}
+.d4-rts.d5-rts .d5-rg::before{background-image:url(df/semana.webp);background-position:50% 55%;opacity:.2;
+  -webkit-mask:radial-gradient(120% 140% at 50% 0%,#000 30%,transparent 85%);mask:radial-gradient(120% 140% at 50% 0%,#000 30%,transparent 85%)}
+.cm-add2.d5-acc .cm-a2::before,.cm-add2.d5-acc .rcb-in::before{background-size:cover;background-repeat:no-repeat;opacity:.34;
+  -webkit-mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 55%,transparent 100%);mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 55%,transparent 100%)}
+.cm-add2.d5-acc .cm-add::before{background-image:url(df/comida.webp);background-position:60% 45%}
+.cm-add2.d5-acc .cm-pico::before{background-image:url(df/picoteo.webp);background-position:50% 60%}
+.cm-add2.d5-acc .rcb-in::before{background-image:url(df/recetas.webp);background-position:50% 50%}
+body.at-lt .dh2.d5-h::before{opacity:.16}
+body.at-lt .d4-rts.d5-rts .d5-rg::before{opacity:.12}
+body.at-lt .cm-add2.d5-acc .cm-a2::before,body.at-lt .cm-add2.d5-acc .rcb-in::before{opacity:.2}
+/* 6 dic: icono de cámara centrado de verdad en su círculo */
+label.fp-b.d5-cam{color:#fff;line-height:0}
+label.fp-b.d5-cam .d5-cami{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+label.fp-b.d5-cam .d5-cami svg{display:block;transform:translateY(-.5px)}
 
 /* 5 dic 2026 · resto de la app más limpia (src/limpio.js) */
 .lp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -8812,6 +8855,8 @@ body[data-ct=inicio] .hub::before{background:radial-gradient(70% 22% at 15% 4%,r
 .hub .lp-hd>.hub-acts.lp-btns{justify-content:center!important;flex-wrap:nowrap!important;margin-top:14px}
 .hub .lp-hd>.lp-btns>.gx7-go,.hub .lp-hd>.lp-btns>.p-cal{flex:1 1 0!important;max-width:none!important;justify-content:center!important}
 body[data-ct=inicio] .hub .hub-hero.lp-hd{padding-bottom:10px!important}
+/* 6 dic: recordatorios de hoy junto a «N clientes te necesitan» */
+.dh-day .dh-rn{font-size:13px;font-weight:600;opacity:.75;white-space:nowrap}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */

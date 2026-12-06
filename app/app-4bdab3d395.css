@@ -8793,6 +8793,11 @@ body[data-ct=inicio] .hub::before{background:radial-gradient(70% 22% at 15% 4%,r
 .hub .hub-body>.nv-wb::before,.hub .hub-body>.nv-wb::after{background-image:none!important;content:none!important}
 .hub .hub-body>.card.nv-wb.nv-wbmin{background-position:0 0,right center,0 0!important;background-size:auto,cover,auto!important}
 .hub .hub-body>.card.nv-wb{background-position:0 0,right center,0 0!important;background-size:auto,cover,auto!important}
+/* 6 dic: las tarjetas con foto de fondo van siempre con letra clara, también en modo claro (el título salía oscuro sobre la foto) */
+.hub .hub-body>:is(.rv-cli,.x-hc.xm-home,.nv-wb,.tq-home){color-scheme:dark;--fg:#F4EEDF;--muted:#B9AE94;color:#F4EEDF!important}
+.hub .hub-body>:is(.rv-cli,.x-hc.xm-home,.nv-wb,.tq-home) :is(b,strong,h2,h3,h4){color:#fff!important}
+.hub .hub-body>:is(.rv-cli,.x-hc.xm-home,.nv-wb,.tq-home) :is(small,p):not(.tq-dot):not([class*=hoy]){color:#C9BFA8!important}
+.hub .hub-body>.x-hc.xm-home button:not(.xm-rh){background:rgba(20,16,12,.72)!important;color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;box-shadow:none!important}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */

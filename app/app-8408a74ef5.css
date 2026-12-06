@@ -8578,9 +8578,9 @@ label.fp-b.d5-cam .d5-cami svg{display:block;transform:translateY(-.5px)}
   -webkit-mask:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.6) 55%,#000 100%);mask:linear-gradient(90deg,transparent 22%,rgba(0,0,0,.6) 55%,#000 100%)}
 body.at-lt .d4-tl>.mx:not(.open)>.mx-h::after{opacity:.2}
 /* iconos de las casillas de abajo: de cristal con su color, como el de Picoteo, para que encajen con la foto */
-.cm-add2.d5-acc .cm-add .cm-a2-i{background:color-mix(in srgb,#E7C35A 20%,rgba(10,8,4,.35))!important;color:#F3D57A!important;box-shadow:none!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.cm-add2.d5-acc .cm-add .cm-a2-i{background:color-mix(in srgb,#E7C35A 20%,transparent)!important;color:#F3D57A!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}
 .cm-add2.d5-acc .cm-add .cm-a2-p{color:#1d1503}
-.cm-add2.d5-acc .rcb-in .rcb-ic{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.cm-add2.d5-acc .rcb-in .rcb-ic{-webkit-backdrop-filter:none;backdrop-filter:none}
 /* la foto de Recetas sin la tabla redonda justo detrás del icono: se ven las especias y las hierbas */
 .cm-add2.d5-acc .rcb-in::before{background-position:100% 100%!important;background-size:190% auto!important}
 /* «712» de la comida extra: de cristal, no un cuadro opaco */
@@ -9097,6 +9097,9 @@ html.tb-zn #main .mx-h .mx-t b,html.tb-zn #main .mx-h>span b,html.tb-zn #main h3
 body.at-lt #main .tr-bars>.esub:first-child .es-b:has(.es-hoy):not([aria-selected="true"]),body.at-lt #main .tr-bars>.esub:first-child .es-b:has(.es-hoy):not([aria-selected="true"]) :is(svg,.xi){color:#C4472B!important}
 #main .tr-bars>.esub:first-child .es-b:has(.es-hoy)[aria-selected="true"]{position:relative}
 #main .tr-bars>.esub:first-child .es-b:has(.es-hoy)[aria-selected="true"]::after{content:'';position:absolute;top:5px;right:7px;width:7px;height:7px;border-radius:50%;background:#F0734F;box-shadow:0 0 0 2px rgba(0,0,0,.25)}
+/* intervalos de hora («13:30-14:30») se pueden partir tras el guion, como antes (columna de horas de «Tu día», 6 dic) */
+tb-z.zr{white-space:normal}
+.d4-tm tb-n{font-size:1em}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

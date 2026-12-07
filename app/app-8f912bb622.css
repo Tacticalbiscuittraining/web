@@ -9611,6 +9611,9 @@ html.fx-on #main .tx.nx[style*="translate"]>.nx-next{bottom:calc(env(safe-area-i
 /* 7 dic (simulador): la foto de fondo de la comida plegada se salía por las esquinas derechas (.mx 26 px, .mx-h 13 px) */
 .d4-tl>.mx:not(.open)>.mx-h::after{border-radius:0 calc(var(--mxr,26px) - 1px) calc(var(--mxr,26px) - 1px) 0}
 
+/* 7 dic (5.ª prueba): al poner el dedo en la foto, la regla general de botones (:active scale .96) encogía foto y título y dejaba un borde negro */
+html.fx-on #main .tx.nx>.tx-h:active,html.fx-on #main .tx.nx>.tx-h .tx-phw:active,html.fx-on #main .tx.nx>.tx-h .xl-rg:active{transform:none!important}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

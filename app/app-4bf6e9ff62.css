@@ -6271,6 +6271,11 @@ html body[data-ct=inicio] #tbLso{background:rgba(255,190,165,.16)}
 body.at-lt #tbLso{opacity:.3}
 @media (prefers-reduced-motion:reduce){#tbLso{transform:none!important}}
 @media print{#tbLso{display:none!important}}
+/* 7 dic (Robert, iPhone): en el panel del entrenador ya hay logo fijo de fondo (body::before); la copia tenue de las pestañas del cliente
+   (#tbLso, que además sube un poco al bajar) se quedaba encendida y se veían dos logos descolocados */
+html body.at-on #tbLso,html body.at-on #tbLs{display:none!important}
+/* …y su propio logo fijo sigue (antes, con el nombre de pestaña de la ficha, «entreno», se apagaba y quedaba solo el del cliente moviéndose) */
+html body.at-on[data-ct]::before{display:block!important}
 
 /* 18 nov (Robert, A + B): botones fáciles de tocar en el móvil y más contraste en textos que se leían mal */
 /* A · botones pequeños a 40 px de alto en pantallas táctiles */
@@ -6312,7 +6317,10 @@ body.at-lt #tbLso{opacity:.3}
  .tx-b .rt-go{min-height:36px}
  .setrow2.sp2>.esv,.sx-da,.sp-x,.sp-new,.sp-use,.linkbtn,.seg-s button{position:relative}
  .setrow2.sp2>.esv::after,.sx-da::after,.sp-x::after,.sp-new::after,.sp-use::after,.linkbtn::after,.seg-s button::after{content:'';position:absolute;inset:-8px -2px}
- #app details>summary{position:relative}#app details>summary::after{content:'';position:absolute;inset:-9px 0}}
+ #app details>summary{position:relative}
+ /* 7 dic (Robert): quitado el «área de toque» invisible de los desplegables (::after): pisaba la flecha propia de muchos desplegables (la borraba) y,
+    con su translateY(-50 %), se subía 40 px sobre el bloque de encima: al tocar «Nota de tu entrenador» se abría «Calentamiento previo» */
+}
 :root[data-theme="light"] .sh-wk .es-b[aria-selected="true"]{background:#8A6A0A;border-color:#8A6A0A}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .sh-wk .es-b[aria-selected="true"]{background:#8A6A0A;border-color:#8A6A0A}:root:not([data-theme="dark"]) body[data-ct=calendario] .cal-rest h4{color:#4A4170}}
 :root[data-theme="light"] body[data-ct=calendario] .cal-rest h4{color:#4A4170}
@@ -6806,6 +6814,9 @@ body.at-lt #ciM .ci-th.off button{background:color-mix(in srgb,#7a3a28 6%,transp
 #ciM .ci-vs{height:52px}
 #ciM .ci-vs{height:auto}#ciM .ci-vs button{min-height:44px}
 #ciM .ci-mo{touch-action:pan-y}
+/* 7 dic: etiquetas de la ficha de cita iguales («NOTA PRIVADA» salía en minúsculas junto a «TIPO DE CITA», «DÍA», «HORA») */
+.ci-fb .ci-f>span{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;color:var(--muted)}
+.ci-fb .ci-f>span em{text-transform:none;letter-spacing:0;font-weight:400}
 
 /* ---------- 25 nov: panel del entrenador «Atardecer» (ver atardecer.js) ----------
    Mismos colores que la app de clientes: degradado de atardecer arriba, granate profundo abajo, acento coral/melocotón y botones verde azulado.
@@ -7043,6 +7054,8 @@ body.at-on.at-lt .tb-brief{background:linear-gradient(90deg,rgba(255,138,107,.14
 .sp-all .sp-l::after{content:" ✓"}
 .sp-nm{transition:opacity .3s ease}
 .sp-row,.sp-row .sp-b{-webkit-tap-highlight-color:transparent}
+/* 6 dic noche: en Dieta la fila de suplementos ya tiene el hueco de la página; con su margen quedaba 10 px más separada que el resto */
+.p-body>.sp-row{margin-top:0}
 
 /* 1 dic: medicación y suplementos de la entrevista en lista (src/int-toma.js) */
 .it-b{margin:0 0 10px}
@@ -7656,6 +7669,8 @@ html.esp-nt .ze-f:has(>select[data-zt-za=tr]),html.esp-nf .ze-f:has(>select[data
 .pp-zt2 td{padding:7px 6px;border-top:1px solid var(--line,rgba(127,127,127,.2))}
 .pp-zt2 td:first-child{font-weight:600}
 html.esp-nt.esp-nf .pe-day{display:none!important}  /* sin entreno ni dieta (podólogo): «Tu día» no tiene nada que contar */
+/* 7 dic: la «Fase 1» de la cabecera es la fase de la dieta: sin dieta (podólogo, osteópata, pilates, yoga, masaje…) no significa nada para el paciente */
+html.esp-nf .hub .hub-eye .hub-ph,html.esp-nf .hub .hub-eye .lp-sep{display:none!important}
 
 /* 5 dic 2026 · «¿Cómo llegas hoy?» del deportista de un preparador físico */
 .pf-cl .pp-pi{color:var(--pro-c,#1FB5A5);background:color-mix(in oklab,var(--pro-c,#1FB5A5) 16%,transparent)}
@@ -8635,7 +8650,7 @@ body.at-lt .d4-tl>.mx:not(.open)>.mx-h::after{opacity:.2}
 /* 4 · Perfil */
 .pf .pe-best,.pf .pf-save{display:none!important}
 .pf .pf-hero{display:grid!important;grid-template-columns:84px minmax(0,1fr);column-gap:16px;align-items:center;padding:18px!important}
-.pf .pf-hero .pf-av,.pf .pf-hero .pf-av>span{width:84px!important;height:84px!important;font-size:30px!important;margin:0!important}
+.pf .pf-hero .pf-av,.pf .pf-hero .pf-av>span:not(.xr-frs){width:84px!important;height:84px!important;font-size:30px!important;margin:0!important}
 .pf .pf-hero .pf-id{margin:0!important;text-align:left!important}
 .pf .pf-hero .pf-id h2{font-size:24px!important;margin:0 0 6px!important;text-align:left!important}
 .pf .pf-hero .pf-id .xr-rk{margin:0!important}
@@ -8892,6 +8907,50 @@ body[data-ct=inicio] .hub::before{background:radial-gradient(70% 22% at 15% 4%,r
 body[data-ct=inicio] .hub .hub-hero.lp-hd{padding-bottom:10px!important}
 /* 6 dic: recordatorios de hoy junto a «N clientes te necesitan» */
 .dh-day .dh-rn{font-size:13px;font-weight:600;opacity:.75;white-space:nowrap}
+/* 6 dic noche: «Fase 2» dorado sobre el atardecer rosa casi no se leía: mismo color, más claro y con sombra suave */
+.hub .lp-hd .hub-eye .hub-ph{color:#ffe3a3;font-weight:700;text-shadow:0 1px 3px rgba(60,20,10,.55)}
+/* 7 dic (Robert, iPhone): Perfil con marco del vestuario. El marco se encogía dentro del círculo (la regla de arriba lo dejaba en 84 px)
+   y salía dos veces; ahora, como en Inicio, el hueco es de 100 px, la foto de 55 px y el marco la rodea entera sin salirse de la tarjeta. */
+.pf .pf-hero .pf-av.xr-pfav{width:100px!important;height:100px!important;display:grid!important;place-items:center;position:relative}
+.pf .pf-hero .pf-av.xr-pfav>span:not(.xr-frs):not(.pf-cam),.pf .pf-hero .pf-av.xr-pfav>img{width:55px!important;height:55px!important;font-size:20px!important;grid-area:1/1}
+.pf .pf-hero .pf-av.xr-pfav>.xr-frs{width:calc(100% * var(--k,1))!important;height:calc(100% * var(--k,1))!important}
+.pf .pf-hero .pf-av.xr-pfav>.xr-frs~.xr-frs{display:none!important}
+.pf .pf-hero .pf-av.xr-pfav .pf-cam{right:6px;bottom:6px}
+/* cabecera de Perfil (y demás pestañas): con marco, la foto pequeña para que el marco quepa en su botón y no se salga por arriba */
+html[data-xfr]:not([data-xfr=""]) .p-me .avatar{width:24px!important;height:24px!important;font-size:9px!important}
+/* cifras de la tarjeta (semanas, entrenos, días de dieta): texto centrado en su cuadro aunque una tenga 2 líneas */
+.pf .pf-hero .pe-t{align-content:center}
+/* Conexiones: solo las píldoras, sin la caja alrededor (si se abre una, vuelve la caja con su contenido) */
+.pf .pe-grp:has(>.lp-cx):not(:has(>.lp-cxc.open)){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.pf .pe-grp:has(>.lp-cx):not(:has(>.lp-cxc.open))::before,.pf .pe-grp:has(>.lp-cx):not(:has(>.lp-cxc.open))::after{display:none!important}
+/* las 3 píldoras con la misma letra (antes «Polar» salía distinta a veces) */
+html.tb-zn .lp-cxb{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+/* 7 dic: píldoras del Panel en modo claro (el entrenador por defecto): borde/fondo blancos sobre fondo claro = texto suelto sin píldora y cifras casi invisibles */
+@media (max-width:880px){
+  body.at-lt .lp-chip{border-color:rgba(90,40,20,.16);background:rgba(255,255,255,.62)}
+  body.at-lt .lp-chip b{color:#c2502a}
+  body.at-lt .lp-chip.on{border-color:#c2502a;background:rgba(194,80,42,.10)}
+}
+/* 7 dic (Robert, iPhone): periodización del panel. La semana «actual» se salía de la caja (margen negativo) y no cuadraba con las demás;
+   la fecha de inicio se salía por la derecha (Safari da ancho propio a los campos de fecha); el texto de ayuda iba pegado al borde */
+.meso .meso-row{padding-inline:10px;box-sizing:border-box}
+.meso .meso-row.cur{margin-inline:0;padding-inline:10px;border-radius:12px}
+.meso .meso-help{margin:12px 0 0;padding:0 10px;font-size:13.5px;line-height:1.45}
+#app .in[type=date]{-webkit-appearance:none;appearance:none;min-width:0;max-width:100%;box-sizing:border-box;display:block;width:100%;text-align:left}
+#app .in[type=date]::-webkit-date-and-time-value{text-align:left}
+#app .xt-n .in[type=date],#app .xt-q .in[type=date]{width:auto;display:inline-block}
+#app .in[type=date][hidden]{display:none!important}
+/* 7 dic (Robert): «← Clientes» con el texto pegado arriba (alto mínimo táctil sin centrar) y casi encima de «SEMANA 1 DE 4» */
+.cv .m-back,.cv .cx-back{align-items:center;justify-content:center;line-height:1}
+@media (max-width:880px){.cv .m-back{margin-bottom:12px!important}}
+
+/* 7 dic: barra del editor con «Descartar» y «✓ Listo» */
+.ft-edb .ft-edbb{display:flex;gap:8px;flex:none;align-items:center}
+.ft-edb .ft-disc.arm{background:#c2412d;color:#fff;border-color:#c2412d}
+/* 7 dic (Robert, iPhone): las píldoras del Panel se pisaban: Safari no recolocaba la fila cuando la letra nueva cambiaba su ancho después de pintarla.
+   Ahora llevan su letra desde el principio y la letra nueva no las toca (tb-nozr) */
+.lp-chips .lp-chip{flex:none;white-space:nowrap;font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:600;letter-spacing:.03em;font-size:16px}
+.lp-chips .lp-chip b{font-weight:700;font-size:1.1em}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */
@@ -9076,9 +9135,10 @@ html.rw-sala .xg-shelf:has(>.xg-g.rw-row){padding-bottom:12px!important}
 @media (prefers-reduced-motion:reduce){.rw-tq *{animation:none!important}.rw-sum-g button{animation:none;opacity:1;transform:none}}
 
 /* 6 dic 2026 · letra «marcador» (tipo.js): cifras cortas con el color de la pestaña, unidades y etiquetas pequeñas en mayúsculas estrechas, títulos de sección en mayúsculas */
-html.tb-zn body{--zn:#F3D57A}
-html.tb-zn body[data-ct=dieta]{--zn:#F3D57A}html.tb-zn body[data-ct=entreno],html.tb-zn body[data-ct=calendario]{--zn:#6FE6D4}html.tb-zn body[data-ct=seguimiento]{--zn:#8EC2FF}html.tb-zn body[data-ct=inicio]{--zn:#FFC86E}html.tb-zn body[data-ct=perfil]{--zn:#F3D57A}
-html.tb-zn body.at-lt{--zn:#8A6508}html.tb-zn body.at-lt[data-ct=entreno],html.tb-zn body.at-lt[data-ct=calendario]{--zn:#0B7F72}html.tb-zn body.at-lt[data-ct=seguimiento]{--zn:#1F5FB0}html.tb-zn body.at-lt[data-ct=inicio]{--zn:#9A3B12}
+html.tb-zn body{--zn:#F3D57A;--znd:#8A6508}
+html.tb-zn body[data-ct=entreno],html.tb-zn body[data-ct=calendario]{--zn:#6FE6D4;--znd:#0B7F72}html.tb-zn body[data-ct=seguimiento]{--zn:#8EC2FF;--znd:#1F5FB0}html.tb-zn body[data-ct=inicio]{--zn:#FFC86E;--znd:#9A3B12}
+/* el color de la cifra depende de la letra que la rodea (tipo.js mira su luminosidad): clara → color claro de la pestaña; oscura → color oscuro. Así se lee igual en tarjetas oscuras dentro del modo claro */
+tb-z.zd tb-n{color:var(--znd,inherit)}
 tb-z{display:inline;white-space:nowrap}
 tb-n{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:700;font-variant-numeric:tabular-nums;font-size:1.16em;letter-spacing:.01em;line-height:1;color:var(--zn,inherit)}
 tb-u{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:600;font-size:.72em;opacity:.7;letter-spacing:.08em;text-transform:uppercase;margin-left:.08em}
@@ -9100,6 +9160,8 @@ body.at-lt #main .tr-bars>.esub:first-child .es-b:has(.es-hoy):not([aria-selecte
 /* intervalos de hora («13:30-14:30») se pueden partir tras el guion, como antes (columna de horas de «Tu día», 6 dic) */
 tb-z.zr{white-space:normal}
 .d4-tm tb-n{font-size:1em}
+/* 7 dic: la fecha de la cabecera de Inicio («Lunes, 7 de diciembre») con la cifra de color no se leía sobre las cabeceras claras (rosa, naranja) */
+.hub .hub-eye tb-n{color:inherit}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

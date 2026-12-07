@@ -9189,6 +9189,11 @@ body[data-ct=inicio] .hub::before{-webkit-mask:linear-gradient(180deg,transparen
 /* 7 dic (Robert): «Planifica tu semana» con fondo liso contrastaba con las demás tarjetas de Inicio, que llevan foto. Foto ambientada
    (mancuernas, tono verde azulado como su borde) con el mismo degradado que revisión y molestias, sin el dibujo de líneas */
 .hub .hub-body>.ev-wp{background:linear-gradient(90deg,rgba(12,11,9,.92) 0%,rgba(12,11,9,.78) 45%,rgba(12,11,9,.3) 100%),url(ep/f-adapt.webp) right center/cover no-repeat,#0e0c09!important}
+/* 8 dic (Robert): cabecera de la ficha › «Revisión», «Calendario» y «Plan» a juego entre sí y con las cajas de Estado/Modalidad de debajo */
+#app .chead .ch-row>:is(.rvc,.ch-cal,.ft-plan){box-sizing:border-box;height:36px;min-height:0;width:auto;margin:0;padding:0 12px;display:inline-flex;align-items:center;gap:6px;border-radius:10px;border:1px solid var(--line);font:inherit;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;box-shadow:none}
+#app .chead .ch-row>:is(.rvc.later,.rvc.none,.ch-cal:not([aria-expanded="true"]),.ft-plan:not([aria-expanded="true"])){background:var(--surface);color:var(--fg)}
+#app .chead .ch-row>.ch-cal svg{width:18px;height:18px}
+@media (max-width:480px){#app .chead .ch-row>.ch-cal{width:36px;padding:0;justify-content:center}}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */

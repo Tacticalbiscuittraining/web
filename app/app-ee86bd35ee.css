@@ -7449,6 +7449,10 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 .rh-cal.on{border-color:color-mix(in srgb,var(--teal) 55%,transparent);color:var(--teal)}
 .ci-ccb.on{border-color:color-mix(in srgb,var(--teal) 55%,transparent);color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,var(--surface-2))}
 .cx-cal a.btn:not(.primary){color:var(--fg)}
+/* 7 dic: ficha › Datos › Próxima revisión con hora; en iPhone un date/time vacío se queda finito: misma altura que los demás campos */
+#app .dt-c .in[type=date],#app .rv-date .in[type=date],#app .rh-row .in[type=time]{box-sizing:border-box;height:40px;height:calc(1lh + 18px)}
+.dt-rh{grid-column:1/-1}
+.dt-rh .in[type=time]:disabled{opacity:.5}
 
 /* 5 dic: efectos (src/efectos.js) */
 .fx-tgs{margin-top:12px}
@@ -7986,6 +7990,53 @@ a.hx-pl{text-decoration:none;color:inherit}
 .rpg-ks button.cx-k::after{content:'Ver ›';font-size:11.5px;color:var(--teal-ink,var(--teal));margin-top:2px}
 #rpgL{scroll-margin-top:90px}
 .rpg-fil{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--teal-soft);font-size:14px}
+
+/* 7 dic 2026 · contabilidad: gastos, beneficio y trimestres (src/contab.js) */
+.ctb-ks{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.ctb-ks .cx-k b{font-size:20px;font-variant-numeric:tabular-nums}
+.ctb-k.ok b{color:var(--ok,#2e9e6b)}.ctb-k.hot b{color:var(--coral,#e0654f)}
+.ctb-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ctb-add{display:flex;gap:6px;flex-wrap:wrap}
+.ctb-gl{display:flex;flex-direction:column;gap:6px}
+.ctb-g{display:flex;align-items:center;gap:12px;padding:10px 12px;text-align:left;width:100%;cursor:pointer;font:inherit;color:inherit}
+.ctb-gi{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--soft,rgba(127,127,127,.12));font-size:16px}
+.ctb-gi.f{background:color-mix(in srgb,var(--teal,#2a9d8f) 16%,transparent)}
+.ctb-gt{flex:1;min-width:0;display:flex;flex-direction:column}
+.ctb-gt b,.ctb-gt small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctb-gt small,.ctb-gv small{color:var(--muted);font-size:12px}
+.ctb-gv{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.ctb-gv b{font-variant-numeric:tabular-nums}
+.ctb-ch{padding:14px;display:flex;flex-direction:column;gap:10px}
+.ctb-lg{display:flex;gap:14px;font-size:12px;color:var(--muted)}
+.ctb-lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.ctb-lg i.ci,.ctb-br.ci{background:var(--teal,#2a9d8f)}.ctb-lg i.cg,.ctb-br.cg{background:var(--coral,#e0654f);opacity:.85}.ctb-lg i.cb{background:var(--ink,currentColor)}
+.ctb-bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end}
+.ctb-m{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
+.ctb-mb{height:110px;width:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px}
+.ctb-br{display:block;flex:0 0 auto;width:min(12px,42%);border-radius:3px 3px 0 0;padding:0;margin:0}
+.ctb-m small{font-size:10.5px;color:var(--muted)}
+.ctb-m b{font-size:10.5px;font-variant-numeric:tabular-nums;white-space:nowrap}.ctb-m b.neg{color:var(--coral,#e0654f)}
+.ctb-h{margin:6px 0 0}
+.ctb-qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.ctb-q{padding:14px;display:flex;flex-direction:column;gap:8px}
+.ctb-q.vac{gap:2px;opacity:.75}
+.ctb-q.now{box-shadow:inset 0 0 0 1.5px var(--teal,#2a9d8f)}
+.ctb-qh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.ctb-qh small{color:var(--muted);font-size:12px}
+.ctb-dl{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:0;font-size:13.5px}
+.ctb-dl dt{color:var(--muted)}.ctb-dl dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.ctb-qa{display:flex;gap:6px;flex-wrap:wrap}
+.ctb-aj{padding:14px;display:flex;flex-direction:column;gap:10px}.ctb-aj h3,.ctb-aj p{margin:0}
+.ctb-aj label{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13.5px}
+.ctb-pie{margin-top:4px}
+.ctb-phw{display:flex;justify-content:center}
+.ctb-ph{max-width:100%;max-height:200px;border-radius:12px;object-fit:contain;background:var(--soft,rgba(127,127,127,.1))}
+.ctb-rd{font-size:13px;color:var(--muted);margin:0}.ctb-rd.ok{color:var(--ok,#2e9e6b)}
+.ctb-zm{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
+.ctb-w{width:min(760px,100%)}
+.ctb-wh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ctb-wb{display:flex;flex-direction:column;gap:12px}
+.ctb-wbg{z-index:9700}.ctb-fbg{z-index:9800}
+@media (max-width:560px){.ctb-mb{height:84px}.ctb-m b{display:none}.ctb-gv small{display:none}}
 
 /* 30 nov · series y cuadros del Entreno con acabado profesional (tabla Serie · Anterior · Hoy · Hecha) */
 /* «Tu turno»: la única tarjeta elevada; el resto, planos */
@@ -9638,6 +9689,33 @@ html.fx-on #main .tx.nx[style*="translate"]>.nx-next{bottom:calc(env(safe-area-i
 
 /* 7 dic (5.ª prueba): al poner el dedo en la foto, la regla general de botones (:active scale .96) encogía foto y título y dejaba un borde negro */
 html.fx-on #main .tx.nx>.tx-h:active,html.fx-on #main .tx.nx>.tx-h .tx-phw:active,html.fx-on #main .tx.nx>.tx-h .xl-rg:active{transform:none!important}
+
+/* 7 dic 2026: sesiones presenciales incluidas en un pack (src/pack-ses.js; solo el entrenador) */
+.pks-f{margin:0;padding:8px 11px;border-radius:12px;font-size:13px;line-height:1.35;background:color-mix(in srgb,#1f9d6b 13%,transparent);color:var(--fg)}
+.pks-f b{color:#1f9d6b}
+.pks-f.muted{background:var(--surface-2);color:var(--muted)}
+.pks-f.warn{background:color-mix(in srgb,var(--warn) 16%,transparent)}.pks-f.warn b{color:var(--warn)}
+.ci-pop .pks-f{margin:2px 0}
+.pks-card{padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pks-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pks-h small{display:block;font-size:11.5px;color:var(--muted);letter-spacing:.02em}
+.pks-h b{font-size:16px}
+.pks-n{flex:none;padding:4px 11px;border-radius:999px;background:color-mix(in srgb,#1f9d6b 15%,transparent);color:#1f9d6b;font-size:13px;font-weight:600;white-space:nowrap}
+.pks-n b{font-size:16px}
+.pks-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.pks-l li{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:6px 0 6px 14px;border-top:1px solid var(--line);position:relative}
+.pks-l li:first-child{border-top:0}
+.pks-l li::before{content:'';position:absolute;left:0;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;border:2px solid var(--line);box-sizing:border-box}
+.pks-l li.on::before{border-color:#1f9d6b}
+.pks-l li.ok::before{background:#1f9d6b;border-color:#1f9d6b}
+.pks-l li span{display:flex;flex-direction:column;min-width:0}
+.pks-l li span b{font-size:14px}.pks-l li span small{font-size:12px;color:var(--muted)}
+.pks-l li em{font-style:normal;font-size:13px;color:var(--muted)}
+.pks-x{flex:none;border:0;background:var(--surface-2);color:var(--fg);font:600 13px var(--f-body);padding:7px 11px;border-radius:999px;min-height:34px;cursor:pointer}
+.pks-l li.ok .pks-x{color:#1f9d6b}
+.pks-ft{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pks-ft small{font-size:12px}
+.pks-tg{color:#1f9d6b;font-weight:600;white-space:nowrap}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

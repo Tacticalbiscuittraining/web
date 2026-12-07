@@ -3153,6 +3153,10 @@ span.c2-qb{opacity:.55}span.c2-qb.on{opacity:1;background:var(--teal);color:#fff
 /* ← volver: solo a pantalla completa */
 .c4-back{display:none;place-items:center;width:38px;height:38px;margin-left:-6px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;flex:none}
 .c4-a .c4-back{color:#e9c46f}
+/* 7 dic: ← de «Volver a Mensajes» (.ch-back) centrada en su círculo */
+.ch-back{display:grid;place-items:center;padding:0}
+.ch-back svg{display:block}
+.c4-a .ch-back{background:#141311;border-color:#2e2b24;color:#e9c46f}
 /* ---------- pantalla completa (móvil) ---------- */
 html.c4-fs,body.c4-fs{overflow:hidden;overscroll-behavior:none}
 body.c4-fs .c4-back{display:grid}
@@ -3270,6 +3274,8 @@ body.c4-fs .chat-card:has(#chBody):not(.dk-chat *):not(.tb-chat *){overflow:visi
 .bub.cv-hv>.bub-t{padding:0 8px}
 .cv-v{position:relative;display:flex;flex-direction:column;gap:4px}
 .cv-v video{display:block;width:100%;max-height:360px;border-radius:14px;background:#000;object-fit:contain}
+/* 7 dic: hueco reservado mientras carga (vídeo del móvil, vertical); luego se pone su proporción (chat-video.js) */
+.cv-v video.cv-0{aspect-ratio:9/16}
 .cv-ex{font-size:13px;font-weight:600;padding:4px 6px 0}
 /* botón «Enviar vídeo» junto a «Técnica» en el ejercicio abierto (igual que .xl-ch de entreno-mas.css) */
 .cv-ch{box-sizing:border-box;flex:none;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;font:600 13px/1 var(--f-body,inherit);color:var(--fg);white-space:nowrap;cursor:pointer;
@@ -9663,6 +9669,7 @@ html.tb-pro .c4-a .ch-empty b{color:color-mix(in oklab,var(--pro-c,#0e8a8a) 25%,
 html.tb-pro .c4-a .btn{background:#1b1c1f;border-color:#34363b;color:#eceef0}
 html.tb-pro .c4-a .c2-ci{background:#1b1c1f;border-color:#2a2c30;color:#eceef0}
 html.tb-pro .c4-a .c4-back{color:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff)}
+html.tb-pro .c4-a .ch-back{background:#131416;border-color:#2a2c30;color:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff)}
 html.tb-pro .chat.c4-a .bub.me p,html.tb-pro .chat.c4-a .bub.me .bub-lk,html.tb-pro .chat.c4-a .bub.me .c2-qz small{color:#111}
 html.tb-pro .c4-a .bub.me .bub-lk{color:rgba(0,0,0,.55)}
 html.tb-pro .c4-a .ch-day span{background:#1a1710;border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 40%,transparent);box-shadow:0 2px 8px rgba(0,0,0,.5)}

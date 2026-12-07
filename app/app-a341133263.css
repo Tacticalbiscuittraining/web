@@ -152,6 +152,9 @@ body::before{position:fixed;inset:0;z-index:-1}
 .chat-card.cli .ch-body{background:none}
 .chat-card.cli .chat::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--fg,#264653);opacity:.06;-webkit-mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat;mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat}
 @media print{.chat-card.cli .chat::before{display:none}}
+/* 7 dic: «Activar avisos» en una línea, como «Cerrar sesión» (pro-cliente.css también usa .pc-t con display:grid) */
+[data-act=pushCoach]{white-space:nowrap}
+[data-act=pushCoach] .pc-t{display:inline}
 @media (max-width:600px){[data-act=pushCoach] .pc-t{display:none}}
 .da-st{margin:0;padding:10px 12px;border-radius:12px;border-left:4px solid var(--coral);background:var(--card,rgba(0,0,0,.03));font-size:14px;line-height:1.4}
 .pnew-chg{margin:6px 0 0;padding-left:18px;font-size:13.5px;color:var(--muted);display:grid;gap:2px}
@@ -546,6 +549,11 @@ button.xh-t:hover b{text-decoration:underline}
   .cx-fs[data-r]{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
   .cx-fs[data-l]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px);mask-image:linear-gradient(90deg,transparent,#000 28px)}
   .cx-fs[data-l][data-r]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+}
+/* 7 dic: en portátil (MacBook) la tabla de la cartera cabe entera, sin columna «Renueva» escondida */
+@media (min-width:881px) and (max-width:1500px){
+  .cx-t th,.cx-t td{padding-left:6px;padding-right:6px}
+  .cx-who small{max-width:130px}
 }
 
 /* ---------- funciones nuevas (24 oct) ---------- */
@@ -2401,6 +2409,9 @@ body[data-ct=entreno]{--cl-mas:var(--pz-e)}
 .cy-rep{justify-self:start}
 /* resumen PDF para su médico */
 .cyr{font-family:system-ui,sans-serif;color:#1a1a1a;font-size:12.5px;line-height:1.45}.cyr-h{background:#111;color:#fff;padding:18px 20px;border-bottom:4px solid #C9A227}.cyr-h h2{margin:0;font-size:20px;color:#E3C565}.cyr-h p{margin:4px 0 0;color:#ddd}.cyr-b{padding:16px 20px;display:grid;gap:14px}.cyr-k{display:flex;gap:10px;flex-wrap:wrap}.cyr-k div{border:1px solid #e3d9b8;border-radius:8px;padding:8px 12px;background:#fbf7ea}.cyr-k b{display:block;font-size:15px}.cyr-t{width:100%;border-collapse:collapse}.cyr-t th{text-align:left;font-size:11px;color:#7a6a3a;border-bottom:2px solid #C9A227;padding:5px 6px}.cyr-t td{padding:6px;border-bottom:1px solid #eee}.cyr-n{font-size:11px;color:#666}
+/* 7 dic: en la ficha › Cliente, el título de «Ciclo menstrual» igual que «Acceso del cliente» y «Eliminar cliente» */
+.stack>.card.cy-co{padding:16px}
+.stack>.card.cy-co>.sm-ch h3{font-size:19px;letter-spacing:.07em;font-weight:600}
 
 /* 6 nov 2026: mejoras con evidencia científica (src/evid.js) */
 /* P1 · tendencia del peso */
@@ -2484,6 +2495,10 @@ body[data-desk="1"] .shell>.notice{margin:14px 28px 0}
 body[data-desk="1"] #main{padding:20px 28px 0;min-width:0}
 body[data-desk="1"] .shell>.tb-copy,body[data-desk="1"] .shell~.app-ver{grid-column:2}
 body[data-desk="1"] .app-ver{margin-left:var(--dk-side);margin-right:max(var(--dk-mesa),var(--dk-rl,56px))}
+/* 7 dic: la línea «Versión …» iba debajo de la rejilla y, al llegar al final de una página larga, la barra lateral subía y se comía el logo. Ahora va dentro del hueco inferior del contenido */
+body[data-desk="1"]{position:relative}
+body[data-desk="1"] .shell>.tb-copy{padding-bottom:30px}
+body[data-desk="1"] .app-ver{position:absolute;left:0;right:0;bottom:0;margin-top:0;margin-bottom:14px}
 
 /* barra lateral oscura: sus propios colores, así lo que va dentro (lista, buscador, alta de cliente) se adapta solo */
 body[data-desk="1"] .rail{grid-column:1!important;grid-row:1/span 60;position:sticky;top:0;height:100vh;height:100dvh;display:flex!important;flex-direction:column;gap:10px;margin:0;border:0;border-radius:0;padding:0 12px 12px;overflow:hidden;
@@ -2832,6 +2847,10 @@ body.tb-dragging,body.tb-dragging *{user-select:none!important;cursor:grabbing!i
 
 /* 8 nov: «⚠ Vencida» en la cabecera del chat del escritorio: blanco sobre coral claro no se leía */
 .tb-ch .rvc.late{background:#B8432F;color:#fff}
+/* 7 dic: «Revisión semanal» en el Escritorio sin caja dentro de la caja ni el título repetido (ya lo pone la cabecera de la pieza) */
+.tb-wb>.sg-rvb{margin:0;padding:2px 2px 0;border:0;background:none;box-shadow:none}
+.tb-wb>.sg-rvb>div>b{display:none}
+.tb-wb>.sg-rvb small{font-size:14px;color:var(--fg,inherit)}
 
 /* ===== sacar partido a los logros (31 oct) ===== */
 .us-yr{position:relative}
@@ -5505,8 +5524,9 @@ button.gx-hdb>i{font-style:normal;color:var(--teal,#4fc6b4);margin-left:1px;whit
 .cx-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:color-mix(in srgb,var(--fg) 3%,transparent);min-width:0}
 .cx-row.on{border-color:color-mix(in srgb,var(--teal,#4fc6b4) 45%,var(--line));background:color-mix(in srgb,var(--teal,#4fc6b4) 8%,transparent)}
 .cx-ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;flex:none;font-size:18px;background:color-mix(in srgb,var(--gold,#d8b14a) 13%,transparent)}
-.cx-t{display:grid;min-width:0;flex:1;line-height:1.3}
-.cx-t small{color:var(--mut,#9a9a9a);font-size:12.5px}
+/* 7 dic: solo dentro de .cx-row (la tabla de Clientes y Pagos también usa .cx-t) */
+.cx-row .cx-t{display:grid;min-width:0;flex:1;line-height:1.3}
+.cx-row .cx-t small{color:var(--mut,#9a9a9a);font-size:12.5px}
 .cx-pf .cx-row.on .cx-t small,.cx-fp .cx-row.on .cx-t small{color:var(--teal,#4fc6b4)}
 .cx-row .btn{flex:none}
 .cx-go{display:grid;gap:10px;padding:2px 2px 4px}
@@ -9724,6 +9744,53 @@ html.fx-on #main .tx.nx>.tx-h:active,html.fx-on #main .tx.nx>.tx-h .tx-phw:activ
 .pks-no{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.pks-no span{flex:1 1 220px}
 #rpgM.pks-top{z-index:9900}
 
+/* 7 dic: panel del entrenador en portátil (MacBook): ficha, Biblioteca, Mensajes, Entreno, Escritorio. Solo con el escritorio del ordenador (body[data-desk="1"]) */
+
+/* A · Ficha: cabecera compacta (estado, contacto, seguimiento, etiquetas y molestias en dos filas), pestañas juntas a la izquierda
+   y fijas al bajar, y Fuerza/Carrera/… en píldoras con «Editar plan» al lado */
+body[data-desk="1"] .cv .xs{gap:8px;margin:8px 0 0}
+body[data-desk="1"] .cv .xs-r{align-items:center;justify-content:flex-start;column-gap:14px}
+body[data-desk="1"] .cv .xs-a{flex-wrap:nowrap}
+body[data-desk="1"] .cv .xs-l2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+body[data-desk="1"] .cv .xs-l2>.sg-me,body[data-desk="1"] .cv .xs-l2>.xs-tg{margin:0}
+body[data-desk="1"] .cv .xs-l2>.x-strip{margin:0;padding:0}
+body[data-desk="1"] .cv .ft-tabs.ft-tabs{position:sticky;top:var(--pt-top,58px);z-index:20;justify-content:flex-start;gap:2px;margin:14px 0;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg,#160b10) 30%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+body[data-desk="1"] .cv .ft-tabs.ft-tabs .tab{flex:none;padding:13px 18px 11px}
+body[data-desk="1"] .cv section>.esub.es2{display:inline-flex;flex-wrap:nowrap;width:auto;max-width:100%;gap:4px;padding:4px;margin:0 0 14px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--fg,#fff) 4%,transparent)}
+body[data-desk="1"] .cv section>.esub.es2>.es-b{flex:none!important;padding:7px 16px;border:0!important;border-radius:999px;box-shadow:none!important;font-size:13px}
+body[data-desk="1"] .cv section>.esub.es2>.es-b[aria-selected="true"]{background:var(--teal,#4fc6b4);color:#0d1f1c!important}
+body[data-desk="1"] .cv section>.esub.es2>.es-b[aria-selected="true"]::after,body[data-desk="1"] .cv section>.esub.es2::after{display:none}
+body[data-desk="1"] .cv section>.esub.es2+.ft-row{position:relative;height:0;margin:0}
+body[data-desk="1"] .cv section>.esub.es2+.ft-row>*{position:absolute;right:0;top:-48px}
+
+/* B · Biblioteca en cuadrícula de fotos; al abrir un ejercicio ocupa toda la fila */
+body[data-desk="1"] div:has(>details.exm.lib){display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+body[data-desk="1"] div:has(>details.exm.lib)>:not(details.exm.lib){grid-column:1/-1}
+body[data-desk="1"] div:has(>details.exm.lib)>h3.grp{margin:14px 0 0}
+body[data-desk="1"] details.exm.lib{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--fg,#fff) 3%,transparent)}
+body[data-desk="1"] details.exm.lib[open]{grid-column:1/-1}
+body[data-desk="1"] details.exm.lib>summary{display:flex;flex-direction:column;align-items:stretch;gap:3px;padding:0 0 10px;border:0}
+body[data-desk="1"] details.exm.lib>summary .lt{width:100%;height:auto;aspect-ratio:16/10;border:0;border-radius:0;grid-row:auto}
+body[data-desk="1"] details.exm.lib>summary .ln{padding:6px 12px 0;font-size:14px}
+body[data-desk="1"] details.exm.lib>summary .lg{padding:0 12px;margin:0;text-align:left;font-size:12.5px}
+body[data-desk="1"] details.exm.lib[open]>summary{flex-direction:row;align-items:center;gap:12px;padding:8px 12px}
+body[data-desk="1"] details.exm.lib[open]>summary .lt{width:64px;aspect-ratio:1;border-radius:8px}
+body[data-desk="1"] details.exm.lib[open]>summary .ln,body[data-desk="1"] details.exm.lib[open]>summary .lg{padding:0}
+
+/* C · Mensajes en dos columnas: conversaciones a la izquierda y el chat abierto a la derecha */
+body[data-desk="1"] .ib.pt-ib{display:grid;grid-template-columns:minmax(260px,330px) minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px 16px;align-items:start}
+body[data-desk="1"] .ib.pt-ib>.ib-h{grid-column:1/-1}
+body[data-desk="1"] .ib.pt-ib>.pt-ibl{grid-column:1;min-width:0;max-height:calc(100vh - 190px);overflow:auto}
+body[data-desk="1"] .ib.pt-ib .ib-r .ib-p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body[data-desk="1"] .ib.pt-ib .ib-r[aria-current="true"]{background:color-mix(in srgb,var(--teal,#4fc6b4) 14%,transparent);box-shadow:inset 3px 0 0 var(--teal,#4fc6b4)}
+body[data-desk="1"] .ib.pt-ib>.pt-ibc{grid-column:2;grid-row:2;position:sticky;top:calc(var(--pt-top,58px) + 12px);min-width:0;display:flex;flex-direction:column;height:calc(100vh - 190px);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:color-mix(in srgb,var(--fg,#fff) 3%,transparent)}
+body[data-desk="1"] .pt-ibc>.pt-chat{flex:1;min-height:0;display:flex;flex-direction:column}
+body[data-desk="1"] .pt-ibc>.pt-chat>*{flex:1;min-height:0}
+body[data-desk="1"] .pt-ibc .pt-0{margin:auto;color:var(--muted)}
+
+/* D · Tablas de entrenos y salidas de la ficha con el color de la app (antes azul de la plantilla de Excel) */
+body[data-desk="1"] .cv .rn-tb.rn-log thead th{background:color-mix(in srgb,var(--fg,#fff) 7%,transparent);color:var(--muted);border-bottom:1px solid var(--line)}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}
@@ -10234,8 +10301,8 @@ textarea.in{resize:vertical}
 .lib{margin:0;border-bottom:1px solid var(--line)}
 .lib>summary{display:grid;grid-template-columns:48px minmax(0,1.6fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 2px;color:var(--fg);font-weight:500;list-style:none}
 .lib>summary::-webkit-details-marker{display:none}
-.lib .lt{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:#fff;display:block;overflow:hidden}
-.lib .lt img{width:100%;height:100%;object-fit:contain;display:block}
+.lib .lt{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2,#2a1a20);display:block;overflow:hidden}
+.lib .lt img{width:100%;height:100%;object-fit:cover;display:block}
 .lib .ln{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lib .lg{color:var(--muted);font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lib .ls{color:var(--muted);font-size:12.5px;white-space:nowrap}
@@ -13031,7 +13098,7 @@ button.sm-k{cursor:pointer}button.sm-k:hover{border-color:var(--line-strong)}
 .sm-ts{display:grid;gap:6px}
 .sm-t{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;font:inherit;color:var(--fg);background:var(--surface-2);border:0;border-radius:10px;padding:8px 10px;cursor:pointer}
 .sm-t>span{font-size:13px;font-weight:700;flex:1}
-.sm-sp{display:grid;grid-template-columns:110px 92px;align-items:center;column-gap:10px}
+.sm-sp{display:grid;grid-template-columns:110px minmax(92px,auto);align-items:center;column-gap:10px}.sm-sp small{white-space:nowrap}/* 7 dic: «−1,3/10 en 8 sem.» en una línea */
 .sm-sp svg{width:110px;height:32px;grid-row:span 2}
 .sm-sp b{font-size:15px;text-align:right;font-variant-numeric:tabular-nums}.sm-sp small{font-size:11.5px;color:var(--muted);text-align:right}
 .sm-sp small.up{color:var(--ld-ok)}.sm-sp small.dn{color:var(--ld-ba)}
@@ -13517,7 +13584,7 @@ body:has(.p-dock) .sync{bottom:calc(71px + env(safe-area-inset-bottom));padding:
 .cp-c h2{margin:0 0 4px}.cp-s{margin:0 0 12px;font-size:13.5px}
 .cp-ph{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.cp-ph .coach-av{width:48px;height:48px}
 .coach-av img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
-.cp-q{margin-top:10px}.cp-qh{display:flex;align-items:center;gap:8px;margin:8px 0 0 56px;font-size:14px}.cp-qh select{width:auto}
+.cp-q{margin-top:10px}.cp-q>.pf-tg{width:100%}/* 7 dic: «Horario de silencio» igual de ancho que el resto */.cp-qh{display:flex;align-items:center;gap:8px;margin:8px 0 0 56px;font-size:14px}.cp-qh select{width:auto}
 .cp-d .cell small{display:block;margin-top:2px;font-size:12px}
 /* 2 dic: antelación en filas (texto a la izquierda, selector − n días + a la derecha) y respuestas rápidas en lista */
 .cp-rows{border:1px solid var(--line);border-radius:14px;background:var(--surface-2);overflow:hidden}

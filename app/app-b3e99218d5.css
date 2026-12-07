@@ -3258,6 +3258,28 @@ body.c4-fs .chat-card:has(#chBody):not(.dk-chat *):not(.tb-chat *){overflow:visi
 .ib-p .c8-tk.rd{color:var(--teal-ink,#3a9)}
 .ib-p .c8-dr{font-style:normal;font-weight:600;color:#E5484D}
 
+/* 7 dic: vídeo de técnica en el chat (src/chat-video.js) */
+.cv-att{align-items:flex-start}
+.cv-att video{width:56px;height:56px;object-fit:cover;border-radius:10px;background:#000;flex:none}
+.cv-att>span{display:flex;flex-direction:column;gap:6px;min-width:0}
+.cv-att>span b{color:var(--fg);font-weight:600}
+.cv-exl{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+.cv-exl select{font-size:16px;padding:6px 8px;min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+.bub.cv-hv{padding:4px 4px 6px;max-width:min(82%,300px)}
+.bub.cv-hv>p{padding:6px 8px 0;margin:0}
+.bub.cv-hv>.bub-t{padding:0 8px}
+.cv-v{position:relative;display:flex;flex-direction:column;gap:4px}
+.cv-v video{display:block;width:100%;max-height:360px;border-radius:14px;background:#000;object-fit:contain}
+.cv-ex{font-size:13px;font-weight:600;padding:4px 6px 0}
+/* botón «Enviar vídeo» junto a «Técnica» en el ejercicio abierto (igual que .xl-ch de entreno-mas.css) */
+.cv-ch{box-sizing:border-box;flex:none;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;font:600 13px/1 var(--f-body,inherit);color:var(--fg);white-space:nowrap;cursor:pointer;
+  background:color-mix(in srgb,var(--fg) 8%,transparent);border:1px solid color-mix(in srgb,var(--fg) 13%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);-webkit-tap-highlight-color:transparent;transition:transform .12s;position:relative}
+.cv-ch:active{transform:scale(.96)}
+.cv-ch:focus-within{outline:2px solid var(--teal)}
+.cv-bad{margin:0;padding:4px 8px 0;font-size:13px;line-height:1.35;opacity:.85}
+.cv-bad a{color:inherit;text-decoration:underline}
+.cv-off video{display:none}
+
 /* foto ampliada (3 nov 2026): por encima de la isla y de las ventanas, cierre al alcance del pulgar */
 #lb.lb{z-index:100020;cursor:pointer;touch-action:none;overscroll-behavior:contain;transition:opacity .15s}
 #lb.lb img{transition:transform .18s ease-out}
@@ -8924,7 +8946,7 @@ html[data-xfr]:not([data-xfr=""]) .p-me .avatar{width:24px!important;height:24px
 .pf .pe-grp:has(>.lp-cx):not(:has(>.lp-cxc.open)){background:none!important;border:0!important;box-shadow:none!important;padding:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .pf .pe-grp:has(>.lp-cx):not(:has(>.lp-cxc.open))::before,.pf .pe-grp:has(>.lp-cx):not(:has(>.lp-cxc.open))::after{display:none!important}
 /* las 3 píldoras con la misma letra (antes «Polar» salía distinta a veces) */
-html.tb-zn .lp-cxb{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+html.tb-zn .lp-cxb{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:700;letter-spacing:.02em;font-weight:600}
 /* 7 dic: píldoras del Panel en modo claro (el entrenador por defecto): borde/fondo blancos sobre fondo claro = texto suelto sin píldora y cifras casi invisibles */
 @media (max-width:880px){
   body.at-lt .lp-chip{border-color:rgba(90,40,20,.16);background:rgba(255,255,255,.62)}
@@ -9145,7 +9167,9 @@ tb-u{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:600;
 html.tb-zn button tb-n,html.tb-zn [role=button] tb-n,html.tb-zn .on tb-n,html.tb-zn [class*="btn"] tb-n,html.tb-zn [class*="pill"] tb-n,html.tb-zn [class*="chip"] tb-n{color:inherit}
 /* papeles del texto (tipo.js · data-zr) */
 html.tb-zn [data-zr=t]{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.035em}
-html.tb-zn [data-zr=b]{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.07em}
+/* 7 dic (regla fija, elegida por Robert): mayúsculas solo en títulos, etiquetas y pestañas; los botones con la primera en mayúscula, nunca todo en mayúsculas */
+html.tb-zn [data-zr=b]{font-weight:600!important;text-transform:none}
+html.tb-zn [role=tab][data-zr=b],html.tb-zn [role=tab] [data-zr=b]{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;text-transform:uppercase;letter-spacing:.07em;font-weight:700!important}
 html.tb-zn [data-zr=c]{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-weight:600!important;letter-spacing:.03em}
 html.tb-zn [data-zr=l]{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-weight:600!important;text-transform:uppercase;letter-spacing:.08em;opacity:.9}
 html.tb-zn [data-zr=p]{font-weight:400;line-height:1.48;letter-spacing:.005em;opacity:.88}
@@ -9162,6 +9186,10 @@ tb-z.zr{white-space:normal}
 .d4-tm tb-n{font-size:1em}
 /* 7 dic: la fecha de la cabecera de Inicio («Lunes, 7 de diciembre») con la cifra de color no se leía sobre las cabeceras claras (rosa, naranja) */
 .hub .hub-eye tb-n{color:inherit}
+/* barras de abajo (cliente y panel): son pestañas, siguen en mayúsculas */
+html.tb-zn .p-dock .pd-l,html.tb-zn .rail .ft-seg>button,html.tb-zn .rail .ft-seg .at-l{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.07em}
+/* accesos del panel (icono + nombre): letra estrecha para que «Nuevo cliente» quepa en una línea */
+html.tb-zn .at-q span{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-size:14px;font-weight:600!important;letter-spacing:.02em;white-space:nowrap}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

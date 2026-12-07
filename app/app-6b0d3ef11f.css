@@ -9716,6 +9716,8 @@ html.fx-on #main .tx.nx>.tx-h:active,html.fx-on #main .tx.nx>.tx-h .tx-phw:activ
 .pks-ft{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .pks-ft small{font-size:12px}
 .pks-tg{color:#1f9d6b;font-weight:600;white-space:nowrap}
+.pks-no{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.pks-no span{flex:1 1 220px}
+#rpgM.pks-top{z-index:9900}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

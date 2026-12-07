@@ -5789,7 +5789,8 @@ details.mxe-cmp[open]>.mxe{animation:mxeIn .22s cubic-bezier(.2,.8,.2,1)}
 .mx-l.d4-tl{position:relative}
 .mx-l.d4-tl::before{content:"";position:absolute;left:51px;top:24px;bottom:24px;width:2px;border-radius:2px;background:color-mix(in srgb,var(--fg) 12%,transparent);pointer-events:none}
 .d4-tl>.mx{margin-left:72px;overflow:visible;position:relative}
-.d4-tl>.mx>.mx-h{padding-left:12px;gap:10px;border-radius:0 13px 13px 0}
+.d4-tl>.mx>.mx-h{padding-left:12px;gap:10px;border-radius:0 24px 24px 0}/* 7 dic: como la tarjeta (26 px); con 13 la foto asomaba por las esquinas */
+.d4-tl>.mx.open>.mx-h{border-radius:0 24px 0 0}
 .d4-tl>.mx>.sx-eat{left:-41px;top:50%;margin-top:-15px;width:30px;height:30px;background:var(--bg,var(--surface))}
 /* 19 nov: en la línea cada estado se ve en su círculo (hecha rellena; otra cosa, fuera y no hecha con su color e icono) */
 .d4-tl>.mx>.sx-eat.on{background:var(--mc,#2A9D8F)}
@@ -8653,7 +8654,7 @@ body.at-lt .d4-tl>.mx:not(.open)>.mx-h::after{opacity:.2}
 .lp-obt b{color:inherit;font-weight:700}
 .lp-obb{flex:0 0 34%;height:8px;border-radius:9px;background:rgba(127,140,160,.22);overflow:hidden}
 .lp-obb i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#40e0d0,#6f9cff)}
-.sx-k3.lp-k1{grid-template-columns:minmax(0,1fr)!important;max-width:220px}
+.sx-k3.lp-k1{grid-template-columns:minmax(0,1fr)!important}
 .pe-mes .pe-ts.three{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
 .pe-mes .pe-ts.three .pe-t{display:flex!important;flex-direction:column;align-items:flex-start;padding:10px!important;min-height:0!important;gap:2px}
 .pe-mes .pe-ts.three .pe-t em{font-size:12px!important}
@@ -8973,6 +8974,120 @@ html.tb-zn .lp-cxb{font-family:'Barlow Condensed',var(--f-display),sans-serif;fo
    Ahora llevan su letra desde el principio y la letra nueva no las toca (tb-nozr) */
 .lp-chips .lp-chip{flex:none;white-space:nowrap;font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:600;letter-spacing:.03em;font-size:16px}
 .lp-chips .lp-chip b{font-weight:700;font-size:1.1em}
+/* ---- 7 dic · revisión en el simulador de iPhone (Safari de verdad) ---- */
+/* Entreno: la cabecera no salta al pasar de Rutina a Plan o Pautas (se guarda el hueco de la barra) y «0/5 hechos» acaba donde acaba la barra */
+body[data-ct=entreno] .p-top:not([data-tdp]) .p-hello::after{content:'';display:block;height:5px;margin-top:9px}
+@media (max-width:600px){
+  html body[data-screen=client][data-ct=entreno] .p-top[data-tdp]::after{padding-right:max(72px,calc(100% - 302px))}
+  body[data-screen=client] .p-top .p-me{width:42px;height:42px}}
+/* Dieta: «0 de 5» sin el «DE» en mayúsculas; «kcal te quedan» cabe dentro del anillo */
+html.tb-zn .d4-lg.d5-lg b{text-transform:none!important}
+.d5-h .dh2-r.d4-r3 small{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-size:11.5px}
+/* aspecto claro: amarillos y naranjas que no se leían */
+body.at-lt .d5-fire{color:#7A5A05}
+body.at-lt .d4-tl .mx-t>span.d5-no{color:#B9432A}
+body.at-lt .d4-qc .g{color:#7A5A05}body.at-lt .d4-qc .g :is(tb-z,tb-n,tb-u){color:inherit}
+body.at-lt .cm-add2.d5-acc .cm-add .cm-a2-i{color:#8A6508!important}
+/* Progreso: cifras alineadas con su texto; la subida, del color de su flecha; los letreros de las gráficas se leen sobre las líneas */
+.pe-mes .pe-ts.three .pe-t b{min-width:0;text-align:left}
+.pe-t em tb-n{color:inherit}
+.pz-t10{paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+/* Inicio: «Planifica tu semana» oscura como el resto de tarjetas (en claro salía blanca) */
+.hub .hub-body>.ev-wp{background-color:#0e0c09!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;color:#fff;border-color:rgba(127,231,218,.22)!important}
+.hub .hub-body>.ev-wp .ev-wph :is(b,small){color:#fff!important}.hub .hub-body>.ev-wp .ev-wph small{opacity:.72}
+/* Calendario › Semana: el punto de revisión va junto al número, no encima de «L · Hoy» */
+.cal-wk .cal-c.rv::after{top:24px;right:6px}
+/* Dieta: «Ahora · 13:44» se lee también en claro */
+body.at-lt[data-ct=dieta] .d4-now span,body.at-lt[data-ct=dieta] .d4-now span *{color:#8A6508!important}
+/* Deslizar entre pestañas en modo claro: lo que asoma detrás es el fondo CLARO de la otra pestaña (salía negro entre dos pantallas claras) */
+body.at-lt .tb-peek[style*="rgb(255, 255, 255)"]{--pkl:rgba(255,190,165,.2);color:#fff!important;background:linear-gradient(170deg,#FFB347 0%,#FF6F5B 22%,#E2437A 55%,#7A2E6E 100%)!important}
+body.at-lt[data-tod=tarde] .tb-peek[style*="rgb(255, 255, 255)"]{background:linear-gradient(170deg,#FF9A4D 0%,#FF5F6D 22%,#D6336C 55%,#6A2C70 100%)!important}
+body.at-lt[data-tod=noche] .tb-peek[style*="rgb(255, 255, 255)"]{background:linear-gradient(170deg,#FF7E67 0%,#C2367A 22%,#6B2A7C 55%,#241046 100%)!important}
+body.at-lt .tb-peek[style*="rgb(138, 106, 31)"]{--pkl:rgba(241,207,106,.2);color:#7A5C10!important;background:radial-gradient(110% 60% at 100% 0%,rgba(201,162,39,.38),transparent 65%),radial-gradient(110% 55% at 0% 100%,rgba(241,207,106,.2),transparent 68%),#F3EEDF!important}
+body.at-lt .tb-peek[style*="rgb(59, 110, 165)"]{--pkl:rgba(110,150,200,.16);color:#2F5F94!important;background:radial-gradient(110% 60% at 100% 0%,rgba(59,110,165,.38),transparent 65%),radial-gradient(110% 55% at 0% 100%,rgba(156,194,238,.2),transparent 68%),#E3EBF3!important}
+/* en la app de otros profesionales, el Inicio que asoma lleva SU color, no el atardecer de Team Biscuit */
+html.tb-pro body .tb-peek[style*="rgb(255, 255, 255)"]{color:#fff!important;background:linear-gradient(170deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#2a1d10) 0%,color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#10131a) 22%,color-mix(in oklab,var(--pro-c,#0e8a8a) 32%,#0d1016) 55%,#0b0d12 100%)!important}
+html.tb-pro body.at-lt .tb-peek[style*="rgb(255, 255, 255)"]{background:linear-gradient(170deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,#fff5e6) 0%,color-mix(in oklab,var(--pro-c,#0e8a8a) 80%,#fff) 22%,var(--pro-c,#0e8a8a) 55%,color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,#0b0d14) 100%)!important}
+/* Compra: el carril del selector con las mismas puntas que su píldora, y los productos sin mayúsculas (solo los títulos van en mayúsculas) */
+.sh-wk{border-radius:999px!important}
+html body[data-ct] .shi .shi-t>b{text-transform:none!important;letter-spacing:0!important}
+/* Perfil: las tres cifras a la misma altura aunque una etiqueta ocupe dos líneas */
+.pf .pf-hero .pe-tray .pe-t{align-content:start!important;padding-top:12px!important}
+/* «Nota y RIR real» en una línea, como su pareja «Añadir una serie» */
+.exo-more.nb:not([open]) .nb-t>b{white-space:nowrap;letter-spacing:-.02em}
+.exo-more.nb:not([open])>summary{gap:6px!important;padding-left:10px!important;padding-right:10px!important}
+/* Chat a pantalla completa: la cabecera de la app no se transparenta mientras entra */
+@media (max-width:880px){body.c4-fs[data-ct=mensajes] .p-top{visibility:hidden}}
+/* Isla: en Calendario y Perfil el brillo va con el color de la pantalla (salía rojo) */
+html:not(.tb-pro) body[data-ct=calendario]{--tb-a:#9d8df6}html:not(.tb-pro) body[data-ct=perfil]{--tb-a:#aab6c6}
+/* ---- Panel del entrenador en el iPhone ---- */
+label.btn{display:inline-flex;align-items:center;justify-content:center}/* «Cambiar foto» salía pegado arriba */
+.chead .ch-row>.rvc{align-self:center;margin-top:0}
+.sm-ch>.btn{white-space:nowrap;flex:none}
+@media (max-width:880px){
+  .ib-h{margin-bottom:10px!important}
+  .x-strip{padding-left:12px}
+  .sg-sc{margin:0}.sg-g{min-width:0;border-spacing:2px}.sg-g thead th:first-child,.sg-g tbody th{width:74px}.sg-g thead th.sg-tt,.sg-g td.sg-tt{width:38px}/* «Sem.» cabe sin deslizar */
+}
+.ci-now em tb-z,.ci-now em tb-n{color:inherit!important}/* la hora de ahora se lee sobre su píldora */
+@media (max-width:430px){body .ze-sws{gap:6px;flex-wrap:nowrap}body .ze-sws>.ze-sw{width:30px;height:30px;flex:none}}body .ze-sws>.ze-cu{border:0}/* los nueve colores de marca en una fila */
+/* 7 dic: la copia tenue del logo de Robert (#tbLso) no sale en la app de otros profesionales ni en la de sus clientes */
+html.tb-pro #tbLso,html body.ze #tbLso{display:none!important}
+html body.ze .cp-h .dh-e{color:color-mix(in oklab,var(--ze) 60%,#fff)!important}html body.ze.at-lt .cp-h .dh-e{color:var(--ze)!important}
+body.at-lt[data-ct=calendario] .pd.on:not(.pd-m),body.at-lt[data-ct=calendario] .pd.on:not(.pd-m) *{color:#3f2aa8!important}/* icono marcado de la barra, legible en claro */
+html.rw-sala body.at-lt #plFade{background:linear-gradient(transparent,rgba(13,14,22,.85) 62%,#0d0e16)!important}/* Recompensas es oscura también en claro: sin niebla blanca al pie */
+/* ---- 7 dic: mejoras elegidas por Robert ---- */
+/* 1 · hojas que suben desde abajo: en claro menos transparentes (salían grises sobre el velo); en oscuro igual */
+html body:where(.at-lt) :is(.esh-p,.wsheet,.c2-sh,.cal-shc):where(:not(.exn-s)){background:linear-gradient(180deg,color-mix(in srgb,#fff 8%,transparent),transparent 45%),color-mix(in srgb,var(--surface) 84%,transparent)}
+/* 2 · isla: sigue transparente, pero lo que pasa por detrás se desenfoca */
+html body .p-dock .pd-in{-webkit-backdrop-filter:blur(9px) saturate(140%)!important;backdrop-filter:blur(9px) saturate(140%)!important}
+/* 4 · mismas esquinas en las tarjetas grandes del cliente */
+html body[data-screen=client] #main :is(.card,.sx-sel.sx-ph,.tr-ask,.dx-card,.tfold,.tx,.dh2.d5-h){border-radius:22px!important}
+html body[data-screen=client][data-ct=entreno] #main .sx-sel.sx-ph{clip-path:none!important;overflow:hidden}
+/* 5 · panel en el móvil: un solo logo arriba (tu cuenta está en la última pestaña de abajo) */
+@media (max-width:880px){html body:not([data-screen=client]) .top .acct>.me-btn[data-cprof]{display:none}}
+/* ---- 7 dic (tarde): ficha del cliente en el móvil ---- */
+/* Entreno: las cuatro subpestañas siempre en una fila (al tocar una, la píldora contaba como quinta y saltaban a 3 + 1) */
+@media (max-width:420px){
+  html .cv .esub.es2:not(:has(>.es-b ~ .es-b ~ .es-b ~ .es-b ~ .es-b)){flex-wrap:nowrap}
+  html .cv .esub.es2:not(:has(>.es-b ~ .es-b ~ .es-b ~ .es-b ~ .es-b))>.es-b{flex:1 1 0px}
+}
+/* en claro: subpestañas sin elegir, cifras menta y avisos salmón o dorados que no se leían */
+body.at-lt[data-screen=coach] .cv .es2 .es-b:not([aria-selected="true"]){color:#5f4038}
+body.at-lt[data-screen=coach] #main tb-z:not(.zd),body.at-lt[data-screen=coach] #main tb-z:not(.zd) :is(tb-n,tb-u){color:inherit!important}
+body.at-lt[data-screen=coach] #main :is(.an-cv,.an-fv){filter:brightness(.62) saturate(1.3)}
+/* tablas de la ficha: caben sin columnas cortadas */
+@media (max-width:480px){
+  .cv :is(table.rn-log,table.dt.wt){min-width:0!important;width:100%!important}
+  .cv :is(table.rn-log,table.dt.wt) :is(th,td){padding-left:5px!important;padding-right:5px!important;font-size:12.5px}
+  .cv table.rn-log thead th{font-size:11px;letter-spacing:.02em}
+  .cv table.rn-log .ps-lb,.cv table.dt.wt td:nth-child(-n+4){white-space:nowrap}
+  .cv table.dt.wt .chip{padding:3px 7px;font-size:11.5px}
+  .cv .inline:has(#newW){margin-bottom:12px}
+}
+@media (max-width:480px){.cv table.rn-log:not(:has(thead th:nth-child(6))) td:last-child,.cv table.dt.wt td.cm,.cv table.dt.wt th:last-child{min-width:0!important;overflow-wrap:anywhere}.cv table.rn-log:has(thead th:nth-child(6)) td:nth-child(3){white-space:nowrap}}
+/* comida abierta: el nombre del alimento, centrado con su cantidad (quedaba alto por el hueco de las kcal ocultas) */
+.mx .fl.d2:not(.off):has(.d5-qs) .fl-t>:is(b,select.swsel){grid-row:1/3}
+body.at-lt .d4-bk,body.at-lt[data-ct=dieta] .d4-bk *{color:#7A5C10!important}
+/* «Tu día»: al marcar la primera comida el título crecía y todo bajaba un poco */
+.d4-dh .d4-dh-s{margin:0!important;line-height:24px;height:24px;overflow:visible}
+body.at-lt[data-ct=dieta] .d4-dh-s .ok,body.at-lt[data-ct=dieta] .d4-tl .d5-ok{color:#146B60!important}
+body.at-lt[data-ct=dieta] :is(.d4-dh-s,.d5-ok) :is(tb-z,tb-n,tb-u,svg){color:inherit!important}
+body.at-lt[data-ct=dieta] .rc-bh>:is(span,svg){color:#7A5C10!important}
+/* 7 dic: la burbuja del descanso minimizado tapaba el ✓ de la serie; va a la izquierda, sobre la isla */
+body[data-screen="client"]:has(.p-dock) .rt2.mini .rt-mini{right:auto;left:8px;bottom:calc(92px + env(safe-area-inset-bottom))}
+/* 7 dic: Safari pinta sus franjas con el fondo de body; con el chat (siempre oscuro) abierto salían claras */
+body.c4-fs.at-lt{background-color:#060505!important}
+/* 7 dic: en la tarjeta de la semana (dorada) las cifras pequeñas salían azules, del color de la pestaña */
+.wkc tb-z tb-n,.wkc tb-z.zd tb-n{color:inherit}
+.impbox :is(textarea,input):focus-visible{outline-offset:-2px!important}
+/* 7 dic · panel de Robert: el número de «Necesitan tu atención» no se leía (amarillo sobre coral) y la lista de clientes era más estrecha que el buscador */
+.dsn tb-z tb-n,.dsn tb-z.zd tb-n{color:inherit}
+@media (max-width:879px){html body[data-ct][data-screen="coach"]:not(:has(.portal,.hub)) #main>:is(.cx,.ib){padding-left:0;padding-right:0}}
+.sg-dl>.linkbtn{display:block;width:auto;text-align:left}
+/* 7 dic: iconos de línea en los paneles */
+.zx-ml i .tbli,.zk-g i .tbli{width:21px;height:21px;color:color-mix(in srgb,var(--ze,#2b6fd6) 38%,var(--fg))}
+.cprof h2>span .tbli{width:21px;height:21px;color:var(--btn-bg)}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */
@@ -13688,8 +13803,8 @@ body[data-ct=inicio] .hub .hc-ic{border-radius:50%;box-shadow:0 0 0 4px color-mi
 .wkc-hero b{display:block;font:700 76px/.9 var(--f-display);color:#F1D98A;text-shadow:0 2px 0 #8C6E22,0 0 28px rgba(216,183,90,.35);letter-spacing:-.01em;white-space:nowrap}
 .wkc-hero b span{font-size:30px;margin-left:6px;color:#D8B75A;text-shadow:none}
 .wkc-hero em{font-style:normal;display:inline-block;margin-top:6px;font-size:12px;font-weight:600;color:#7FD49B}.wkc-hero em.dn{color:#E8A07A}
-.wkc-g{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:14px;border-top:1px solid rgba(216,183,90,.35);border-bottom:1px solid rgba(216,183,90,.35)}
-.wkc-g>div{padding:8px 4px 8px 10px;border-left:1px solid rgba(216,183,90,.22);min-width:0}.wkc-g>div:first-child{border-left:0;padding-left:0}
+.wkc-g{display:grid;grid-auto-flow:column;grid-auto-columns:auto;margin-top:14px;border-top:1px solid rgba(216,183,90,.35);border-bottom:1px solid rgba(216,183,90,.35)}
+.wkc-g>div{padding:8px 8px 8px 10px;border-left:1px solid rgba(216,183,90,.22);min-width:0}.wkc-g>div:first-child{border-left:0;padding-left:0}
 .wkc-g i{font-style:normal;font-size:8.5px;letter-spacing:.16em;color:#D8B75A;display:block;text-transform:uppercase}
 .wkc-g b{display:block;font:700 20px/1.1 var(--f-display);white-space:nowrap}
 .wkc-pr{margin-top:12px;display:flex;gap:10px;align-items:center;background:linear-gradient(100deg,#B8922F,#F6E3A1 45%,#D8B75A);color:#1A1405;border-radius:12px;padding:8px 12px;font-size:11.5px;line-height:1.25}

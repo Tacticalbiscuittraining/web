@@ -9119,6 +9119,25 @@ body.c4-fs.at-lt{background-color:#060505!important}
 /* 7 dic: iconos de línea en los paneles */
 .zx-ml i .tbli,.zk-g i .tbli{width:21px;height:21px;color:color-mix(in srgb,var(--ze,#2b6fd6) 38%,var(--fg))}
 .cprof h2>span .tbli{width:21px;height:21px;color:var(--btn-bg)}
+/* 7 dic (Robert, iPhone): «arriba hay como un corte». El nombre de fondo era tan ancho que el avatar y el logo tapaban la T y la L, y solo se veía
+   el borde de arriba recto de «ACTICA» (parecía cortado). Más pequeño, entre el avatar y el logo: se ve el nombre entero, con su arco */
+.hub .hub-hero.lp-hd::before{width:min(60%,290px);left:51.5%;top:calc(50% + env(safe-area-inset-top,0px)/2 - 12px)}
+/* 7 dic (Robert): «quiero que el fondo donde está el logo sea fijo, y al bajar se mueva lo que hay por encima». El nombre y los brillos del
+   atardecer quedan fijos en la pantalla (el sitio lo mide limpio.js en --lpT al pintar Inicio) y las tarjetas pasan por encima */
+html.lp-fx .hub .hub-hero.lp-hd::before{content:none!important;display:none!important}
+#lpNm{display:none}
+html.lp-fx body[data-ct=inicio] #lpNm{display:block;position:fixed;z-index:-1;left:51.5%;width:min(60vw,290px);aspect-ratio:469/136;top:calc(var(--lpT,120px) + env(safe-area-inset-top,0px)/2 - 12px);transform:translate(-50%,-56%);pointer-events:none;
+  background:rgba(255,236,220,.14);-webkit-mask:url(icons/marca-nombre.webp?v=1) center/contain no-repeat;mask:url(icons/marca-nombre.webp?v=1) center/contain no-repeat}
+html.lp-fx body[data-ct=inicio] .hub::before{position:fixed!important;inset:0!important;height:auto!important;margin:0!important}
+html.lp-fx .hub .hub-hero.lp-hd::after{display:none}
+/* 7 dic (Robert, iPhone): «entre la fecha y arriba hay como una línea que corta todo». Los brillos del atardecer (.hub::before) y el brillo de la
+   cabecera (.hub-hero::after) empiezan de golpe donde empieza Inicio (debajo de la isla) porque .hub/.hub-hero recortan (overflow:hidden).
+   Ahora entran fundidos: sin borde recto */
+body[data-ct=inicio] .hub::before{-webkit-mask:linear-gradient(180deg,transparent 0,#000 110px)!important;mask:linear-gradient(180deg,transparent 0,#000 110px)!important}
+.hub .hub-hero.lp-hd::after{-webkit-mask:linear-gradient(180deg,transparent 0,#000 90px);mask:linear-gradient(180deg,transparent 0,#000 90px)}
+/* 7 dic (Robert): «Planifica tu semana» con fondo liso contrastaba con las demás tarjetas de Inicio, que llevan foto. Foto ambientada
+   (mancuernas, tono verde azulado como su borde) con el mismo degradado que revisión y molestias, sin el dibujo de líneas */
+.hub .hub-body>.ev-wp{background:linear-gradient(90deg,rgba(12,11,9,.92) 0%,rgba(12,11,9,.78) 45%,rgba(12,11,9,.3) 100%),url(ep/f-adapt.webp) right center/cover no-repeat,#0e0c09!important}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */

@@ -8880,6 +8880,8 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none
 .pe-day .sp-row[data-spw=home][data-lpx]>.lp-spx svg{transform:rotate(180deg)}
 .pe-day .sp-row[data-spw=home].sp-all[data-lpx]{padding-right:50px!important}
 .pe-day .sp-row[data-spw=home].sp-all[data-lpx]>.lp-spx{width:34px;height:34px;top:8px}
+/* 8 dic (Robert): plegada, el círculo iba pegado abajo y casi al borde; ahora centrado en alto y con el mismo margen que el texto a la izquierda */
+.pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]):not([data-lpw])>.lp-spx{width:32px;height:32px;top:calc(50% - 16px);right:12px}
 /* iPhone (Safari) no recorta con overflow+border-radius lo que se mueve dentro de algo animado: el brillo se salía del círculo.
    Ahora el brillo es un degradado que se desliza DENTRO de un círculo (fondo que se mueve), sin nada que sobresalga */
 .hub .lp-hd>.lp-lg::after{top:0!important;bottom:0!important;left:0!important;right:0!important;width:auto!important;border-radius:50%;transform:none!important;opacity:.9;
@@ -8984,7 +8986,8 @@ body[data-ct=inicio] .hub::before{background:radial-gradient(70% 22% at 15% 4%,r
 /* 6 dic (Robert): el tablón «Tu día» con su propia foto, suave para que no compita con los bloques de dentro: el gimnasio con la lámpara arriba,
    que se funde hacia abajo en el cristal (debajo se sigue intuyendo el logo) */
 .hub .pe-day.pe-dph>.pe-ph{display:none!important}
-.hub .pe-day.pe-dph::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:url(ep/f-int.webp) center top/cover no-repeat;opacity:.42;
+/* 8 dic (Robert): al abrir/cerrar Suplementos o Medicación la foto hacía zoom (cover sobre el alto de la tarjeta); ahora la capa tiene alto fijo y la foto no se mueve */
+.hub .pe-day.pe-dph::before{content:"";position:absolute;inset:0 0 auto 0;height:540px;z-index:-2;pointer-events:none;background:url(ep/f-int.webp) center top/cover no-repeat;opacity:.42;
   -webkit-mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.75) 30%,rgba(0,0,0,.25) 65%,transparent 92%);mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.75) 30%,rgba(0,0,0,.25) 65%,transparent 92%)}
 /* 6 dic (Robert): «¿Cómo estás hoy?» con foto de fondo entera como las demás (parque al amanecer), sin el icono suelto de la derecha */
 .hub .hub-body>.nv-wb{background:linear-gradient(90deg,rgba(12,11,9,.85) 0%,rgba(12,11,9,.5) 50%,rgba(12,11,9,.05) 100%),url(ep/c-base.webp) right center/cover no-repeat,#0e0c09!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

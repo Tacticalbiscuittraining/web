@@ -3322,6 +3322,9 @@ body.c4-fs .chat-card:has(#chBody):not(.dk-chat *):not(.tb-chat *){overflow:visi
 html:has(.cp-sh:not([hidden]),.c2-sh:not([hidden]),.pmod:not([hidden]),.impbox:not([hidden]),.pcam:not([hidden]),.phv:not([hidden]),.c3-gal:not([hidden]),.pdfov:not([hidden]),#sesx:not([hidden]),.wkm:not([hidden]),.wsheet:not([hidden]),.cal-sh.on,#lb:not([hidden]),#vm:not([hidden])),
 html:has(.cp-sh:not([hidden]),.c2-sh:not([hidden]),.pmod:not([hidden]),.impbox:not([hidden]),.pcam:not([hidden]),.phv:not([hidden]),.c3-gal:not([hidden]),.pdfov:not([hidden]),#sesx:not([hidden]),.wkm:not([hidden]),.wsheet:not([hidden]),.cal-sh.on,#lb:not([hidden]),#vm:not([hidden])) body{overflow:hidden!important;overscroll-behavior:none}
 
+/* 8 dic: en el panel del ordenador el «atrás» de dos dedos lo hace la app (atras.js), no el navegador */
+html:has(body[data-desk="1"]),body[data-desk="1"]{overscroll-behavior-x:none}
+
 /* ---------- diseño de las apps de ahora (6 nov 2026): ver src/moderno.js ---------- */
 /* 1 · isla que se encoge al bajar: la isla se aparta y queda un botón con la pestaña actual */
 .p-dock{transition:opacity .22s ease,transform .3s cubic-bezier(.2,.9,.3,1.1)}

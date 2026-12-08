@@ -9521,7 +9521,9 @@ html.fx-on .nx-go svg{grid-column:3}
 
 /* ===== E3 · descanso a pantalla entera ===== */
 :is(#rt,.rt2.sv-gh).fxr[hidden]{display:none!important}
-:is(#rt,.rt2.sv-gh).fxr{background:#070C0C!important;position:fixed!important;inset:0!important;z-index:95!important;width:auto!important;height:auto!important;max-width:none!important;transform:none!important;pointer-events:auto}
+:is(#rt,.rt2.sv-gh).fxr{background:#070C0C!important;position:fixed!important;inset:0!important;z-index:95!important;width:auto!important;height:auto!important;max-width:none!important;pointer-events:auto}
+/* 8 dic: sin transform fijo mientras se arrastra hacia abajo (.fx-drg) ni en la copia que se encoge al circulito ([data-fxm]): si no, el !important anula sus animaciones */
+:is(#rt,.rt2.sv-gh).fxr:not(.fx-drg):not([data-fxm]){transform:none!important}
 :is(#rt,.rt2.sv-gh).fxr>.fxr-bg{position:absolute;inset:0;background:#070C0C var(--fxi,none) center/cover no-repeat;opacity:.3}
 :is(#rt,.rt2.sv-gh).fxr>.fxr-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,rgba(7,12,12,.2),rgba(7,12,12,.96) 72%)}
 :is(#rt,.rt2.sv-gh).fxr>.fxr-glow{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 36%,rgba(240,122,75,.32),rgba(240,122,75,0) 62%);transition:opacity .6s ease}
@@ -9741,6 +9743,7 @@ html.fx-on #main .tx.nx[style*="translate"]>.nx-next{bottom:calc(env(safe-area-i
 
 /* 7 dic (5.ª prueba): al poner el dedo en la foto, la regla general de botones (:active scale .96) encogía foto y título y dejaba un borde negro */
 html.fx-on #main .tx.nx>.tx-h:active,html.fx-on #main .tx.nx>.tx-h .tx-phw:active,html.fx-on #main .tx.nx>.tx-h .xl-rg:active{transform:none!important}
+#rt.fxr.fx-drg{border-radius:32px;overflow:hidden}
 
 /* 7 dic 2026: sesiones presenciales incluidas en un pack (src/pack-ses.js; solo el entrenador) */
 .pks-f{margin:0;padding:8px 11px;border-radius:12px;font-size:13px;line-height:1.35;background:color-mix(in srgb,#1f9d6b 13%,transparent);color:var(--fg)}

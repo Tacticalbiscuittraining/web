@@ -10054,6 +10054,9 @@ body.sn-kpo #main .setrow2.sn-sel .snr{box-shadow:inset 0 0 0 1px rgba(255,255,2
 /* 8 dic noche (Robert): en los ejercicios que aún usan la fila de antes (por tiempo), fuera los −1/+1 kg; y el interruptor por lados no se llama «Corporal» */
 #main .exo-r.todo:not(.sn-on) .sg-qk{display:none!important}
 #main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.exo-opt>.bw-t.uni-t::after{content:"Por lados"}
+/* con el teclado abierto, la barra del descanso no lo tapa */
+.snk{z-index:2147483000}
+body.sn-kpo #rtBar{visibility:hidden}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

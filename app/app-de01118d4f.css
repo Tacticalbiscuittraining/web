@@ -7937,7 +7937,11 @@ a.hx-pl{text-decoration:none;color:inherit}
 .rpg-0{display:flex;flex-direction:column;gap:8px;padding:18px}
 .rpg-0 h2{margin:0}.rpg-0 p{margin:0}.rpg-0 .rpg-tl{justify-content:flex-start;margin-top:6px}
 .rpg-t td.num,.rpg-t th{text-align:left}
-.rpg-t td.num{text-align:right}
+.rpg-t td.num,.rpg-t th.num{text-align:right;font-variant-numeric:tabular-nums}
+/* 8 dic: cabeceras de cifras sobre sus cifras; la barra de Resumen va en su propia columna, separada de la media */
+.rpg-res .rpg-t th.num,.rpg-res .rpg-t td.num{width:13%;padding-left:12px;padding-right:12px}
+.rpg-res .rpg-t td.rpg-bc{width:22%;padding-left:18px}
+.rpg-2 .rpg-t th.num,.rpg-2 .rpg-t td.num{width:96px;padding-left:12px;padding-right:12px}
 .rpg-t tbody tr{cursor:default}
 .rpg-t tbody tr[data-rpg]{cursor:pointer}
 .rpg-t td:first-child{position:sticky;left:0;background:var(--surface);z-index:1}

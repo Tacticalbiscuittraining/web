@@ -8401,6 +8401,23 @@ html body .pm-box,html body .impbox-c,html body .wz-card{background:linear-gradi
   html body #main .tx.open:not(.nx)>.nx-full::after{bottom:9px;left:9px;transform:rotate(180deg)}
   html body #main .tx.open:not(.nx):has(>.nx-full)>.tx-h{padding-right:12px}
 }
+/* 8 dic (Robert): «Cambiar ejercicio» en la cabecera del ejercicio abierto, a la izquierda de la flecha; fuera de la fila «Tu turno» */
+@media (max-width:880px){
+  html body #main .tx.open:not(.nx)>.tx-swh{position:absolute;top:22px;right:46px;z-index:2;display:inline-flex;align-items:center;gap:5px;height:30px;margin:0;padding:0 11px 0 8px;border-radius:999px;font:600 12.5px/1 var(--f-body,inherit);color:var(--fg);background:color-mix(in srgb,var(--fg) 6%,transparent);border:1px solid color-mix(in srgb,var(--fg) 16%,transparent);cursor:pointer;animation:nxfIn .35s ease-out both}
+  html body #main .tx.open:not(.nx)>.tx-swh .xi{width:15px;height:15px}
+  html body #main .tx.open:not(.nx):has(>.tx-swh)>.tx-h>.tx-t{padding-right:96px}
+  html body #main .tx.open:not(.nx):has(>.tx-swh) .exo-r.todo>.exo-opt>.x-swb{display:none!important}
+  html body #main .tx.open:not(.nx):has(>.tx-swh) .exo-r.todo>.todo-h{padding-right:0}
+  html body #main .tx.open:not(.nx):has(>.tx-swh) .exo-r.todo>.exo-opt>.bw-t{right:12px}
+  html body #main .tx.open:not(.nx):has(>.tx-swh) .exo-r.todo:has(>.exo-opt>.bw-t)>.todo-h{padding-right:104px}
+}
+/* ya hecho: el ✓ ocupa ese sitio; «Cambiar» queda como icono redondo a su izquierda */
+@media (max-width:880px){
+  html body #main .tx.open.done:not(.nx)>.tx-swh{right:96px;width:34px;height:34px;top:20px;padding:0;justify-content:center;gap:0}
+  html body #main .tx.open.done:not(.nx)>.tx-swh>span{display:none}
+  html body #main .tx.open.done:not(.nx):has(>.tx-swh)>.tx-h>.tx-t{padding-right:44px}
+}
+@media (max-width:880px) and (prefers-reduced-motion:reduce){html body #main .tx.open:not(.nx)>.tx-swh{animation:none}}
 
 /* 4 dic 2026 · mapa de molestias del cliente con el aspecto «atlas en relieve» (igual que el del fisio). Mismas zonas y colores de intensidad. */
 body .xm-pair figure,body .xm-figw{background:radial-gradient(120% 90% at 50% 10%,#fbf8f3 0%,#efe8de 70%);border-radius:18px;box-shadow:inset 0 0 0 1px rgba(122,86,70,.12)}

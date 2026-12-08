@@ -9821,6 +9821,44 @@ body[data-desk="1"] .pt-ibc .pt-0{margin:auto;color:var(--muted)}
 /* D · Tablas de entrenos y salidas de la ficha con el color de la app (antes azul de la plantilla de Excel) */
 body[data-desk="1"] .cv .rn-tb.rn-log thead th{background:color-mix(in srgb,var(--fg,#fff) 7%,transparent);color:var(--muted);border-bottom:1px solid var(--line)}
 
+/* 8 dic 2026: «Tu día» sin línea de tiempo — opción C · tarjetas vivas (src/tudia.js) */
+.mx-l.d4-tl.tdc::before,.d4-tl.tdc .d4-tm,.d4-tl.tdc>.mx>.sx-eat,.d4-tl.tdc>.d4-now,.d4-tl.tdc>.d4l-f,.d4-tl.tdc>.mx.tdc-hid{display:none!important}
+.d4-tl.tdc>.mx{margin-left:0!important;border-left-width:1px;border-left-color:var(--line);border-radius:24px}
+.d4-tl.tdc>.mx:not(.open)>.mx-h::after,.d4-tl.tdc>.mx:not(.open)>.mx-h::before{border-radius:inherit}
+.d4-tl.tdc>.mx>.mx-h{padding-left:10px;border-radius:24px}
+.d4-tl.tdc>.mx.open>.mx-h,.d4-tl.tdc>.mx.tdc-q>.mx-h{border-radius:24px 24px 0 0}
+.d4-tl.tdc>.sp-row[data-spw="tl"]{margin-left:6px!important}
+#main .d4-tl.tdc>.mx.d4l-past{opacity:1}
+/* chapas */
+.tdc-chs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.tdc-ch{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:5px 13px 5px 5px;border-radius:99px;font:inherit;font-size:14px;font-weight:700;letter-spacing:.02em;cursor:pointer;
+ color:#E7B93E;background:rgba(231,185,62,.12);border:1px solid rgba(231,185,62,.4);-webkit-tap-highlight-color:transparent;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.tdc-ch:active{transform:scale(.95);transition-duration:.1s}
+.tdc-ch i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#E7B93E;color:#1a1405}
+.tdc-ch svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.tdc-ch.tdc-otra,.tdc-ch.tdc-fuera{color:#7FB8E6;background:rgba(127,184,230,.12);border-color:rgba(127,184,230,.4)}.tdc-ch.tdc-otra i,.tdc-ch.tdc-fuera i{background:#7FB8E6}
+.tdc-ch.tdc-no{color:#FF8A6B;background:rgba(255,138,107,.1);border-color:rgba(255,138,107,.38)}.tdc-ch.tdc-no i{background:#FF8A6B}
+.tdc-ch.tdc-new{animation:tdcIn .55s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes tdcIn{from{opacity:0;transform:translate3d(0,14px,0) scale(.6)}}
+/* pasada sin apuntar: borde coral que respira */
+.d4-tl.tdc>.mx.tdc-miss::after{content:"";position:absolute;inset:0;border-radius:24px;pointer-events:none;box-shadow:0 0 0 1.5px #FF8A6B,0 0 18px rgba(255,138,107,.45);opacity:.25;animation:tdcBr 2.6s ease-in-out infinite}
+@keyframes tdcBr{50%{opacity:1}}
+.d4-tl.tdc>.mx.tdc-miss .mx-t>span{color:#FF8A6B}
+.tdc-qk{display:flex;gap:6px;padding:0 12px 12px 74px;margin-top:-4px;position:relative;z-index:1}
+.tdc-qk button{min-height:34px;padding:5px 12px;border-radius:99px;font:inherit;font-size:13.5px;font-weight:700;color:var(--fg);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s}
+.tdc-qk button:first-child{color:#E7B93E;background:rgba(231,185,62,.13);border-color:rgba(231,185,62,.5)}
+.tdc-qk button:active{transform:scale(.94)}
+/* la siguiente: línea fija suave + luz que la recorre */
+.d4-tl.tdc .d4-nx.d5-nx{border:0;box-shadow:0 0 0 4px rgba(231,185,62,.06)}
+.tdc-orb{position:absolute;inset:0;z-index:-2;border-radius:inherit;overflow:hidden;background:rgba(231,185,62,.3);pointer-events:none}
+.tdc-orb i{position:absolute;left:50%;top:50%;width:1100px;height:1100px;margin:-550px 0 0 -550px;will-change:transform;
+ background:conic-gradient(from 0deg,transparent 0 72%,rgba(231,185,62,.55) 84%,#FFE9A8 88.5%,#E7B93E 89.5%,transparent 91%);animation:tdcSpin 4.2s linear infinite}
+@keyframes tdcSpin{to{transform:rotate(360deg)}}
+.tdc-cv{position:absolute;inset:1.5px;z-index:-1;border-radius:calc(20px - 1.5px);background:#111;pointer-events:none}
+.d4-tl.tdc .d4-nx.d5-nx .d4-nx-ph{inset:1.5px;bottom:auto;border-radius:18.5px 18.5px 0 0}
+@media (prefers-reduced-motion:reduce){.tdc-orb i,.d4-tl.tdc>.mx.tdc-miss::after,.tdc-ch.tdc-new{animation:none}}
+.d4-dh:has(+.d4-tl.tdc) .d4-dh-s{display:none}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

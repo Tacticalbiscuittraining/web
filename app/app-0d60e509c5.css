@@ -6316,8 +6316,9 @@ html body[data-ct=mensajes] .chat-card.cli .chat:has(>.tb-lsc)::before{display:n
 .tb-lsc i{position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgba(255,236,190,.55) 50%,transparent 62%);opacity:0;transform:translateX(-70%)}
 @media (prefers-reduced-motion:no-preference){html body[data-ctin=mensajes] .tb-lsc i{animation:tbLsS .9s cubic-bezier(.45,.05,.3,1) .12s both}}
 @media print{.tb-lsc{display:none}}
-/* 6 dic (Robert): el logo de la pestaña se intuye un poco a través de los cuadros (#tbLso, pestanas.js): copia tenue por encima del contenido */
-#tbLso{display:none;position:fixed;inset:-10vh 0;z-index:40;pointer-events:none;will-change:transform;opacity:.42;-webkit-mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat;mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat}
+/* 6 dic (Robert): el logo de la pestaña se intuye un poco a través de los cuadros (#tbLso, pestanas.js): copia tenue por encima del contenido.
+   8 dic (Robert): los cuadros parecían demasiado transparentes y se confundían con el fondo: la copia baja de .42 a .26 */
+#tbLso{display:none;position:fixed;inset:-10vh 0;z-index:40;pointer-events:none;will-change:transform;opacity:.26;-webkit-mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat;mask:url(icons/marca.webp?v=1) center/min(78vw,78vh,560px) no-repeat}
 :is(html body[data-ct=entreno],html body[data-ct=dieta],html body[data-ct=seguimiento],html body[data-ct=perfil],html body[data-ct=calendario],html body[data-ct=inicio]) #tbLso{display:block}
 html body[data-ct=entreno] #tbLso{background:rgba(63,224,204,.09)}
 html body[data-ct=dieta] #tbLso{background:rgba(241,207,106,.09)}
@@ -6325,7 +6326,7 @@ html body[data-ct=seguimiento] #tbLso{background:rgba(156,194,238,.09)}
 html body[data-ct=perfil] #tbLso{background:rgba(215,222,230,.09)}
 html body[data-ct=calendario] #tbLso{background:rgba(185,174,255,.09)}
 html body[data-ct=inicio] #tbLso{background:rgba(255,190,165,.16)}
-body.at-lt #tbLso{opacity:.3}
+body.at-lt #tbLso{opacity:.18}
 @media (prefers-reduced-motion:reduce){#tbLso{transform:none!important}}
 @media print{#tbLso{display:none!important}}
 /* 7 dic (Robert, iPhone): en el panel del entrenador ya hay logo fijo de fondo (body::before); la copia tenue de las pestañas del cliente
@@ -8918,8 +8919,9 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none
 .pe-day .sp-row[data-spw=home] .sp-l::after{content:""!important}
 .pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]):not([data-lpw]) .sp-l::after{content:" · todo tomado ✓"!important}
 .pe-day .sp-row[data-spw=home].sp-all:not([data-lpx]):not([data-lpw]){cursor:pointer}
-/* 6 dic (Robert): «Tu día» un pelín translúcido (cristal ahumado) para que se intuya el logo del fondo, con el texto igual de legible */
-.hub .pe-day.pe-dph{background:rgba(14,12,8,.5)!important;-webkit-backdrop-filter:blur(3px) saturate(1.15);backdrop-filter:blur(3px) saturate(1.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 40px -18px rgba(0,0,0,.6)}
+/* 6 dic (Robert): «Tu día» un pelín translúcido (cristal ahumado) para que se intuya el logo del fondo, con el texto igual de legible.
+   8 dic (Robert): se confundía con el fondo; más opaco (.5 → .8) */
+.hub .pe-day.pe-dph{background:rgba(14,12,8,.8)!important;-webkit-backdrop-filter:blur(6px) saturate(1.15);backdrop-filter:blur(6px) saturate(1.15);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 40px -18px rgba(0,0,0,.6)}
 .hub .pe-day.pe-dph>.pe-ph{opacity:.28!important}
 
 /* ---------- 6 dic · tarjeta de Mis recompensas en Inicio: mismo panel que «Tu día» (oscuro, filo dorado) con la taquilla de verdad a la derecha ---------- */
@@ -9858,6 +9860,83 @@ body[data-desk="1"] .cv .rn-tb.rn-log thead th{background:color-mix(in srgb,var(
 .d4-tl.tdc .d4-nx.d5-nx .d4-nx-ph{inset:1.5px;bottom:auto;border-radius:18.5px 18.5px 0 0}
 @media (prefers-reduced-motion:reduce){.tdc-orb i,.d4-tl.tdc>.mx.tdc-miss::after,.tdc-ch.tdc-new{animation:none}}
 .d4-dh:has(+.d4-tl.tdc) .d4-dh-s{display:none}
+.tdc-ch small{font-size:inherit;font-weight:600;opacity:.8;margin-left:-5px}
+
+/* 8 dic: buscador de «Añadir un ejercicio» (src/mi-entreno.js) */
+.xadd-f.mxs{gap:10px;padding:14px 12px 12px;border-radius:18px}
+.mxs-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mxs-h b{font-size:16px}
+.mxs-x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:inherit;font-size:15px;display:grid;place-items:center}
+.mxs-qw{position:relative;display:flex;align-items:center}
+.mxs-qw svg{position:absolute;left:12px;opacity:.6;pointer-events:none}
+.mxs-q.in{width:100%;padding-left:38px;height:46px;font-size:16px;border-radius:14px}
+.mxs-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:0 12px}
+.mxs-chips::-webkit-scrollbar{display:none}
+.mxs-ch{flex:none;height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:transparent;color:inherit;font-size:13px;font-weight:600;white-space:nowrap}
+.mxs-ch[aria-pressed="true"]{background:var(--teal,#2ec4b6);border-color:transparent;color:#06201d}
+.mxs-l{max-height:min(52vh,440px);overflow-y:auto;overscroll-behavior:contain;margin:0 -6px;padding:0 6px;-webkit-overflow-scrolling:touch}
+.mxs-sec{display:grid;gap:4px;margin-bottom:8px}
+.mxs-sec[hidden],.mxs-it[hidden]{display:none}
+.mxs-lb{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.6;padding:4px 2px}
+.mxs-it{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;padding:6px 8px;border:0;border-radius:12px;background:transparent;color:inherit;text-align:left}
+.mxs-it:active{background:rgba(255,255,255,.06)}
+.mxs-ph{flex:none;width:44px;height:44px;border-radius:10px;object-fit:cover;background:rgba(255,255,255,.06)}
+.mxs-ph.none{display:grid;place-items:center;font-weight:700;opacity:.7}
+.mxs-t{flex:1;min-width:0;display:grid;gap:1px}
+.mxs-t b{font-size:15px;line-height:1.25}
+.mxs-t small{font-size:12px;opacity:.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mxs-plus{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-style:normal;color:var(--teal,#2ec4b6);border:1px solid currentColor;font-size:16px}
+.mxs-none{margin:4px 2px;font-size:13px;opacity:.75}
+.mxs-new{width:100%;min-height:48px;border-radius:14px;border:1px dashed var(--teal,#2ec4b6);background:transparent;color:var(--teal,#2ec4b6);font-weight:700;font-size:15px}
+.mxs-new[hidden]{display:none}
+.mxs-foot{margin:0;font-size:12px;text-align:center}
+/* 8 dic (A): atajos −/+ bajo la serie de turno (src/series-gesto.js sgQk) */
+.setrow2.sp2>.sg-qk{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 2px;min-width:0}
+.sg-qk button{height:38px;border-radius:19px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:inherit;font:inherit;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;touch-action:manipulation}
+.sg-qk button:active{transform:scale(.95);background:rgba(255,255,255,.1)}
+.sg-qk button[data-n="1"]{color:var(--teal,#2ec4b6);border-color:color-mix(in srgb,var(--teal,#2ec4b6) 45%,transparent)}
+/* 8 dic: número del ejercicio sin foto centrado dentro del aro (.xl-rg lo dejaba en block, arriba a la izquierda) */
+#main .xl-rg>.tx-ph.none{display:flex!important;align-items:center;justify-content:center;line-height:1}
+/* 8 dic · E1: series en fila, sin rueda. Al tocar kilos/reps, cuadros encima de la fila (sgEd en series-gesto.js) */
+html body #main .exo-r .setrow2.sp2{position:relative}
+.setrow2.sp2>.sg-ed{position:absolute;inset:0 56px 0 0;z-index:3;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 8px;border-radius:14px;background:transparent;animation:sgEdIn .18s ease-out}
+@keyframes sgEdIn{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+.sg-ed .sg-in{width:74px;height:46px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--teal,#2ec4b6) 55%,transparent);background:rgba(255,255,255,.05);color:inherit;font:inherit;font-size:24px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;padding:0}
+.sg-ed .sg-in:focus{outline:none;border-color:var(--teal,#2ec4b6);box-shadow:0 0 0 3px color-mix(in srgb,var(--teal,#2ec4b6) 25%,transparent)}
+.sg-ed .sg-u{font-size:12px;font-weight:700;opacity:.65;margin-left:-2px}
+.sg-ed .sg-x{font-style:normal;opacity:.45;margin:0 2px}
+.setrow2.sp2.sg-editing>.esv{visibility:hidden}
+/* 8 dic · E2: una sola forma de hacer la sesión (lista); sin conmutador ni botón de pantalla completa */
+#main .nx-mode,#main .tx .nx-full{display:none!important}
+/* 8 dic · E3: descanso en barra pequeña (src/mi-entreno.js); el descanso grande queda oculto mientras tanto */
+html.rtb-on #rt{visibility:hidden!important;pointer-events:none!important}
+html.rtb-on #rt *{pointer-events:none!important}
+#rtBar{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);z-index:9990;display:flex;align-items:center;gap:6px;padding:6px;border-radius:22px;background:rgba(14,22,23,.92);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 30px rgba(0,0,0,.45);animation:rbIn .26s cubic-bezier(.2,.9,.25,1.04)}
+#rtBar[hidden]{display:none}
+#rtBar.rb-out{animation:rbOut .2s ease-in forwards}
+@keyframes rbIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes rbOut{to{opacity:0;transform:translateY(16px)}}
+#rtBar button{border:0;color:inherit;font:inherit;touch-action:manipulation}
+#rtBar .rb-t{flex:1;min-width:0;display:flex;align-items:center;gap:10px;background:transparent;padding:2px 4px;text-align:left}
+#rtBar .rb-ring{flex:none;width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--teal,#2ec4b6) var(--p,0deg),rgba(255,255,255,.12) 0);-webkit-mask:radial-gradient(circle,transparent 11px,#000 12px);mask:radial-gradient(circle,transparent 11px,#000 12px)}
+#rtBar .rb-tx{min-width:0;display:grid;line-height:1.1}
+#rtBar .rb-tx b{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+#rtBar .rb-tx small{font-size:11.5px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rtBar .rb-b{flex:none;height:42px;min-width:54px;padding:0 10px;border-radius:14px;background:rgba(255,255,255,.07);font-size:13px;font-weight:700}
+#rtBar .rb-b:active{transform:scale(.95)}
+#rtBar .rb-sk{background:var(--teal,#2ec4b6);color:#06201d}
+#rtBar.warn .rb-tx b{color:#f2a65a}
+#rtBar.done .rb-ring{background:var(--teal,#2ec4b6)}
+@media (prefers-reduced-motion:reduce){#rtBar,#rtBar.rb-out{animation:none}}
+/* 8 dic: varios a la vez (✓) y botón fijo «Añadir N» */
+.mxs-it.on{background:color-mix(in srgb,var(--teal,#2ec4b6) 12%,transparent)}
+.mxs-it.on .mxs-plus{background:var(--teal,#2ec4b6);color:#06201d;border-color:transparent;animation:mxsPop .22s cubic-bezier(.2,.9,.25,1.3)}
+@keyframes mxsPop{from{transform:scale(.7)}to{transform:none}}
+.mxs .mxs-go{position:sticky;bottom:8px;width:100%;min-height:50px;border-radius:16px;font-size:16px;font-weight:800;z-index:2;animation:rbIn .24s cubic-bezier(.2,.9,.25,1.04)}
+.mxs .mxs-go[hidden]{display:none}
+.td-dr-b.myr small{opacity:.6;font-weight:600;margin-left:4px}
+.myr-save{margin-top:8px;width:100%}
+.myr-ok{margin:8px 0 0;font-size:13px;opacity:.75;text-align:center}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

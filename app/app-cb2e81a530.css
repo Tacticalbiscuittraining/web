@@ -10000,17 +10000,19 @@ body.sn-kpo #main .setrow2.sn-sel .snr{box-shadow:inset 0 0 0 1.5px rgba(240,138
 body.sn-kpo{padding-bottom:calc(var(--snk-h,340px) + 40px)}
 body.sn-kpo #main{padding-bottom:calc(var(--snk-h,340px) + 40px)!important}
 /* «⋯» de «Tu turno»: Corporal / Por lados / Nota y RIR real */
-#main .exo-r.todo.sn-on .todo-h{position:relative;padding-right:52px}
-#main .sn-mob{position:absolute;right:0;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;gap:3px;padding:0;cursor:pointer}
+#main .exo-r.todo.sn-on .todo-h{position:relative;padding-right:52px;min-height:46px!important}/* 9 dic (Robert, iPhone): sin «Última vez» la cabecera medía menos que el botón y la 1.ª serie le pasaba por encima */
+#main .sn-mob{position:absolute;right:0;top:0;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;gap:3px;padding:0;cursor:pointer}
 #main .sn-mob i{width:4px;height:4px;border-radius:50%;background:#fff;opacity:.85}
 #main .exo-r.todo:not(.sn-on) .sn-mob{display:none}
 #main#main .exo.sn-ex:not(.sn-mo) .exo-r.todo.sn-on>.exo-opt{display:none!important}
-#main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{display:flex!important;flex-wrap:wrap;gap:8px;margin:2px 0 12px!important;position:static!important;padding:0!important;background:none!important;border:0!important}
+#main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{display:flex!important;flex-direction:column;align-items:flex-end;gap:8px;margin:0!important;position:absolute!important;z-index:6;right:0;top:50px;left:auto!important;bottom:auto!important;padding:10px!important;background:rgba(24,30,31,.97)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.5);transform-origin:top right}/* 9 dic (Robert): el «⋯» abre un menú flotante; antes «Por lados» entraba en la tarjeta y las series bajaban de golpe */
+#main .exo-r.todo.sn-on{position:relative}
+[data-theme="light"] #main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{background:rgba(255,255,255,.98)!important;border-color:rgba(0,0,0,.08)!important;box-shadow:0 12px 30px rgba(0,0,0,.18)}
 #main#main .exo-r.todo.sn-on>.exo-opt>.x-swb{display:none!important}
 #main#main .exo-r.todo.sn-on>.exo-opt>.bw-t{position:static!important;font-size:13.5px!important;height:auto!important;min-height:38px!important;padding:0 14px 0 6px!important;width:auto!important;margin:0!important}
 #main#main .exo-r.todo.sn-on>.exo-opt>.bw-t::after{content:none!important}
 #main#main .exo-r.todo.sn-on>.todo-h{flex-direction:column!important;align-items:flex-start!important;padding-right:52px!important}
-#main .exo.sn-ex:not(.sn-mo) .exo-more.nb:not([open]){display:none!important}
+/* 9 dic (Robert): «Nota y RIR real» siempre a la vista junto a «+ Añadir una serie» */
 /* 5 · «Terminar ejercicio» solo con todas las series marcadas */
 #main .exo.sn-ex:not(.sn-all):not(.editing) .fin-ex[data-act="send"]{display:none!important}
 /* 3 · nota de carga solo si cambia; tempo corto */
@@ -10085,6 +10087,15 @@ body.sn-kpo #main .setrow2.sn-sel .snr{box-shadow:inset 0 0 0 1px rgba(255,255,2
 /* con el teclado abierto, la barra del descanso no lo tapa */
 .snk{z-index:2147483000}
 body.sn-kpo #rtBar{visibility:hidden}
+/* 9 dic (Robert): el círculo de la foto del ejercicio un pelín más grande (52 → 60 px); la tarjeta no cambia */
+#main#main .tx-l .xl-rg>.tx-ph{width:60px!important;height:60px!important;min-width:60px!important}
+/* 9 dic (Robert): «+ Añadir una serie» y «Nota y RIR real» cuadrados: misma anchura, altura y forma de píldora */
+#main#main .tx-b .exo-r.todo.sn-on>.add-set,#main#main .tx-b .exo-r.todo.sn-on>.add-set+.exo-more.nb:not([open]){flex:1 1 0!important;min-width:0;height:46px;min-height:46px;box-sizing:border-box;margin-top:0;margin-bottom:0}
+#main#main .tx-b .exo-r.todo.sn-on>.add-set+.exo-more.nb:not([open]){margin-left:8px;border-radius:999px!important;border:1px solid color-mix(in srgb,var(--fg) 14%,transparent)!important;background:color-mix(in srgb,var(--fg) 5%,transparent)!important;overflow:hidden}
+#main#main .tx-b .exo-r.todo.sn-on>.add-set+.exo-more.nb:not([open])>summary{height:100%;min-height:0!important;padding:0 12px!important;justify-content:center;gap:6px!important;border-radius:999px}
+#main#main .tx-b .exo-r.todo.sn-on>.add-set+.exo-more.nb:not([open]) .nb-ic{font-size:15px;line-height:1}
+#main#main .tx-b .exo-r.todo.sn-on>.add-set+.exo-more.nb:not([open]) .nb-t>b{font-size:14px;font-weight:600}
+#main#main .tx-b .exo-r.todo.sn-on>.add-set:has(+.exo-more.nb:not([open])),#main#main .tx-b .exo-r.todo.sn-on>.add-set+.exo-more.nb:not([open]){flex:0 0 calc(50% - 4px)!important;width:calc(50% - 4px)!important}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

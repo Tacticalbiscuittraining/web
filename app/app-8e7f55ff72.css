@@ -10117,6 +10117,25 @@ html::after{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-
 html.tm-bar::after{opacity:1}
 @media print{html::after{display:none}}
 
+/* 9 dic 2026 · foto de perfil: mismo encuadre en todas partes (centrada) + editor redondo (src/foto-perfil.js) */
+.avatar.av-ph{overflow:hidden}
+.avatar.av-ph>img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 50%!important}
+.pf-av>img{object-fit:cover!important;object-position:50% 50%!important}
+#fpEd{position:fixed;inset:0;z-index:10050;display:grid;place-items:center;padding:20px;background:rgba(6,8,10,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;transition:opacity .22s ease;touch-action:none}
+#fpEd.on{opacity:1}
+#fpEd .fp-box{width:min(340px,100%);display:flex;flex-direction:column;align-items:center;gap:14px;color:#fff;text-align:center;transform:translateY(12px) scale(.98);transition:transform .26s cubic-bezier(.2,.8,.2,1)}
+#fpEd.on .fp-box{transform:none}
+#fpEd .fp-t{all:unset;display:block;font-size:20px;font-weight:700;line-height:1.2;color:#fff}
+#fpEd .fp-s{all:unset;display:block;margin:-6px 0 4px;font-size:14px;line-height:1.3;color:rgba(255,255,255,.7)}
+#fpEd .fp-vp{position:relative;width:280px;height:280px;border-radius:50%;overflow:hidden;background:#111;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}
+#fpEd .fp-vp img{position:absolute;left:50%;top:50%;max-width:none!important;transform-origin:50% 50%;pointer-events:none;-webkit-user-drag:none}
+#fpEd .fp-ring{position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85);pointer-events:none}
+#fpEd .fp-z{width:240px;accent-color:#fff}
+#fpEd .fp-bt{display:flex;gap:10px;width:100%}
+#fpEd .fp-bt .btn{flex:1;min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700}
+#fpEd .fp-no{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22)!important}
+#fpEd .fp-ok{background:#fff!important;color:#111!important;border:0!important}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

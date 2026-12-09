@@ -7727,6 +7727,8 @@ html.esp-nt .ze-f:has(>select[data-zt-za=tr]),html.esp-nf .ze-f:has(>select[data
 /* 30 nov: 13 profesiones; en pantallas anchas, en dos columnas y con «Continuar» siempre a la vista */
 @media (min-width:760px){.esp-w{max-width:860px}.esp-w .esp-l{grid-template-columns:1fr 1fr}}
 .esp-w .actions{position:sticky;bottom:-24px;margin:16px -24px -24px;padding:12px 24px;background:var(--surface,#15181d);border-top:1px solid var(--line,rgba(127,127,127,.18))}
+/* 9 dic: sin Dieta, el cuadro de Inicio que solo trae «Mi dieta» se queda vacío (dejaba una raya) */
+html.esp-nf .hub-grid:not(:has(>.hc:not([data-t=dieta]):not([data-t=compra]))){display:none!important}
 
 /* 30 nov 2026 · «Tu pie» del paciente de un podólogo (src/pro-perfil-cli.js) */
 .pp-pie{padding:14px 16px}

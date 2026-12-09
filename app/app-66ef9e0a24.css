@@ -10016,6 +10016,7 @@ body.sn-kpo .mxs .mxs-go{display:none}
 .nb-save.nb-ok.nb-now{transition:none}
 /* 9 dic: al abrir el buscador, que su cabecera («Añadir un ejercicio» y ✕) quede bajo la barra fija de arriba, no debajo */
 .xadd-f{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 72px)}
+.nb-ok2{width:100%;margin-top:10px;min-height:46px;border-radius:999px}
 
 /* 8 dic noche · «Tu turno» con filas de series y teclado propio (src/series-nuevo.js). Solo transform/opacity animados. */
 #main#main .exo-r.todo.sn-on>.setrow2.setrow2{display:block!important;padding:0!important;margin:0 0 6px!important;min-height:0!important;background:none!important;border:0!important;box-shadow:none!important;outline:0!important;transform:none!important;grid-template-columns:none!important}

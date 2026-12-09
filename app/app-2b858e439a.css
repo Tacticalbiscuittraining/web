@@ -10157,6 +10157,12 @@ html.tm-bar::after{opacity:1}
 .snk .snk-g button{height:60px;font-size:25px}
 .snk .snk-g .snk-ok{height:auto}
 .snk .snk-q button{height:38px;font-size:16px}
+/* 9 dic: fila extra del teclado: «Poner 42,5 kg» y discos por lado (src/series-nuevo.js snHead) */
+.snk-xt{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:0 4px}
+.snk-xt:not(:empty){margin:-2px 0 10px}
+.snk-sug{flex:none;height:34px;padding:0 14px;border-radius:99px;border:0;background:var(--teal,#2ec4b6);color:#05201c;font:700 15px var(--f-body,'Barlow',sans-serif);animation:xIn .22s ease-out}
+.snk-pl{font:500 14px var(--f-body,'Barlow',sans-serif);color:rgba(255,255,255,.7)}
+.snk-pl b{color:#fff;font-weight:700}
 
 /* 9 dic 2026 · foto de perfil: mismo encuadre en todas partes (centrada) + editor redondo (src/foto-perfil.js) */
 .avatar.av-ph{overflow:hidden}

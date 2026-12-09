@@ -8707,7 +8707,7 @@ label.fp-b.d5-cam{position:absolute;right:14px;top:14px;width:46px;height:46px;m
 .d5-er .eatb{flex:1}
 .d5-more{flex:none;width:54px;border-radius:16px;border:0;font:inherit;font-size:24px;line-height:1;color:var(--fg);background:color-mix(in srgb,var(--fg) 9%,transparent);cursor:pointer}
 .d5-more[aria-expanded="true"]{background:color-mix(in srgb,var(--fg) 16%,transparent)}
-.sx-alt.d5-alt{animation:d5In .25s cubic-bezier(.32,.72,0,1)}
+.sx-alt.d5-alt{animation:none}
 .d5-o .eatg{margin:14px 0 18px}
 @media (prefers-reduced-motion:reduce){.d5-h .dh2-act.d5-act,.sx-alt.d5-alt{animation:none}}
 details.d5-mac{margin-top:-6px;animation:d5In .3s cubic-bezier(.32,.72,0,1)}
@@ -10026,6 +10026,9 @@ body.sn-kpo .mxs .mxs-go{display:none}
 #main .todo-h>.sn-uni{position:absolute;right:0;top:4px;height:32px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:inherit;font:600 13px/1 inherit;opacity:.85;white-space:nowrap}
 #main .todo-h>.sn-uni[aria-pressed=true]{background:var(--acc,#2bc4b4);color:#062b27;border-color:transparent;opacity:1}
 
+/* 9 dic: ✕ para cerrar el temporizador desde la barra */
+#rtBar .rb-b.rb-x{flex:none;width:42px;min-width:42px;padding:0;border-radius:50%;background:rgba(255,255,255,.08);font-size:16px;opacity:.85}
+
 /* 8 dic noche · «Tu turno» con filas de series y teclado propio (src/series-nuevo.js). Solo transform/opacity animados. */
 #main#main .exo-r.todo.sn-on>.setrow2.setrow2{display:block!important;padding:0!important;margin:0 0 6px!important;min-height:0!important;background:none!important;border:0!important;box-shadow:none!important;outline:0!important;transform:none!important;grid-template-columns:none!important}
 #main .exo-r.todo.sn-on>.setrow2::before,#main .exo-r.todo.sn-on>.setrow2::after{display:none!important}
@@ -10174,6 +10177,13 @@ html.tm-bar::after{opacity:1}
 .snk-sug{flex:none;height:34px;padding:0 14px;border-radius:99px;border:0;background:var(--teal,#2ec4b6);color:#05201c;font:700 15px var(--f-body,'Barlow',sans-serif);animation:xIn .22s ease-out}
 .snk-pl{font:500 14px var(--f-body,'Barlow',sans-serif);color:rgba(255,255,255,.7)}
 .snk-pl b{color:#fff;font-weight:700}
+/* 9 dic: series por tiempo: botón «⏱» para empezar la cuenta atrás, junto al ✓ */
+#main .snr .sn-go{flex:0 0 auto;width:44px;height:44px;margin-right:6px;border-radius:50%;border:0;background:var(--acc,#2bc4b4);color:#062b27;font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer}
+#main .snr.dn .sn-go{display:none}
+
+/* 9 dic: quitar serie añadida */
+.setrow2 .snr{position:relative}
+.snr .sn-del{position:absolute;top:-6px;left:-6px;z-index:2;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:#2a3133;color:#ff8a7a;font-size:11px;line-height:1;display:grid;place-items:center;padding:0}
 
 /* 9 dic 2026 · foto de perfil: mismo encuadre en todas partes (centrada) + editor redondo (src/foto-perfil.js) */
 .avatar.av-ph{overflow:hidden}

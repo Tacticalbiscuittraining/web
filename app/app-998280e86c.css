@@ -8884,6 +8884,8 @@ html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me .avatar{width:42px!
 html[data-xfr]:not([data-xfr=""]) .hub .lp-hd .hub-id>.lp-me::after{display:none!important}
 /* el logo baja con la zona segura del iPhone, como los iconos de antes */
 .hub .lp-hd>.lp-lg{top:calc(14px + env(safe-area-inset-top,0px))!important}
+/* 9 dic: en «Ver como cliente» la cabecera no está arriba del todo (va debajo de la barra de vista previa): sin zona segura, el logo bajaba y pisaba la campana */
+body.pv .hub .lp-hd>.lp-lg{top:14px!important}
 /* 5 dic noche: el entreno de hoy dentro de «Tu día», con el mismo aire que «Ahora toca» */
 .pe-day .nv-hero.lp-tr{height:auto!important;min-height:0!important;margin:12px 0 0!important;border-radius:18px;background:rgba(14,12,9,.72);box-shadow:inset 0 0 0 1px rgba(95,211,196,.22)!important;overflow:hidden}
 .pe-day .nv-hero.lp-tr>img{inset:auto!important;left:14px!important;top:14px!important;width:64px!important;height:64px!important;border-radius:14px;z-index:0!important;box-shadow:0 0 0 1px rgba(255,255,255,.12)}

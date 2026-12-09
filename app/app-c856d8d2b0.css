@@ -12725,7 +12725,7 @@ span.cal-like{cursor:default}
 .nb-n{margin-top:0}
 .nb-l{font-size:13px;font-weight:600}
 .nb-l small{color:var(--muted);font-weight:400}
-.nb-seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.nb-seg{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
 .nb-b{min-height:40px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface);color:var(--fg);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
 .nb-b[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
 .nb-b:disabled{opacity:.6;cursor:default}

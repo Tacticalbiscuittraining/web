@@ -1973,6 +1973,7 @@ button.xr-fm.e{cursor:pointer;font:inherit;background:transparent}
 .sg-off{text-decoration:line-through;color:var(--muted)}
 .sg-rx{display:inline-flex;align-items:center;gap:3px;flex-wrap:wrap}
 .sg-rx button{all:unset;box-sizing:border-box;width:32px;height:30px;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:15px;cursor:pointer}
+.sg-rx button.pop{animation:calPop .42s cubic-bezier(.3,1.6,.5,1)}
 .sg-rx button[aria-pressed="true"]{border-color:var(--teal);background:var(--teal-soft);box-shadow:inset 0 0 0 1px var(--teal)}
 .sg-rx button:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
 .sg-rx small{font-size:11px;color:var(--teal-ink);font-weight:600;margin-left:3px}
@@ -2288,6 +2289,27 @@ body[data-ct=entreno]{--cl-mas:var(--pz-e)}
 .d3-al b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--warn,#c98a1b)}
 .d3-al p{margin:4px 0 0;font-size:14.5px;line-height:1.45}
 .d3-go{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+
+/* 9 dic (Robert eligió A): anillo de días cumplidos, anillos de macros y barras de desviación */
+.mc-hero{display:flex;align-items:center;justify-content:space-between;gap:14px 22px;flex-wrap:wrap;padding:4px 0 2px}
+.mc-big{display:flex;align-items:center;gap:16px;min-width:0}
+.mc-big p{margin:0;font-size:14px;line-height:1.45}.mc-big p b{font-size:17px}.mc-big p span{color:var(--muted);font-size:12.5px}
+.mc-mac{display:flex;gap:14px}
+.mc-mq{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:64px}
+.mc-mq>span{font-size:12.5px;font-weight:600}.mc-mq>small{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mc-rg{display:block;flex:none;overflow:visible}
+.mc-rt{fill:none;stroke:color-mix(in srgb,var(--fg) 10%,transparent)}
+.mc-rv{fill:none;stroke-linecap:round;stroke:var(--cl-real)}
+.mc-rg.mq-p .mc-rv{stroke:#2BC4B0}.mc-rg.mq-c .mc-rv{stroke:#E0A93A}.mc-rg.mq-f .mc-rv{stroke:#E76F51}
+.mc-mq.off .mc-rn{fill:var(--coral)}
+.mc-rn{fill:var(--fg);font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}.mc-rn.big{font-size:30px}
+.mc-rs{fill:var(--muted);font-size:11px}
+.cl .mc-band{fill:color-mix(in srgb,var(--cl-real) 12%,transparent)}
+.cl .mc-mid{stroke:color-mix(in srgb,var(--cl-real) 55%,transparent);stroke-width:1.2;stroke-dasharray:3 4}
+.cl .mc-pt{fill:var(--cl-real);font-weight:700}
+.mc-l.pl{background:color-mix(in srgb,var(--cl-real) 18%,transparent);border-top:1.5px dashed color-mix(in srgb,var(--cl-real) 60%,transparent);border-radius:2px}
+@media (prefers-reduced-motion:no-preference){.mc-rv{animation:mcRg .7s cubic-bezier(.2,.8,.2,1) both}@keyframes mcRg{from{opacity:0;transform-origin:50% 50%}to{opacity:1}}}
+@media (max-width:420px){.mc-mac{width:100%;justify-content:space-around}.mc-rn.big{font-size:26px}}
 
 /* 30 oct: ciclo menstrual (src/ciclo.js) */
 .cy-cfg{display:grid;gap:8px}
@@ -2625,6 +2647,8 @@ body[data-desk="1"] .dk-pad{padding:10px;gap:10px}
 body[data-desk="1"] .dk-pad>.card{padding:12px}
 body[data-desk="1"] .dk-pad>.card h2{font-size:15px;margin:0 0 6px}
 body[data-desk="1"] .dk-row{padding:6px 8px}
+/* 9 dic (Robert): en el ordenador el logo de fondo se centraba en toda la ventana y quedaba corrido bajo la barra lateral; ahora va centrado en la zona de la página */
+body[data-desk="1"]::before,body[data-desk="1"] #tbLs,body[data-desk="1"] #tbLso{left:var(--dk-side);right:max(var(--dk-mesa),var(--dk-rl,56px))}
 
 /* 31 oct: ficha del cliente más ordenada y más viva (src/ficha2.js) */
 /* pestañas: la marca es una pieza aparte que se desliza */
@@ -12532,6 +12556,9 @@ body:has(.p-dock) .toast{bottom:calc(150px + env(safe-area-inset-bottom))}
 .cal-like.on svg{fill:currentColor}
 button.cal-like:hover{background:color-mix(in srgb,#E5484D 10%,transparent)}
 button.cal-like:active svg{transform:scale(.85)}
+.cal-like.pop svg{animation:calPop .42s cubic-bezier(.3,1.6,.5,1)}
+@keyframes calPop{0%{transform:scale(.6)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.cal-like.pop svg{animation:none}}
 span.cal-like{cursor:default}
 .cal-b>header .muted+.cal-like{margin-left:0}
 .cal-b>header>b+.cal-like{margin-left:auto}

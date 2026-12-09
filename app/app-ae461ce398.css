@@ -9988,6 +9988,32 @@ html.rtb-on .mxs .mxs-go{bottom:calc(env(safe-area-inset-bottom,0px) + 160px)}}
   #main .tr2>.xadd-f.mxs .mxs-chips{margin:0 -8px;padding:0 8px}
   #main .tr2>.xadd-f.mxs .mxs-l{max-height:max(300px,calc(100dvh - 390px - env(safe-area-inset-bottom,0px)))}
 }
+/* 9 dic: material / cómo lo haces / peso de la barra en ejercicios añadidos (src/mi-entreno.js xmRows) */
+.xm-rows{display:grid;gap:10px;margin:2px 0 12px}
+.xm-row{display:grid;gap:6px}
+.xm-row>small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.6;padding-left:2px}
+.xm-c{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px;padding:0 2px}
+.xm-c::-webkit-scrollbar{display:none}
+.xm-b{flex:none;height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line,rgba(255,255,255,.14));background:rgba(255,255,255,.04);color:inherit;font:inherit;font-size:14px;font-weight:600;white-space:nowrap;touch-action:manipulation}
+.xm-b[aria-pressed="true"]{background:var(--teal,#2ec4b6);border-color:transparent;color:#06201d}
+.xm-b:active{transform:scale(.96)}
+.xm-b[disabled]{opacity:.55}
+.xm-b[disabled][aria-pressed="true"]{opacity:.85}
+.xm-hint{margin:0;font-size:12px;opacity:.6;padding-left:2px}
+/* 9 dic (Robert): con el teclado de series abierto, la barra del descanso quedaba tapada → justo encima del teclado */
+#rtBar{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+body.sn-kpo #rtBar{transform:translateY(calc(92px - var(--snk-h,340px) - 8px));z-index:2147483001}
+body.sn-kpo .mxs .mxs-go{display:none}
+/* 9 dic (Robert): barra del descanso «un pelín más gruesa» */
+#rtBar{padding:9px 8px;border-radius:26px}
+#rtBar .rb-ring{width:40px;height:40px;-webkit-mask:radial-gradient(circle,transparent 13px,#000 14px);mask:radial-gradient(circle,transparent 13px,#000 14px)}
+#rtBar .rb-tx b{font-size:25px}
+#rtBar .rb-b{height:48px;border-radius:16px}
+@media (max-width:880px){html.rtb-on .mxs .mxs-go{bottom:calc(env(safe-area-inset-bottom,0px) + 172px)}}
+/* «Guardar nota» escondido cuando ya está guardada (src/mi-entreno.js) */
+.nb-save{transition:background-color .25s ease,color .25s ease,box-shadow .25s ease}
+.nb-save.nb-ok{background:transparent!important;color:var(--teal,#2ec4b6)!important;box-shadow:none!important;border-color:transparent!important;pointer-events:none}
+.nb-save.nb-ok.nb-now{transition:none}
 
 /* 8 dic noche · «Tu turno» con filas de series y teclado propio (src/series-nuevo.js). Solo transform/opacity animados. */
 #main#main .exo-r.todo.sn-on>.setrow2.setrow2{display:block!important;padding:0!important;margin:0 0 6px!important;min-height:0!important;background:none!important;border:0!important;box-shadow:none!important;outline:0!important;transform:none!important;grid-template-columns:none!important}
@@ -10020,8 +10046,8 @@ body.sn-kpo #main .setrow2.sn-sel .snr{box-shadow:inset 0 0 0 1.5px rgba(240,138
 #main .snr .snv.ed::after{content:'';position:absolute;left:4px;right:4px;bottom:1px;height:2px;border-radius:2px;background:var(--coral)}
 #main .snr .snv.ed b::after{content:'';display:inline-block;width:2px;height:.8em;margin-left:2px;background:var(--coral);vertical-align:-.05em;animation:snCar 1s steps(1) infinite}
 @keyframes snCar{50%{opacity:0}}
-body.sn-kpo{padding-bottom:calc(var(--snk-h,340px) + 40px)}
-body.sn-kpo #main{padding-bottom:calc(var(--snk-h,340px) + 40px)!important}
+body.sn-kpo,body.sn-kpad{padding-bottom:calc(var(--snk-h,340px) + 40px)}
+body.sn-kpo #main,body.sn-kpad #main{padding-bottom:calc(var(--snk-h,340px) + 40px)!important}
 /* «⋯» de «Tu turno»: Corporal / Por lados / Nota y RIR real */
 #main .exo-r.todo.sn-on .todo-h{position:relative;padding-right:52px;min-height:46px!important}/* 9 dic (Robert, iPhone): sin «Última vez» la cabecera medía menos que el botón y la 1.ª serie le pasaba por encima */
 #main .sn-mob{position:absolute;right:0;top:0;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;gap:3px;padding:0;cursor:pointer}
@@ -10109,7 +10135,7 @@ body.sn-kpo #main .setrow2.sn-sel .snr{box-shadow:inset 0 0 0 1px rgba(255,255,2
 #main .tx-b .exo-r.todo:has(>.exo-opt>.x-swb)>.exo-opt>.bw-t.uni-t::after{content:"Por lados"}
 /* con el teclado abierto, la barra del descanso no lo tapa */
 .snk{z-index:2147483000}
-body.sn-kpo #rtBar{visibility:hidden}
+/* 9 dic (Robert): con el teclado abierto la barra del descanso SÍ se ve, encima del teclado (src/mi-entreno.css) */
 /* 9 dic (Robert): el círculo de la foto del ejercicio un pelín más grande (52 → 60 px); la tarjeta no cambia */
 #main#main .tx-l .xl-rg>.tx-ph{width:60px!important;height:60px!important;min-width:60px!important}
 /* 9 dic (Robert): «+ Añadir una serie» y «Nota y RIR real» cuadrados: misma anchura, altura y forma de píldora */
@@ -10124,6 +10150,13 @@ html::after{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-
   background:linear-gradient(180deg,var(--bg,#0E0C08) 0%,color-mix(in srgb,var(--bg,#0E0C08) 88%,transparent) 55%,transparent 100%)}
 html.tm-bar::after{opacity:1}
 @media print{html::after{display:none}}
+/* 9 dic (Robert): el aviso «Te han sobrado reps… Poner 42,5 kg» se salía por la derecha (nowrap + margen 34 px con anchura 100 %) */
+#main .tx-b .exo-r.todo>.x-adj{box-sizing:border-box;width:auto;max-width:calc(100% - 34px);min-width:0}
+#main .tx-b .exo-r.todo>.x-adj>span{flex:1 1 auto;min-width:0}
+/* 9 dic (Robert): teclado de series «muy pequeño», subirlo «1,5-2 cm» → ~1 cm más alto: teclas 48 → 60 px, atajos 30 → 38 px */
+.snk .snk-g button{height:60px;font-size:25px}
+.snk .snk-g .snk-ok{height:auto}
+.snk .snk-q button{height:38px;font-size:16px}
 
 /* 9 dic 2026 · foto de perfil: mismo encuadre en todas partes (centrada) + editor redondo (src/foto-perfil.js) */
 .avatar.av-ph{overflow:hidden}

@@ -7538,7 +7538,7 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
   background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--btn-bg) 30%,#fff 40%) 50%,transparent);mix-blend-mode:soft-light}
 .kp.on .kp-sh{animation:kpSh 1s cubic-bezier(.3,.6,.2,1) .16s both}
 @keyframes kpSh{0%{opacity:0;transform:translateX(-120%) skewX(-18deg)}25%{opacity:1}100%{opacity:0;transform:translateX(330%) skewX(-18deg)}}
-.kp-g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kp-g{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:54px;gap:8px}/* filas fijas: nada puede estirarlas */
 .kp-k{position:relative;overflow:hidden;appearance:none;-webkit-appearance:none;border:0;margin:0;padding:0;height:54px;border-radius:16px;font-family:inherit;font-size:26px;font-weight:600;line-height:1;color:var(--fg);
   background:color-mix(in srgb,var(--fg) 7%,var(--surface));box-shadow:inset 0 .5px 0 color-mix(in srgb,#fff 45%,transparent),0 1px 0 color-mix(in srgb,#000 10%,transparent);
   display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none;-webkit-user-select:none;
@@ -7554,7 +7554,8 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 .kp-k svg{width:26px;height:26px}
 /* onda desde el dedo */
 .kp-rp{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;pointer-events:none;background:var(--btn-bg);opacity:.32;transform:scale(0);animation:kpRp .5s cubic-bezier(.2,.7,.3,1) forwards}
-.kp-ok .kp-rp{background:#fff}
+.kp-ok .kp-rp,.kp-rp.kp-rpo{background:#fff}
+.kp-rpw{position:absolute;overflow:hidden;pointer-events:none;z-index:2;transform:translateZ(0)}
 @keyframes kpRp{to{transform:scale(7);opacity:0}}
 /* cuadro que se está escribiendo: aro del color de la sección; recién abierto, todo «seleccionado» (la primera cifra lo sustituye) */
 input.kp-in{caret-color:transparent;box-shadow:0 0 0 2px var(--btn-bg)!important}
@@ -7586,12 +7587,14 @@ body.kp-pad{padding-bottom:var(--kp,320px)}
 .kp-k.kp-x{width:36px;height:36px;border-radius:50%;font-size:0;color:var(--muted);background:color-mix(in srgb,var(--fg) 7%,transparent)}
 .kp-k.kp-x svg{width:16px;height:16px}
 /* 10 dic (Robert eligió C): «Registrar peso» sin rueda, cuadro fijo que se escribe con el teclado propio */
-.wbx{position:relative;display:flex;align-items:baseline;justify-content:center;gap:6px;height:58px;padding:0 14px;box-sizing:border-box;border-radius:14px;cursor:pointer;
+.wbx{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;height:58px;padding:0 14px;box-sizing:border-box;border-radius:14px;cursor:pointer;
   background:color-mix(in srgb,var(--fg) 5%,var(--surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--fg) 14%,transparent);
   -webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;transition:box-shadow .2s;align-content:center;flex-wrap:wrap}
-.wbx-in{all:unset;pointer-events:none;width:5ch;text-align:right;font-size:28px;font-weight:800;line-height:58px;font-variant-numeric:tabular-nums;color:var(--fg);caret-color:transparent;-webkit-user-select:none;user-select:none}
-input.wbx-in.kp-in,input.wbx-in.kp-in.kp-sel{box-shadow:none!important;background:none!important}
-.wbx-u{font-size:15px;font-weight:700;color:var(--muted);width:5ch}
+.wbx-in{all:unset;pointer-events:none;width:5ch;text-align:right;font-size:28px;font-weight:800;line-height:1.2;padding:1px 6px;font-variant-numeric:tabular-nums;color:var(--fg);caret-color:transparent;-webkit-user-select:none;user-select:none}
+input.wbx-in.kp-in{box-shadow:none!important;background:none!important}
+/* recién abierto: el número sale marcado (la primera cifra lo sustituye) */
+input.wbx-in.kp-in.kp-sel{background:color-mix(in srgb,var(--btn-bg) 38%,transparent)!important;border-radius:8px;transition:background .15s}
+.wbx-u{font-size:15px;font-weight:700;color:var(--muted);width:5ch;padding-top:6px}
 .wbx:has(.kp-in){box-shadow:inset 0 0 0 2px var(--btn-bg)}
 .wbx:active{transform:scale(.98)}
 

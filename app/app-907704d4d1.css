@@ -7581,6 +7581,10 @@ body.kp-pad{padding-bottom:var(--kp,320px)}
 .wsheet .wfg .wh-i:not(.on){transition:opacity .2s}
 .wsheet .wfg:has(.wh-in.kp-in) .wh-i:not(.on){opacity:.25}
 @keyframes kpIn{from{opacity:0}}
+/* 10 dic (Robert): ✕ arriba a la derecha para cerrar sin cambiar el número */
+.kp-top{display:flex;justify-content:flex-end;margin:-2px 0 8px}
+.kp-k.kp-x{width:36px;height:36px;border-radius:50%;font-size:0;color:var(--muted);background:color-mix(in srgb,var(--fg) 7%,transparent)}
+.kp-k.kp-x svg{width:16px;height:16px}
 
 /* 10 dic 2026: gráfica de peso «una línea y una frase» (wBox/wChart en mockup/v7/train.js) */
 .wp-box{cursor:default;margin:2px 0 10px}

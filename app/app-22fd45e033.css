@@ -7559,7 +7559,8 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 /* cuadro que se está escribiendo: aro del color de la sección; recién abierto, todo «seleccionado» (la primera cifra lo sustituye) */
 input.kp-in{caret-color:transparent;box-shadow:0 0 0 2px var(--btn-bg)!important}
 input.kp-in::selection{background:transparent}
-input.kp-in.kp-sel{background:color-mix(in srgb,var(--btn-bg) 20%,var(--surface))!important;color:var(--fg)!important}
+/* 10 dic: sin fondo de «todo seleccionado» (Robert: el cuadro cambiaba entero al abrir el teclado) */
+input.kp-in.kp-sel{color:var(--fg)!important}
 /* la hoja sube a la vez que el teclado (translate, no margen: sin saltos) */
 .kp-up{translate:0 var(--kpy,0px);transition:translate .46s cubic-bezier(.22,1,.36,1)}
 .kp-up.kp-st{transition:none}

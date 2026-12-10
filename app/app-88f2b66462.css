@@ -7525,7 +7525,7 @@ html.tb-pro .pe-q{border-color:color-mix(in oklab,var(--pro-c,#0e8a8a) 45%,trans
 @media (prefers-reduced-motion:reduce){#tbSpl .spl-e,#tbSpl h1,#tbSpl p,#tbSpl .emblem{animation:none}.fx-flash{display:none}}
 
 /* 5 dic 2026 · teclado numérico propio (src/teclado.js), modelo A «Calculadora». Solo transform/opacity (y translate de la hoja). */
-.kp{position:fixed;left:0;right:0;bottom:0;z-index:3000;pointer-events:none;display:flex;justify-content:center}
+.kp{position:fixed;left:0;right:0;bottom:0;z-index:2147483002;/* 10 dic: por encima de cualquier hoja y su fondo (Registrar peso: .wsheet-bg 99990 tapaba el teclado y al tocarlo se cerraba la hoja) */pointer-events:none;display:flex;justify-content:center}
 .kp-p{position:relative;overflow:hidden;pointer-events:auto;box-sizing:border-box;width:min(560px,calc(100% - 16px));margin:0 8px max(8px,env(safe-area-inset-bottom));padding:10px;border-radius:30px;
   background:color-mix(in srgb,var(--surface) 80%,transparent);-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);
   border:.5px solid color-mix(in srgb,#fff 22%,transparent);box-shadow:inset 0 .5px 0 color-mix(in srgb,#fff 50%,transparent),0 -10px 40px rgba(0,0,0,.28);

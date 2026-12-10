@@ -7585,6 +7585,15 @@ body.kp-pad{padding-bottom:var(--kp,320px)}
 .kp-top{display:flex;justify-content:flex-end;margin:-2px 0 8px}
 .kp-k.kp-x{width:36px;height:36px;border-radius:50%;font-size:0;color:var(--muted);background:color-mix(in srgb,var(--fg) 7%,transparent)}
 .kp-k.kp-x svg{width:16px;height:16px}
+/* 10 dic (Robert eligió C): «Registrar peso» sin rueda, cuadro fijo que se escribe con el teclado propio */
+.wbx{position:relative;display:flex;align-items:baseline;justify-content:center;gap:6px;height:58px;padding:0 14px;box-sizing:border-box;border-radius:14px;cursor:pointer;
+  background:color-mix(in srgb,var(--fg) 5%,var(--surface));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--fg) 14%,transparent);
+  -webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;transition:box-shadow .2s;align-content:center;flex-wrap:wrap}
+.wbx-in{all:unset;pointer-events:none;width:5ch;text-align:right;font-size:28px;font-weight:800;line-height:58px;font-variant-numeric:tabular-nums;color:var(--fg);caret-color:transparent;-webkit-user-select:none;user-select:none}
+input.wbx-in.kp-in,input.wbx-in.kp-in.kp-sel{box-shadow:none!important;background:none!important}
+.wbx-u{font-size:15px;font-weight:700;color:var(--muted);width:5ch}
+.wbx:has(.kp-in){box-shadow:inset 0 0 0 2px var(--btn-bg)}
+.wbx:active{transform:scale(.98)}
 
 /* 10 dic 2026: gráfica de peso «una línea y una frase» (wBox/wChart en mockup/v7/train.js) */
 .wp-box{cursor:default;margin:2px 0 10px}

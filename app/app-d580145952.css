@@ -10494,6 +10494,8 @@ html.hfs-on #rtBar,html.tg-on #rtBar{opacity:0!important;pointer-events:none!imp
 html.hfs-on #rt{visibility:hidden!important;pointer-events:none!important}
 /* 11 dic: salto de peso del material dentro del aviso serie a serie (src/saltos.js) */
 .x-adj .x-inc{display:block;margin-top:4px;padding:0;border:0;background:none;color:var(--teal);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+/* en reposo (12 s sin tocar) los adornos que no paran se quedan quietos: menos trabajo y menos calor */
+html.calma :is(#fvBg .fv-l,.i2-bg) :is(.i2-a,.i2-b),html.calma body[data-ct=entreno] .tx.open::before,html.calma .p-dock .pd.on::after,html.calma .exo-ph img.tb-f2.ok{animation-play-state:paused!important}
 
 /* 11 dic 2026: Dieta fase 4, D1-D5 (src/dieta6.js). Mismo estilo de la pestaña Dieta (dorado #E7B93E). Solo transform/opacity. */
 /* D4 · hambre al cerrar el día */

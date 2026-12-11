@@ -8705,7 +8705,7 @@ html body #main .tx-b .exo-r.todo>.setrow2.sp2{transition:opacity .3s}
 .exo-l>.xl-mxb:active{transform:scale(.95)}
 .exo-l>.xl-mxb:focus-visible{outline:2px solid var(--teal)}
 .exo-l>.xl-mxb>img{height:40px;width:auto;max-width:22px;object-fit:contain;pointer-events:none}
-.exo-l:has(>.xl-mxb)>.xl-chips{margin-right:66px}
+.exo-l:has(>.xl-mxb)>.xl-chips{margin-right:66px;min-height:50px;align-content:flex-start}/* 11 dic: que la figura de músculos no la pise «Quitar ejercicio» */
 .exo-l.xl-open>.xl-mxb{display:none}
 
 /* 5 dic 2026: Dieta › Hoy más limpia (src/dieta5.js) */
@@ -10081,7 +10081,7 @@ html.rtb-on .mxs .mxs-go{bottom:calc(env(safe-area-inset-bottom,0px) + 160px)}}
 .xm-rows{display:grid;gap:10px;margin:2px 0 12px}
 .xm-row{display:grid;gap:6px}
 .xm-row>small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.6;padding-left:2px}
-.xm-c{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px;padding:0 2px}
+.xm-c{display:flex;flex-wrap:wrap;gap:6px;margin:0 -2px;padding:0 2px}/* 11 dic: en varias líneas; antes se cortaba «Kettlebell» por la derecha */
 .xm-c::-webkit-scrollbar{display:none}
 .xm-b{flex:none;height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line,rgba(255,255,255,.14));background:rgba(255,255,255,.04);color:inherit;font:inherit;font-size:14px;font-weight:600;white-space:nowrap;touch-action:manipulation}
 .xm-b[aria-pressed="true"]{background:var(--teal,#2ec4b6);border-color:transparent;color:#06201d}

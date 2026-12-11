@@ -8642,11 +8642,15 @@ body .xm-fig.xm-atl .xm-z.sel{fill:var(--teal,#2FB3A3);stroke:#fff;stroke-width:
 #main .tx-l .xl-rg[data-st=d]{--xl-rc:#2FD27A}
 #main .tx-l .xl-rg>.tx-ph{border-radius:50%!important;border:2px solid var(--bg,#0b1a1c);display:block;object-fit:cover}
 #main .tx-l .xl-rg>.xl-rn{display:none}
-#main .tx-l .tx.xl-now:not(.open){box-shadow:0 0 0 1.5px rgba(255,138,107,.6),0 10px 28px -10px rgba(255,138,107,.35);animation:xlBr 2.6s ease-in-out infinite}
+#main .tx-l .tx.xl-now:not(.open){box-shadow:0 0 0 1.5px rgba(255,138,107,.6),0 10px 28px -10px rgba(255,138,107,.35)}
+/* 11 dic (fluidez): el latido animaba box-shadow → repintar la tarjeta en cada fotograma. Ahora la sombra extra es fija en una capa y solo late su opacidad */
+#main .tx-l .tx.xl-now:not(.open){position:relative}
+#main .tx-l .tx.xl-now:not(.open)::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:0 0 0 1.5px rgba(255,138,107,.35),0 10px 34px -8px rgba(255,138,107,.5);opacity:0;animation:xlBrO 2.6s ease-in-out infinite;will-change:opacity}
+@keyframes xlBrO{50%{opacity:1}}
 @keyframes xlBr{50%{box-shadow:0 0 0 1.5px rgba(255,138,107,.35),0 10px 34px -8px rgba(255,138,107,.5)}}
 #main .tx-l .xl-ah{display:block;margin-bottom:1px;font:700 10px/1 var(--f-body,inherit);letter-spacing:.14em;text-transform:uppercase;color:#FF8A6B}
 #main .tx-l .tx.done:not(.open)>.tx-h{opacity:.78}
-@media (prefers-reduced-motion:reduce){#main .tx-l .tx.xl-now:not(.open){animation:none}.xl-bar .xl-bp>i{transition:none}}
+@media (prefers-reduced-motion:reduce){#main .tx-l .tx.xl-now:not(.open),#main .tx-l .tx.xl-now:not(.open)::before{animation:none}.xl-bar .xl-bp>i{transition:none}}
 /* chips en una fila (sustituye al aviso plegado y a las píldoras con flecha) */
 #main .tx-b .exo:has(>.exo-body.xl-c)>.xm-ex.xm-fold{display:none!important}
 #main .tx-b .exo-body.xl-c .exo-l>.xl-t,#main .tx-b .exo-body.xl-c .exo-l>.mxe-cmp,#main .tx-b .exo-body.xl-c .exo-l>.exo-m,#main .tx-b .exo-body.xl-c .exo-l>.tech{display:none!important}

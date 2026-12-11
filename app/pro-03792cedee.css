@@ -9370,6 +9370,8 @@ body[data-ct=inicio] .hub::before{-webkit-mask:linear-gradient(180deg,transparen
 .hub .lp-hd>.lp-lg.lp-shn::after{animation:lpLgS3 1.56s cubic-bezier(.45,0,.25,1)}
 @keyframes lpLgS3{0%{background-position:150% 0}100%{background-position:-50% 0}}
 @media (prefers-reduced-motion:reduce){.hub .lp-hd>.lp-lg.lp-shn::after{animation:none}}
+/* 11 dic (fase 3, G2): nada de texto por debajo de 11 px en el cliente (etiquetas que salían a 9,6-10 px; las unidades junto a cifras grandes se quedan) */
+#main .xl-bt small,#main .xl-ah,#main .xl-pt small,#main .nb-rir .nb-l small,#main table.dt.wt th,#main .sx-evo>span>small{font-size:11px!important}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */
@@ -10394,13 +10396,10 @@ body[data-ct=seguimiento] .p-top::before{background:repeating-linear-gradient(90
 @keyframes i2Pose{0%,22%{opacity:0}78%,100%{opacity:1}}
 @keyframes i2Drift{from{transform:scale(1.06) translate3d(-1.5%,-1%,0)}to{transform:scale(1.16) translate3d(1.5%,1%,0)}}
 :is(#fvBg .fv-l,.i2-bg) .i2-sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,12,12,.72) 0%,rgba(7,12,12,.28) 32%,rgba(7,12,12,.34) 62%,rgba(7,12,12,.86) 100%)}
-html[data-theme=light] #fvBg .i2-a,html[data-theme=light] #fvBg .i2-b,html.light #fvBg .i2-a,html.light #fvBg .i2-b{filter:blur(22px) saturate(1.05) brightness(1.08)}
-html[data-theme=light] #fvBg .i2-sh,html.light #fvBg .i2-sh{background:linear-gradient(180deg,rgba(236,242,241,.82),rgba(236,242,241,.5) 35%,rgba(236,242,241,.58) 65%,rgba(236,242,241,.9))}
+/* 11 dic: sin variante clara: Entreno es siempre oscuro (modo gimnasio); con el móvil en claro las tarjetas salían blancas con letra blanca */
 /* tarjetas de cristal encima (sin backdrop-filter: el fondo ya va desenfocado y así el iPhone no sufre al deslizar) */
 html.fv-on body[data-ct=entreno] #main .tx{background-color:rgba(17,25,25,.74)!important;transition:background-color .6s ease}
 html.fv-on body[data-ct=entreno] #main .tx.open{background-color:rgba(17,25,25,.5)!important}
-html.fv-on[data-theme=light] body[data-ct=entreno] #main .tx,html.fv-on.light body[data-ct=entreno] #main .tx{background-color:rgba(255,255,255,.7)!important}
-html.fv-on[data-theme=light] body[data-ct=entreno] #main .tx.open,html.fv-on.light body[data-ct=entreno] #main .tx.open{background-color:rgba(255,255,255,.55)!important}
 html.fv-on body[data-ct=entreno] #tbLso,html.fv-on body[data-ct=entreno] #tbLs{opacity:0!important;transition:opacity .6s ease}
 @media (prefers-reduced-motion:reduce){:is(#fvBg .fv-l,.i2-bg) .i2-a{animation:none}:is(#fvBg .fv-l,.i2-bg).two .i2-b{animation:none;opacity:0}#fvBg .fv-l{transition:none}}
 

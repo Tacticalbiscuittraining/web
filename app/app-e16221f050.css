@@ -10494,6 +10494,75 @@ html.hfs-on #rt{visibility:hidden!important;pointer-events:none!important}
 /* 11 dic: salto de peso del material dentro del aviso serie a serie (src/saltos.js) */
 .x-adj .x-inc{display:block;margin-top:4px;padding:0;border:0;background:none;color:var(--teal);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 
+/* 11 dic 2026: Dieta fase 4, D1-D5 (src/dieta6.js). Mismo estilo de la pestaña Dieta (dorado #E7B93E). Solo transform/opacity. */
+/* D4 · hambre al cerrar el día */
+.d6-hun{margin:16px 0 0;padding:14px 12px 12px;border-radius:20px;background:color-mix(in srgb,var(--surface,#13111D) 92%,transparent);border:1px solid color-mix(in srgb,var(--fg) 8%,transparent)}
+.d6-hq{margin:0 4px 10px;font-size:15px;font-weight:700;color:var(--fg)}
+.d6-hs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.d6-h{--k:#E7B93E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;padding:8px 2px;border-radius:14px;border:1px solid color-mix(in srgb,var(--fg) 10%,transparent);background:color-mix(in srgb,var(--fg) 4%,transparent);color:var(--fg);font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.d6-h b{font-size:20px;line-height:1}
+.d6-h span{font-size:12px;color:var(--muted)}
+.d6-h:active{transform:scale(.94);transition-duration:.1s}
+.d6-h.l1,.d6-hd.l1{--k:#34C3B3}.d6-h.l2,.d6-hd.l2{--k:#7FC97A}.d6-h.l3,.d6-hd.l3{--k:#E7B93E}.d6-h.l4,.d6-hd.l4{--k:#FF9A59}.d6-h.l5,.d6-hd.l5{--k:#FF6B5B}
+.d6-h[aria-checked="true"]{border-color:var(--k);background:color-mix(in srgb,var(--k) 18%,transparent)}
+.d6-h b{color:color-mix(in srgb,var(--k) 75%,var(--fg))}
+.d6-hun-ok{padding:0;background:none;border:0}
+.d6-hun-v{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:10px 14px;border-radius:18px;border:1px solid color-mix(in srgb,var(--fg) 8%,transparent);background:color-mix(in srgb,var(--surface,#13111D) 92%,transparent);color:var(--fg);font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.d6-hun-v:active{transform:scale(.98);transition-duration:.1s}
+.d6-hun-v>span{font-size:14px;color:var(--muted)}
+.d6-hun-v b{display:inline-flex;align-items:center;gap:7px;font-size:15px}
+.d6-hun-v em{margin-left:auto;font-style:normal;font-size:13.5px;font-weight:600;color:#E7B93E}
+.d6-hd{width:10px;height:10px;border-radius:50%;background:var(--k)}
+/* D2 · «Igual que ayer» */
+.d6-same{display:flex;align-items:center;gap:12px;width:100%;margin:4px 0;padding:11px 14px;border-radius:16px;border:1px solid color-mix(in srgb,#E7B93E 40%,transparent);background:color-mix(in srgb,#E7B93E 10%,transparent);color:var(--fg);font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.d6-same:active{transform:scale(.98);transition-duration:.1s}
+.d6-si{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:color-mix(in srgb,#E7B93E 22%,transparent)}
+.d6-si svg{width:18px;height:18px;fill:none;stroke:#E7B93E;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.d6-st{display:flex;flex-direction:column;min-width:0}
+.d6-st b{font-size:15px}
+.d6-st small{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* D2 · «Tus comidas de siempre» */
+.d6-rep{margin:0 0 14px}
+.d6-rh{margin:0 2px 8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.d6-rl{display:flex;flex-direction:column;gap:8px}
+.d6-r{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;width:100%;padding:10px 14px;border-radius:14px;border:1px solid color-mix(in srgb,var(--fg) 10%,transparent);background:color-mix(in srgb,var(--fg) 4%,transparent);color:var(--fg);font:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.d6-r:active{transform:scale(.98);transition-duration:.1s}
+.d6-r b{font-size:15px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.d6-r small{grid-row:2;font-size:12.5px;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.d6-r em{grid-row:1/3;grid-column:2;font-style:normal;font-size:14px;font-weight:700;color:#E7B93E}
+/* D5 · recetas que llenan más */
+.d6-sat{margin:6px 4px 10px;font-size:13px;color:var(--muted)}
+.d6-tag{display:block;font-style:normal;font-weight:700;color:#7FC97A}
+/* D3 · ritmo de pesaje (Progreso, violeta de la pestaña: hereda) */
+.d6-wr{margin:12px 0 0}
+.d6-wrh{margin:0 2px 8px;font-size:14px;color:var(--muted)}
+.d6-wn b{color:var(--fg)}
+.d6-wn.ok b{color:#7FC97A}
+.d6-wrs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.d6-wrs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;padding:6px 4px;border-radius:14px;border:1px solid color-mix(in srgb,var(--fg) 10%,transparent);background:color-mix(in srgb,var(--fg) 4%,transparent);color:var(--fg);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.d6-wrs button small{font-size:11px;font-weight:500;color:var(--muted)}
+.d6-wrs button:active{transform:scale(.95);transition-duration:.1s}
+.d6-wrs button[aria-checked="true"]{border-color:var(--teal,#6A55D8);background:color-mix(in srgb,var(--teal,#6A55D8) 18%,transparent)}
+.d6-wrt{margin:8px 2px 0;font-size:12.5px;line-height:1.4;color:var(--muted)}
+/* D1 y D4 en la ficha (entrenador) */
+.d6-g h3{margin:2px 0 10px}
+.d6-k3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.d6-k3>div{display:flex;flex-direction:column;padding:10px;border-radius:12px;background:color-mix(in srgb,var(--fg) 4%,transparent)}
+.d6-k3 span{font-size:12px;color:var(--muted)}
+.d6-k3 b{font-size:20px;line-height:1.2}
+.d6-k3 small{font-size:11.5px;color:var(--muted)}
+.d6-pr{margin:0 0 10px;padding:10px 12px;border-radius:12px;font-size:14px;background:color-mix(in srgb,#E9A23B 14%,transparent)}
+.d6-pr.ok{background:color-mix(in srgb,#2a9d6f 14%,transparent)}
+.d6-n{margin:6px 0 0;font-size:12px;line-height:1.4;color:var(--muted)}
+.d6-hbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.d6-hb{display:flex;flex-direction:column;align-items:center;gap:4px}
+.d6-ht{position:relative;display:block;width:60%;height:84px;border-radius:6px;background:color-mix(in srgb,var(--fg) 5%,transparent)}
+.d6-hb i{position:absolute;left:0;right:0;bottom:0;display:block;min-height:2px;border-radius:6px;background:#E7B93E}
+.d6-hb.hi i{background:#FF7A59}
+.d6-hb b{font-size:12.5px}
+.d6-hb span{font-size:11px;color:var(--muted);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.d6-h,.d6-hun-v,.d6-same,.d6-r,.d6-wrs button{transition:none}}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

@@ -3413,6 +3413,8 @@ html.tm-has .portal{padding-bottom:64px}
 /* 18 nov: lo que pasa por debajo de la cabecera fina se veía (Robert, captura de Inicio): cristal desenfocado y algo más tapado */
 #tmBar{-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);background:linear-gradient(180deg,#ffffff30 0%,#ffffff10 17%,#ffffff00 64%,#ffffff14 100%),color-mix(in srgb,color-mix(in srgb,var(--tb-bg,var(--tb-a,var(--tm-a,#29c8bf))) 28%,rgb(22,19,30)) 95%,transparent)}
 html.tm-bar #tmBar{opacity:1;transform:none;pointer-events:auto}
+/* 11 dic (Robert): al volver arriba rápido en Inicio la cabecera fina tardaba en irse y se veía montada sobre la cabecera grande: sale más deprisa de lo que entra */
+html:not(.tm-bar) #tmBar{transition:opacity .12s ease,transform .12s ease}
 .tmb-in{width:100%;height:50px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 20px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .tmb-t{min-width:0;display:grid;line-height:1.15}
 .tmb-t small{font:600 11px var(--f-display);letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb,var(--tm-a) 80%,#fff);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -10233,6 +10235,7 @@ body.sn-kpo #main .setrow2.sn-sel .snr{box-shadow:inset 0 0 0 1px rgba(255,255,2
 html::after{content:"";position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 74px);z-index:58;pointer-events:none;opacity:0;transition:opacity .22s ease;
   background:linear-gradient(180deg,var(--bg,#0E0C08) 0%,color-mix(in srgb,var(--bg,#0E0C08) 88%,transparent) 55%,transparent 100%)}
 html.tm-bar::after{opacity:1}
+html:not(.tm-bar)::after{transition-duration:.12s}
 @media print{html::after{display:none}}
 /* 9 dic (Robert): el aviso «Te han sobrado reps… Poner 42,5 kg» se salía por la derecha (nowrap + margen 34 px con anchura 100 %) */
 #main .tx-b .exo-r.todo>.x-adj{box-sizing:border-box;width:auto;max-width:calc(100% - 34px);min-width:0}
@@ -10273,6 +10276,70 @@ html.tm-bar::after{opacity:1}
 #fpEd .fp-bt .btn{flex:1;min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700}
 #fpEd .fp-no{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22)!important}
 #fpEd .fp-ok{background:#fff!important;color:#111!important;border:0!important}
+
+/* 11 dic 2026 · Progreso opción A (src/progreso.js). Color propio violeta, portada con foto, títulos como Entreno. Animar solo transform/opacity. */
+html:root body[data-ct=seguimiento]{--ct-l:#B9AEFF;--teal:#6A55D8;--teal-ink:#5241B8;--teal-soft:#ECE8FF;--btn-bg:#6A55D8;--btn-fg:#fff;--bg:#ECEAF6;--surface:#FBFAFE;--surface-2:#F2F0FA;--line:#DEDAEE;--line-strong:#C3BCE0}
+html:root[data-theme="dark"] body[data-ct=seguimiento]{--teal:#8E7CFF;--teal-ink:#C3B8FF;--teal-soft:#1D1838;--btn-bg:#9A8BFF;--btn-fg:#0B0820;--bg:#09080F;--surface:#13111F;--surface-2:#1A1729;--line:#2A2540;--line-strong:#3C3560}
+@media (prefers-color-scheme:dark){html:root:not([data-theme="light"]) body[data-ct=seguimiento]{--teal:#8E7CFF;--teal-ink:#C3B8FF;--teal-soft:#1D1838;--btn-bg:#9A8BFF;--btn-fg:#0B0820;--bg:#09080F;--surface:#13111F;--surface-2:#1A1729;--line:#2A2540;--line-strong:#3C3560}}
+html:root[data-theme="dark"] body[data-ct=seguimiento]{--teal:#8E7CFF;--teal-ink:#C3B8FF;--teal-soft:#1D1838;--btn-bg:#9A8BFF;--btn-fg:#0B0820;--bg:#09080F;--surface:#13111F;--surface-2:#1A1729;--line:#2A2540;--line-strong:#3C3560}
+html body[data-ct=seguimiento]::after{background:radial-gradient(110% 55% at 50% 0%,rgba(124,108,255,.34),transparent 65%),radial-gradient(110% 55% at 0% 100%,rgba(185,174,255,.14),transparent 68%),var(--bg)!important}
+html body[data-ct=seguimiento]::before{background:rgb(185,174,255)!important}
+html body[data-ct=seguimiento] #tbLs,html body[data-ct=seguimiento] #tbLso{background:rgba(185,174,255,.09)}
+body[data-ct=seguimiento] .p-top::before{background:repeating-linear-gradient(90deg,rgba(185,174,255,.55) 0 2px,transparent 2px 8px) left bottom/100% 3px no-repeat,linear-gradient(rgba(185,174,255,.08) 1px,transparent 1px) 0 0/16px 16px!important}
+
+/* títulos de tarjeta como Entreno */
+.pg-a .pg-h{display:block;text-align:left;margin:0 0 10px;font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:500;font-size:17px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink)}
+.pg-a .pg-h span{color:var(--muted);letter-spacing:.04em}
+.pg-a>.card{border-radius:22px!important;border:1px solid color-mix(in srgb,var(--teal) 18%,var(--line))!important}
+
+/* 1 · portada */
+.pg-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;min-height:200px;background:#100d1c;box-shadow:0 14px 34px -14px rgba(0,0,0,.55);border:1px solid rgba(185,174,255,.18)}
+.pg-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 26%;z-index:-2}
+.pg-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,10,24,.94) 0%,rgba(12,10,24,.82) 46%,rgba(12,10,24,.18) 100%),linear-gradient(0deg,rgba(12,10,24,.55),transparent 45%)}
+.pg-in{padding:16px 16px 16px;max-width:66%;display:flex;flex-direction:column;align-items:flex-start;gap:4px;color:#fff}
+.pg-k{white-space:nowrap;font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:500;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#C9BFFF}
+.pg-n{white-space:nowrap;font-size:46px;line-height:1;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pg-n small{font-size:17px;font-weight:600;color:rgba(255,255,255,.7);margin-left:4px;letter-spacing:0}
+.pg-hero .pg-c{margin-top:6px;background:rgba(255,255,255,.12);color:#fff}
+.pg-hero .pg-c i{font-style:normal;font-weight:600;opacity:.7}
+.pg-hero .pg-c.good{background:rgba(76,201,160,.2);color:#6FE0B8}.pg-hero .pg-c.bad{background:rgba(242,149,123,.2);color:#FFAE95}
+.pg-ob{width:100%;margin-top:14px}
+.pg-obt{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:rgba(255,255,255,.75)}.pg-obt b{color:#fff}
+.pg-obb{height:6px;border-radius:9px;background:rgba(255,255,255,.16);overflow:hidden;margin-top:6px}
+.pg-obb i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#8E7CFF,#C9BFFF)}
+
+/* 2 · evolución */
+.pg-a .pm-top.pg-ev .sx-seg{margin-bottom:8px}
+
+/* 3 · composición */
+.pg-cts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pg-cts.n1{grid-template-columns:1fr}.pg-cts.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg-ct{display:flex;flex-direction:column;gap:1px;padding:10px 12px;border-radius:15px;background:color-mix(in srgb,var(--fg) 5%,transparent);border:1px solid color-mix(in srgb,var(--fg) 7%,transparent);min-width:0}
+.pg-ct span{font-size:12.5px;color:var(--muted)}
+.pg-ct b{font-size:24px;line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pg-ct b small{font-size:12px;font-weight:600;color:var(--muted)}
+.pg-ct em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--muted)}
+.pg-ct em.good{color:#1F9E6E}.pg-ct em.bad{color:#C0563F}
+:root[data-theme="dark"] .pg-ct em.good{color:#4CC9A0}:root[data-theme="dark"] .pg-ct em.bad{color:#F2957B}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pg-ct em.good{color:#4CC9A0}:root:not([data-theme="light"]) .pg-ct em.bad{color:#F2957B}}
+:root[data-theme="dark"] .pg-ct em.good{color:#4CC9A0}:root[data-theme="dark"] .pg-ct em.bad{color:#F2957B}
+
+/* 4 · últimos 30 días con el mismo título */
+.pg-a .pe-dh h3{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:500;font-size:17px;letter-spacing:.08em;color:var(--teal-ink)}
+
+/* Dieta y Fuerza con foto */
+.pg-a .pg-ph{position:relative;isolation:isolate;overflow:hidden;min-height:86px}
+.pg-a .pg-ph::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--pg-img) center/cover no-repeat;transform:scale(1.02)}
+.pg-a .pg-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--surface) 34%,color-mix(in srgb,var(--surface) 78%,transparent) 62%,color-mix(in srgb,var(--surface) 35%,transparent))}
+.pg-a .sx-evo.pg-ph{padding:16px!important}
+.pg-a .sx-evo.pg-ph b,.pg-a .lp-mch.pg-ph .lp-mct b{font-family:'Barlow Condensed',var(--f-display),sans-serif;font-weight:500;font-size:19px;letter-spacing:.06em;text-transform:uppercase}
+.pg-a .lp-mc{overflow:hidden}
+.pg-a .lp-wkb{margin-top:2px}
+.pg-a .pg-hero .pg-n{display:block!important}.pg-a .pg-hero .pg-n small{display:inline!important}
+/* la gráfica de peso con el color de Progreso */
+.pg-a .wp .wp-l,.pg-a .wp .wp-l.gap{stroke:var(--teal)}
+.pg-a .wp .wp-p,.pg-a .wp .wp-e{fill:var(--teal)}
+.pg-a .wp-lg .wl-p{background:var(--teal)}.pg-a .wp-lg .wl-g{border-top-color:var(--teal)}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

@@ -6420,8 +6420,10 @@ html body.at-on[data-ct]::before{display:block!important}
 /* 18 nov: sin barra de desplazamiento en toda la app (móvil, PWA, demo): que no parezca una web.
    Solo se queda en el Panel del entrenador en el ordenador (body[data-desk="1"]), donde ayuda con listas largas.
    Solo esconde la barra: el desplazamiento y el rebote siguen igual. */
-html:not(:has(body[data-desk="1"])),html:not(:has(body[data-desk="1"])) *{scrollbar-width:none!important}
-html:not(:has(body[data-desk="1"]))::-webkit-scrollbar,html:not(:has(body[data-desk="1"])) *::-webkit-scrollbar{display:none!important;width:0!important;height:0!important;background:transparent!important}
+/* 11 dic (velocidad): «html:not(:has(…)) *» obligaba a comprobar el :has en cada elemento en cada recálculo (la regla más cara
+   de toda la app, ~13 % del tiempo de estilos). Ahora el :has solo queda para <html>; el resto cuelga de body:not([data-desk="1"]) */
+html:not(:has(body[data-desk="1"])),body:not([data-desk="1"]),body:not([data-desk="1"]) *{scrollbar-width:none!important}
+html:not(:has(body[data-desk="1"]))::-webkit-scrollbar,body:not([data-desk="1"])::-webkit-scrollbar,body:not([data-desk="1"]) *::-webkit-scrollbar{display:none!important;width:0!important;height:0!important;background:transparent!important}
 
 /* 18 nov: que se note mucho la opción elegida frente a la no elegida (selectores de toda la app) */
 .nb-b[aria-pressed=false],.x-chip[aria-pressed=false],.tr-b[aria-pressed=false],.tr-w[aria-pressed=false],.xt-qb[aria-pressed=false],.ck-o .pill[aria-pressed=false]{background:transparent;border-color:color-mix(in srgb,var(--fg) 16%,transparent);color:color-mix(in srgb,var(--fg) 55%,transparent);font-weight:600;box-shadow:none}
@@ -9361,6 +9363,13 @@ body[data-ct=inicio] .hub::before{-webkit-mask:linear-gradient(180deg,transparen
 #app .chead .ch-row>:is(.rvc.later,.rvc.none,.ch-cal:not([aria-expanded="true"]),.ft-plan:not([aria-expanded="true"])){background:var(--surface);color:var(--fg)}
 #app .chead .ch-row>.ch-cal svg{width:18px;height:18px}
 @media (max-width:480px){#app .chead .ch-row>.ch-cal{width:36px;padding:0;justify-content:center}}
+/* 11 dic (velocidad): el brillo del logo de Inicio movía el fondo (background-position) sin parar y obligaba a recalcular
+   los estilos 60 veces por segundo aun con la pantalla quieta. Ahora la pasada (la misma, 1,56 s cada 6 s) la lanza limpio.js
+   solo mientras se ve Inicio; el resto del tiempo no hay nada animándose */
+.hub .lp-hd>.lp-lg::after{animation:none}
+.hub .lp-hd>.lp-lg.lp-shn::after{animation:lpLgS3 1.56s cubic-bezier(.45,0,.25,1)}
+@keyframes lpLgS3{0%{background-position:150% 0}100%{background-position:-50% 0}}
+@media (prefers-reduced-motion:reduce){.hub .lp-hd>.lp-lg.lp-shn::after{animation:none}}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */

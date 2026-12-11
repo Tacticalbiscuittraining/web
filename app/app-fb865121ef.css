@@ -8873,6 +8873,7 @@ body.at-lt .d4-tl>.mx:not(.open)>.mx-h::after{opacity:.2}
 .hub .xm-home .xm-q3b i{display:none}
 .hub .xm-home .xm-qs{grid-column:1/-1}
 .hub .nv-wb .nv-wbl,.hub .nv-wb .nv-wbn{display:none!important}
+.hub .nv-wb .nv-wbl.nv-wbl-a{display:flex!important}
 /* 2 · Progreso */
 .lp-ob{display:flex;align-items:center;gap:12px;margin:0 0 14px}
 .lp-obt{flex:1;min-width:0;font-size:14px;color:inherit;opacity:.85}

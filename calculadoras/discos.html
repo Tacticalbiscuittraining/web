@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Qué discos pongo? Calculadora de discos para la barra · Tactical Biscuit Training</title>
+<meta name="description" content="Calcula qué discos poner en cada lado de la barra para llegar a tu peso, con barra de 20, 15 o 10 kg, y un calentamiento sugerido.">
+<meta name="theme-color" content="#0B1211">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Qué discos pongo? Calculadora de discos para la barra · Tactical Biscuit Training">
+<meta property="og:description" content="Calcula qué discos poner en cada lado de la barra para llegar a tu peso, con barra de 20, 15 o 10 kg, y un calentamiento sugerido.">
+<meta property="og:image" content="https://tacticalbiscuit.com/img/logo.jpg">
+<meta property="og:url" content="https://tacticalbiscuit.com/calculadoras/discos.html">
+<link rel="canonical" href="https://tacticalbiscuit.com/calculadoras/discos.html">
+<link rel="alternate" hreflang="es" href="https://tacticalbiscuit.com/calculadoras/discos.html">
+<link rel="alternate" hreflang="en" href="https://tacticalbiscuit.com/en/calculators/plates.html">
+<link rel="alternate" hreflang="x-default" href="https://tacticalbiscuit.com/calculadoras/discos.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tacticalbiscuit.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculadoras gratis", "item": "https://tacticalbiscuit.com/calculadoras/"}, {"@type": "ListItem", "position": 3, "name": "¿Qué discos pongo?", "item": "https://tacticalbiscuit.com/calculadoras/discos.html"}]}</script>
+<link rel="icon" type="image/png" href="../app/icons/icon-192.png">
+<link rel="stylesheet" href="../css/site.css?v=2f0e2e68">
+<style>
+.calc { padding-block: 48px 80px; max-width: 880px; }
+.calc h1 { font-size: clamp(36px, 6vw, 58px); font-weight: 900; margin: 10px 0 14px; }
+.calc .lead { color: var(--muted); font-size: 17px; max-width: 62ch; }
+.calc h2 { font-size: 26px; font-weight: 800; margin: 44px 0 12px; }
+.calc p + p, .calc ul + p { margin-top: 12px; }
+.calc ul { padding-left: 20px; margin: 10px 0; } .calc li + li { margin-top: 6px; }
+.c-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; margin-top: 28px; display: grid; gap: 22px; }
+.c-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+.c-form label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+.c-form input, .c-form select { font: inherit; font-size: 17px; min-height: 48px; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); color: var(--fg); width: 100%; }
+.c-form input:focus-visible, .c-form select:focus-visible { outline: 3px solid var(--coral); outline-offset: 1px; }
+.c-form fieldset { grid-column: 1 / -1; border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 15px; }
+.c-form fieldset legend { font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+.c-form fieldset label { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; min-height: 40px; }
+.c-form fieldset input { width: 20px; min-height: 0; height: 20px; }
+#res { border-top: 1px solid var(--line); padding-top: 20px; display: grid; gap: 14px; min-height: 60px; }
+.c-empty { color: var(--muted); }
+.c-big { font-family: var(--font-display); font-size: 22px; text-transform: uppercase; }
+.c-big b { font-size: clamp(48px, 9vw, 72px); font-weight: 900; color: var(--teal-ink); font-variant-numeric: tabular-nums; }
+.c-note { color: var(--muted); font-size: 15px; } .c-warn { color: var(--coral); }
+.c-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.c-tiles p { background: var(--teal-soft); border-radius: 12px; padding: 12px; display: grid; gap: 2px; text-align: center; }
+.c-tiles small { font-size: 13px; color: var(--muted); } .c-tiles b { font-size: 24px; font-variant-numeric: tabular-nums; }
+.c-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.calc table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.calc caption { text-align: left; font-weight: 600; padding-bottom: 6px; }
+.calc td, .calc th { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+.calc td:last-child { text-align: right; }
+.c-ref td, .c-ref th { text-align: center; } .c-ref th:first-child, .c-ref td:first-child { text-align: left; }
+.c-scroll { overflow-x: auto; }
+.c-bar { display: flex; align-items: center; gap: 3px; min-height: 120px; }
+.c-sl { width: 70px; height: 12px; border-radius: 3px; background: linear-gradient(var(--line), var(--muted)); }
+.c-d { display: grid; place-items: center; width: 30px; border-radius: 5px; font-style: normal; font-size: 11px; font-weight: 600; writing-mode: vertical-rl; color: #fff; background: #555; }
+.c-d25 { background: #C8102E; } .c-d20 { background: #1F4FBF; } .c-d15 { background: #E0B000; color: #111; } .c-d10 { background: #2E8B57; }
+.c-d5 { background: #F2F2F2; color: #111; border: 1px solid var(--line); } .c-d2_5 { background: #C8102E; } .c-d1_25 { background: #A7A9AC; color: #111; }
+.c-cta { margin-top: 48px; background: var(--band); color: var(--band-fg); border-radius: var(--radius); padding: 26px; display: grid; gap: 12px; }
+.c-cta h2 { margin: 0; color: var(--band-fg); } .c-cta p { color: var(--band-muted); }
+.c-btn { justify-self: start; display: inline-flex; align-items: center; min-height: 48px; padding: 12px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; background: var(--coral); color: var(--on-accent); }
+.c-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 28px; padding: 0; list-style: none; }
+.calc .c-list, .calc .c-feat { padding: 0; }
+.c-list li + li { margin: 0; }
+.c-list a { display: grid; gap: 6px; height: 100%; padding: 20px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); text-decoration: none; transition: border-color .2s, transform .2s; }
+.c-list a:hover { border-color: var(--teal); transform: translateY(-2px); }
+.c-list b { font-family: var(--font-display); font-size: 24px; text-transform: uppercase; }
+.c-list span { color: var(--muted); font-size: 15px; }
+.c-feat { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; padding: 0; list-style: none; }
+.calc .c-feat li { margin: 0; display: grid; gap: 6px; padding: 20px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+.c-feat b { font-family: var(--font-display); font-size: 24px; text-transform: uppercase; } .c-feat span { color: var(--muted); font-size: 15px; }
+.c-more { margin-top: 36px; font-size: 15px; } .c-more a { color: var(--teal-ink); }
+.c-src { font-size: 14px; color: var(--muted); }
+.c-faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.c-faq summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+.c-faq details p { margin-top: 10px; color: var(--fg); max-width: 68ch; }
+.c-facts th { width: 34%; color: var(--muted); font-weight: 600; } .c-facts td:last-child { text-align: left; }
+@media (prefers-reduced-motion: reduce) { .c-list a { transition: none; } .c-list a:hover { transform: none; } }
+</style>
+<script>try{var h=document.documentElement,t=JSON.parse(sessionStorage.getItem('tbTr')||'null');if(t&&Date.now()-t.at<6000&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){if(t.k==='fade')h.classList.add('tbt-fade');else{h.classList.add('tbt-in','tbt-'+t.k);h.setAttribute('data-tbtl',t.l||'')}}addEventListener('pagereveal',function(e){if(e.viewTransition&&h.classList.contains('tbt-in'))e.viewTransition.skipTransition()})}catch(e){}</script>
+<script src="../js/trans.js?v=21245c9b" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Tactical Biscuit Training, inicio">
+      <img src="../img/logo-s.jpg" alt="" width="40" height="40">
+      <b>Tactical Biscuit<br>Training</b>
+    </a>
+    <a class="btn-client" href="../app/">Acceso clientes</a>
+    <nav class="lang" aria-label="Idioma"><a href="../calculadoras/discos.html" lang="es" aria-current="page">ES</a><a href="../en/calculators/plates.html" lang="en" hreflang="en">EN</a></nav>
+  </div>
+</header>
+<main class="wrap calc" data-calc="discos" data-lang="es">
+<p class="eyebrow"><a href="./">Calculadoras gratis</a></p><h1>¿Qué discos pongo?</h1><p class="lead">Escribe los kilos totales que quieres levantar y te dice qué discos van en cada lado de la barra, de mayor a menor, con un calentamiento para llegar a ellos.</p><div class="c-card"><div class="c-form"><label>Peso total (kg)<input id="w" type="number" inputmode="decimal" min="1" step="0.5" value="100"></label>
+<label>Barra<select id="bar"><option value="20" selected>20 kg (olímpica)</option><option value="15">15 kg (olímpica de mujer)</option><option value="10">10 kg (técnica)</option></select></label>
+<fieldset><legend>Discos que tienes</legend><label><input type="checkbox" name="pl" value="25" checked>25 kg</label><label><input type="checkbox" name="pl" value="20" checked>20 kg</label><label><input type="checkbox" name="pl" value="15" checked>15 kg</label><label><input type="checkbox" name="pl" value="10" checked>10 kg</label><label><input type="checkbox" name="pl" value="5" checked>5 kg</label><label><input type="checkbox" name="pl" value="2.5" checked>2,5 kg</label><label><input type="checkbox" name="pl" value="1.25" checked>1,25 kg</label></fieldset></div><div id="res" aria-live="polite"></div></div><p class="c-note" style="margin-top:12px">Se calcula en tu móvil: no se envía ni se guarda ningún dato.</p><h2>Cómo se calcula</h2><p>Se resta la barra, se divide entre dos y se colocan los discos más pesados primero. Si con tus discos no se llega justo, te dice cuántos kilos faltan.</p>
+<p>El calentamiento sugerido son series al 40 %, 60 % y 80 % del peso final con 10, 5 y 3 repeticiones. No cuentan como series de trabajo.</p><section class="c-cta"><h2>¿Lo ajustamos a ti?</h2><p>Una calculadora da un punto de partida. Un plan de entrenamiento y alimentación hecho para ti, con seguimiento semana a semana, lo ajusta con tus datos reales.</p><a class="c-btn" href="https://wa.me/34601565820?text=Hola%2C%20he%20usado%20las%20calculadoras%20de%20la%20web%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbeme por WhatsApp</a></section><h2>Más calculadoras</h2><ul class="c-list"><li><a href="../calculadoras/1rm.html"><b>1RM · fuerza máxima</b><span>Tu repetición máxima a partir de una serie con el peso y las reps que hiciste.</span></a></li><li><a href="../calculadoras/rir-rpe.html"><b>RIR ↔ RPE ↔ %</b><span>Pasa de repeticiones en reserva a RPE y al porcentaje de tu máximo.</span></a></li><li><a href="../calculadoras/calorias-macros.html"><b>Calorías y macros</b><span>Tus calorías de mantenimiento y un reparto de proteína, hidratos y grasa para tu objetivo.</span></a></li></ul>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Tactical Biscuit Training</span>
+    <nav aria-label="Enlaces del pie">
+      <a href="../app/">Acceso clientes</a>
+      <a href="../entrenadores.html">Acceso profesionales</a>
+      <a href="../calculadoras/">Calculadoras</a>
+      <a href="../que-es-team-biscuit.html">Qué es Team Biscuit</a>
+      <a href="../aviso-legal.html">Aviso legal</a>
+      <a href="../privacidad.html">Privacidad</a>
+      <a href="../cookies.html">Cookies</a>
+    </nav>
+  </div>
+</footer>
+<script src="../js/calc.js?v=5acc8c17" defer></script>
+</body>
+</html>

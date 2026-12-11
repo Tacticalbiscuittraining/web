@@ -10610,6 +10610,65 @@ html.calma :is(#fvBg .fv-l,.i2-bg) :is(.i2-a,.i2-b),html.calma body[data-ct=entr
 /* con la tarjeta de series nueva (sn-on) la etiqueta va encima de la fila */
 #main#main#main .exo:not(.done) .exo-r.todo.sn-on>.setrow2[data-epl]::before{display:block!important;content:attr(data-epl)!important;position:static!important;margin:8px 0 4px 16px!important;font:700 12px/1.2 var(--f-disp,'Barlow Condensed',sans-serif)!important;letter-spacing:.06em!important;text-transform:uppercase!important;color:var(--coral,#EE8A5C)!important;background:none!important;width:auto!important;height:auto!important;opacity:1!important;transform:none!important}
 
+/* 12 dic 2026 · propuestas del sector (src/sector.js) */
+/* S2 · Panel «Cómo llegan hoy» */
+.sc-h{margin:0 0 8px;font-size:13px}
+.sc-l{display:grid;gap:6px}
+.sc-r{display:flex;align-items:center;gap:8px;border-radius:14px;background:var(--surface-2,rgba(127,127,127,.08));border-left:4px solid var(--sck,#8a7a99);padding:4px 8px 4px 4px}
+.sc-r.sc-r{--sck:#E76F51}.sc-r.sc-a{--sck:#E9B949}.sc-r.sc-g{--sck:#3FB27F}.sc-r.sc-n{--sck:#8a7a99}
+.sc-m{flex:1;min-width:0;display:flex;align-items:center;gap:10px;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:6px 4px;cursor:pointer}
+.sc-t{flex:1;min-width:0;display:grid;gap:1px}
+.sc-t b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc-t small{font-size:12.5px;line-height:1.3;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.sc-t small.sc-d{white-space:normal}
+.sc-k{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--sck)}
+.sc-k i{width:10px;height:10px;border-radius:50%;background:var(--sck)}
+.sc-cb{flex:none;white-space:nowrap}
+.sc-cb.on{background:color-mix(in srgb,#E9B949 22%,transparent);border-color:#E9B949}
+.sc-ok,.sc-cm{flex:none;font-size:12.5px;color:var(--muted);padding:0 6px;white-space:nowrap}
+@media (max-width:560px){.sc-r{flex-wrap:wrap}.sc-m{flex-basis:100%}.sc-cb,.sc-ok,.sc-cm{margin:0 0 6px 50px}}
+
+/* S5 · «Cómo están tus músculos» en Mi entreno */
+.sc-mu{padding:14px 14px 12px;margin:0 0 12px}
+.sc-muh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.sc-muh b{font-size:16px}.sc-muh small{font-size:12px;color:var(--muted)}
+.sc-mub{display:grid;gap:8px;margin-top:6px}
+.sc-pair{margin:0;gap:18px}
+.sc-pair figure{width:min(112px,30vw)}
+.sc-mut{margin:2px 0 0;font-size:14px;line-height:1.45}
+.sc-fig{--sc1:color-mix(in srgb,#3FB27F 55%,transparent);--sc2:color-mix(in srgb,#E9B949 75%,transparent);--sc3:#E8913A}
+.sc-z{fill:var(--xm-mus);stroke:transparent}
+.sc-z.l1{fill:var(--sc1)}.sc-z.l2{fill:var(--sc2)}.sc-z.l3{fill:var(--sc3)}
+.sc-lg{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:0;font-size:11.5px;color:var(--muted)}
+.sc-lg span{display:inline-flex;align-items:center;gap:5px}
+.sc-lg i{width:10px;height:10px;border-radius:3px}
+.sc-lg i.l1{background:color-mix(in srgb,#3FB27F 55%,transparent)}.sc-lg i.l2{background:color-mix(in srgb,#E9B949 75%,transparent)}.sc-lg i.l3{background:#E8913A}
+.sc-gcs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.sc-gc{border:1px solid var(--line,rgba(127,127,127,.3));background:transparent;color:inherit;font:inherit;font-size:13px;font-weight:600;border-radius:999px;padding:6px 12px;min-height:34px;cursor:pointer}
+.sc-gc:active{transform:scale(.96)}
+.sc-nt{margin:8px 0 0;font-size:12px;color:var(--muted)}
+.da-w:has([data-skd]) .qr-box textarea{min-height:124px}
+
+/* S8 · nada en rojo para el cliente (MacroFactor, «neutral a la adherencia»): lo que no ha apuntado o va al revés de su objetivo
+   se ve en neutro; lo que sí hace, en verde como siempre. Solo dentro de la app del cliente (.portal): el panel de Robert no cambia. */
+.portal{--ld-ba:var(--muted);--ld-bab:color-mix(in srgb,var(--muted) 14%,transparent);--pm-ba:var(--muted);--fm-ba:var(--muted)}
+.portal .mk.miss{border:2px dashed color-mix(in srgb,var(--muted) 70%,transparent);color:transparent}
+.portal .cal-c.sel .mk.miss{border-color:rgba(255,255,255,.75)}
+.portal .cal-b.miss{border-left-color:color-mix(in srgb,var(--muted) 60%,transparent)}
+.portal .rn-row-st.no,.portal .d4-dh-s .no,.portal .dt.wt .df.up,.portal .cl-off,.portal .cc-d.bad,.portal .cc-v.bad,.portal .cc-legend .bad,.portal .md-r em.bad,
+.portal .pg-ct em.bad,.portal .sx-k3i em.bad,.portal .sm-sp small.dn{color:var(--muted)!important}
+.portal .pg-hero .pg-c.bad{background:rgba(255,255,255,.14);color:inherit}
+.portal .cl .cl-rp.off{stroke:var(--muted)}
+.portal .d4-tl.tdc>.mx.tdc-miss::after{display:none}
+.portal .d4-tl.tdc>.mx.tdc-miss .mx-t>span{color:var(--muted)}
+.portal .rn-pain.bad,.portal .rn-dl .bad dd,.portal .rn-chip.hr{color:#C77A2E}
+/* «Con calma» del «¿Cómo estás hoy?» en azul tranquilo, no en rojo */
+.portal .nv-r{--nvk:#6F9FD8}
+
+/* 12 dic (simulador): en Inicio del cliente la revisión de hoy no va en rojo (S8): verde azulado fijo */
+.portal .rv-cli.today .rv-n,.portal .rv-t.today .rv-n,.portal .rv-bar.today .rv-n{background:#2A9D8F!important}
+.portal .rv-cli .ck-in .btn.primary{background:#2A9D8F!important;border-color:#2A9D8F!important;color:#fff!important}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

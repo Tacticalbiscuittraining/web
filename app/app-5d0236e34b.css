@@ -10155,16 +10155,16 @@ body.sn-kpo #main,body.sn-kpad #main{padding-bottom:calc(var(--snk-h,340px) + 40
 #main .sn-mob i{width:4px;height:4px;border-radius:50%;background:#fff;opacity:.85}
 #main .exo-r.todo:not(.sn-on) .sn-mob{display:none}
 #main#main .exo.sn-ex:not(.sn-mo) .exo-r.todo.sn-on>.exo-opt{display:none!important}
-#main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{display:flex!important;flex-direction:column;align-items:flex-end;gap:8px;margin:0!important;position:absolute!important;z-index:6;right:0;top:50px;left:auto!important;bottom:auto!important;padding:10px!important;background:rgba(24,30,31,.97)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.5);transform-origin:top right}/* 9 dic (Robert): el «⋯» abre un menú flotante; antes «Por lados» entraba en la tarjeta y las series bajaban de golpe */
+#main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{display:flex!important;flex-direction:column;align-items:stretch;/* 11 dic: interruptores del mismo ancho, alineados */gap:8px;margin:0!important;position:absolute!important;z-index:6;right:0;top:50px;left:auto!important;bottom:auto!important;padding:10px!important;background:rgba(24,30,31,.97)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.5);transform-origin:top right}/* 9 dic (Robert): el «⋯» abre un menú flotante; antes «Por lados» entraba en la tarjeta y las series bajaban de golpe */
 #main .exo-r.todo.sn-on{position:relative}
 [data-theme="light"] #main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{background:rgba(255,255,255,.98)!important;border-color:rgba(0,0,0,.08)!important;box-shadow:0 12px 30px rgba(0,0,0,.18)}
 #main#main .exo-r.todo.sn-on>.exo-opt>.x-swb{display:none!important}
-#main#main .exo-r.todo.sn-on>.exo-opt>.bw-t{position:static!important;font-size:13.5px!important;height:auto!important;min-height:38px!important;padding:0 14px 0 6px!important;width:auto!important;margin:0!important}
+#main#main .exo-r.todo.sn-on>.exo-opt>.bw-t{position:static!important;font-size:13.5px!important;height:auto!important;min-height:38px!important;padding:0 14px 0 6px!important;width:auto!important;margin:0!important;justify-content:flex-start!important;text-align:left}
 #main#main .exo-r.todo.sn-on>.exo-opt>.bw-t::after{content:none!important}
 #main#main .exo-r.todo.sn-on>.todo-h{flex-direction:column!important;align-items:flex-start!important;padding-right:52px!important}
 /* 9 dic (Robert): «Nota y RIR real» siempre a la vista junto a «+ Añadir una serie» */
 /* 5 · «Terminar ejercicio» solo con todas las series marcadas */
-#main .exo.sn-ex:not(.sn-all):not(.editing) .fin-ex[data-act="send"]{display:none!important}
+/* 11 dic (Robert: «no tengo la opción de terminar el ejercicio»): «Terminar ejercicio» siempre a la vista; resaltado solo con todo marcado (finSync). Las series sin marcar no se envían. */
 /* 3 · nota de carga solo si cambia; tempo corto */
 #main .rx-why.sn-hide{display:none!important}
 #main .sn-tp{border:0;background:none;padding:0;margin:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
@@ -10451,7 +10451,7 @@ html.fv-on body[data-ct=entreno] #tbLso,html.fv-on body[data-ct=entreno] #tbLs{o
 #hfs.p-done .hf-tip,#hfs.p-done .i2-ctl{opacity:0;pointer-events:none;transition:opacity .3s ease}
 
 /* ---------- 5 · tempo guiado ---------- */
-#main .tg-go{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:8px 14px 8px 10px;border-radius:18px;border:1px solid rgba(44,196,184,.45);background:rgba(44,196,184,.1);color:inherit;font:600 15px/1 inherit;flex-basis:100%;width:max-content;max-width:100%;touch-action:manipulation}
+#main .tg-go{display:flex;align-items:center;gap:8px;margin:0 0 10px;position:static;align-self:flex-start;box-sizing:border-box;flex:none;padding:8px 14px 8px 10px;border-radius:18px;border:1px solid rgba(44,196,184,.45);background:rgba(44,196,184,.1);color:inherit;font:600 15px/1 inherit;flex-basis:100%;width:max-content;max-width:100%;touch-action:manipulation}
 #main .tg-go b{font:700 16px/1 var(--f-display,'Barlow Condensed',sans-serif);letter-spacing:.04em;color:#7FE0CF}
 #main .tg-go:active{transform:scale(.97)}
 #main .tg-dot{width:14px;height:14px;border-radius:50%;background:var(--teal,#2CC4B8);animation:tgDot 2.4s ease-in-out infinite}
@@ -10491,6 +10491,8 @@ html.fv-on body[data-ct=entreno] #tbLso,html.fv-on body[data-ct=entreno] #tbLs{o
 #tgo.fin .tg-st,#tgo.fin .tg-rp,#tgo.fin .tg-seq,#tgo.fin .tg-how,#tgo.fin .tg-ctl{display:none}
 html.hfs-on #rtBar,html.tg-on #rtBar{opacity:0!important;pointer-events:none!important}
 html.hfs-on #rt{visibility:hidden!important;pointer-events:none!important}
+/* 11 dic: salto de peso del material dentro del aviso serie a serie (src/saltos.js) */
+.x-adj .x-inc{display:block;margin-top:4px;padding:0;border:0;background:none;color:var(--teal);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));

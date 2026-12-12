@@ -10712,6 +10712,63 @@ html.calma :is(#fvBg .fv-l,.i2-bg) :is(.i2-a,.i2-b),html.calma body[data-ct=entr
 .portal .rv-cli.today .rv-n,.portal .rv-t.today .rv-n,.portal .rv-bar.today .rv-n{background:#2A9D8F!important}
 .portal .rv-cli .ck-in .btn.primary{background:#2A9D8F!important;border-color:#2A9D8F!important;color:#fff!important}
 
+/* 12 dic · fase 4 (I, PG, M, PF): ver src/fase4.js */
+/* I1 · Inicio: lo hecho hoy, plegado en una línea y abajo */
+.f4-hecho{display:flex;flex-direction:column;gap:8px}
+.f4-dn{border-radius:18px;background:rgba(14,12,16,.82);border:1px solid rgba(255,255,255,.1);color:#fff;overflow:hidden}
+.f4-dl{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:8px 14px;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.f4-ok{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#1fae94;color:#fff;font-size:13px;font-weight:800}
+.f4-dt{flex:1;min-width:0;display:flex;align-items:baseline;gap:8px}
+.f4-dt b{font-size:15px;font-weight:700;white-space:nowrap}
+.f4-dt small{font-size:13.5px;color:rgba(255,255,255,.72);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.f4-cv{flex:none;color:rgba(255,255,255,.6);font-size:20px;line-height:1;transition:transform .2s ease}
+.f4-dn.on .f4-cv{transform:rotate(90deg)}
+.f4-db{display:none;padding:0 6px 6px}
+.f4-dn.on .f4-db{display:block}
+.f4-db>*{margin:0!important}
+/* PG2 · récords con historia */
+.f4-rec{margin:14px 0 2px;padding:12px 12px 6px;border-radius:14px;background:color-mix(in srgb,#d4af37 10%,transparent);border:1px solid color-mix(in srgb,#d4af37 35%,transparent)}
+.f4-rec h4{margin:0 0 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#a07d12}
+.f4-rec ol{list-style:none;margin:0;padding:0}
+.f4-rec li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid color-mix(in srgb,#d4af37 22%,transparent)}
+.f4-rec li:first-child{border-top:0}
+.f4-rd{flex:none;width:74px;font-size:13px;font-weight:600}
+.f4-rd small,.f4-rs small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.f4-rs{flex:1;min-width:0;font-size:14.5px}
+.f4-rp{flex:none;font-weight:800;font-size:14px;color:#a07d12}
+.f4-rm{margin:6px 0;font-size:12.5px;color:var(--muted)}
+/* M1 · «Qué cambia y por qué» */
+.f4-pw{margin:8px -2px 4px;padding:10px 12px;border-radius:12px;background:var(--surface,#fff);color:var(--fg,#1d1d1d);border:1px solid var(--line,#e5e5e5);min-width:min(260px,60vw)}
+.f4-pwh,.f4-pw>b{display:block;font-weight:800;font-size:13.5px;margin-bottom:4px}
+.f4-pw ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.4}
+.f4-pw li+li{margin-top:2px}
+.f4-pw .linkbtn{margin-top:6px;font-size:13.5px}
+.f4-pwp{margin:12px 0 0}
+#f4PwT{width:100%;font-size:15px;line-height:1.4}
+.mt-box .f4-tell{width:100%;margin:12px 0 6px}
+/* M2 · Escuchar */
+.f4-say{display:inline-flex;align-items:center;gap:6px;margin:6px 0 2px;padding:5px 11px 5px 9px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;font:inherit;font-size:13px;font-weight:700;opacity:.85;cursor:pointer}
+.f4-say svg{width:16px;height:16px}
+.f4-say[aria-pressed="true"]{opacity:1;background:color-mix(in srgb,currentColor 14%,transparent)}
+/* PF1 · letra más grande / más contraste */
+.f4-tgs{margin-top:8px}
+/* solo el contenido que se desplaza: la cabecera, la barra de abajo, el cuadro de escribir y las hojas no (con zoom, lo fijo se salía o quedaba tapado) */
+html.f4-big #main>.hub,html.f4-big .portal>.p-body>:not(.chat-card),html.f4-big .chat-card #chBody{zoom:1.12}
+html.f4-hc :is(small,.muted,em,.x-sub,.pf-ht small,.pg-n small){opacity:1!important;color:inherit!important}
+html.f4-hc :is(p,li,small,span,b,strong,h2,h3,h4,label){text-shadow:none!important}
+html.f4-hc body{font-weight:500}
+html.f4-hc :is(.btn,.x-chip,.pill,button.pf-tg){border-width:2px!important;border-style:solid!important;border-color:currentColor!important}
+/* PF2 */
+.f4-json b{font-weight:500}
+/* PF3 · semana difícil */
+.f4-hard{border-color:#7aa7d8;background:color-mix(in srgb,#7aa7d8 14%,transparent)}
+.f4-hw{margin:6px 0 10px}
+.f4-hard{flex-wrap:nowrap}
+.f4-hard>span{flex:1;min-width:0}
+.f4-hard .btn{flex:none}
+/* simulador 12 dic: «✓ Esta semana» se leía mal (blanco sobre el gris de Perfil) */
+.f4-hw .x-chip[aria-pressed=true]{background:#0f766e;border-color:#0f766e;color:#fff}
+
 /* generado por tools/pro_chat_css.py: chat con el color del profesional (no editar a mano) */
 html.tb-pro .chat.c4-a{--surface:#131416;--surface-2:#0c0d0e;--fg:#eceef0;--muted:#9aa0a6;--line:#2a2c30;--teal:color-mix(in oklab,var(--pro-c,#0e8a8a) 70%,#fff);--teal-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--teal-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-soft:color-mix(in oklab,var(--pro-c,#0e8a8a) 14%,transparent);--coral-ink:color-mix(in oklab,var(--pro-c,#0e8a8a) 50%,#fff);--c4g:linear-gradient(135deg,color-mix(in oklab,var(--pro-c,#0e8a8a) 35%,#fff),color-mix(in oklab,var(--pro-c,#0e8a8a) 60%,#fff));
   color:var(--fg);background:#0c0d0e;color-scheme:dark;border-color:#2a2c30}

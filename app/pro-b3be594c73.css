@@ -8127,6 +8127,9 @@ a.hx-pl{text-decoration:none;color:inherit}
 .rpg-ks button.cx-k::after{content:'Ver ›';font-size:11.5px;color:var(--teal-ink,var(--teal));margin-top:2px}
 #rpgL{scroll-margin-top:90px}
 .rpg-fil{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--teal-soft);font-size:14px}
+/* 12 dic (simulador G06): en el iPhone la «Fecha del pago» (y las demás fechas del registro) se salía por la derecha; la ventana va fuera de #app */
+.in[data-rpgf][type=date]{-webkit-appearance:none;appearance:none;min-width:0;max-width:100%;box-sizing:border-box;display:block;width:100%;text-align:left}
+.in[data-rpgf][type=date]::-webkit-date-and-time-value{text-align:left}
 
 /* 7 dic 2026 · contabilidad: gastos, beneficio y trimestres (src/contab.js) */
 .ctb-ks{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
@@ -10164,6 +10167,7 @@ body.sn-kpo #main,body.sn-kpad #main{padding-bottom:calc(var(--snk-h,340px) + 40
 #main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{display:flex!important;flex-direction:column;align-items:stretch;/* 11 dic: interruptores del mismo ancho, alineados */gap:8px;margin:0!important;position:absolute!important;z-index:6;right:0;top:50px;left:auto!important;bottom:auto!important;padding:10px!important;background:rgba(24,30,31,.97)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.5);transform-origin:top right}/* 9 dic (Robert): el «⋯» abre un menú flotante; antes «Por lados» entraba en la tarjeta y las series bajaban de golpe */
 #main .exo-r.todo.sn-on{position:relative}
 [data-theme="light"] #main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt{background:rgba(255,255,255,.98)!important;border-color:rgba(0,0,0,.08)!important;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+[data-theme="light"] #main#main .exo.sn-mo .exo-r.todo.sn-on>.exo-opt>*{color:#1c2324!important}/* 12 dic (simulador F06): el texto heredaba el claro de Entreno y quedaba blanco sobre blanco */
 #main#main .exo-r.todo.sn-on>.exo-opt>.x-swb{display:none!important}
 #main#main .exo-r.todo.sn-on>.exo-opt>.bw-t{position:static!important;font-size:13.5px!important;height:auto!important;min-height:38px!important;padding:0 14px 0 6px!important;width:auto!important;margin:0!important;justify-content:flex-start!important;text-align:left}
 #main#main .exo-r.todo.sn-on>.exo-opt>.bw-t::after{content:none!important}

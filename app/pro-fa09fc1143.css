@@ -10373,6 +10373,49 @@ body[data-ct=seguimiento] .p-top::before{background:repeating-linear-gradient(90
 [data-theme=light] .cu-ban .cu-i{background:#2A9D8F;color:#fff}
 [data-theme=light] .rn-row-st.cu-st{color:#2A9D8F}
 
+/* 12 dic 2026 · Panel y adherencia (src/adherencia.js) */
+/* P1 · tiempo de respuesta */
+.ad-big{margin:0 0 2px;font-size:15px;line-height:1.4}
+.ad-big b{font-size:20px;font-variant-numeric:tabular-nums}
+.ad-up{color:#3FB27F;font-size:13px;white-space:nowrap}.ad-dn{color:#E8913A;font-size:13px;white-space:nowrap}.ad-eq{color:var(--muted);font-size:13px;white-space:nowrap}
+.ad-sm{margin:0 0 8px;font-size:12.5px;line-height:1.4}
+.ad-st{margin:10px 0 6px;font-size:13px;font-weight:700}
+.ad-wl{display:grid;gap:6px}
+.ad-w{display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:14px;background:var(--surface-2,rgba(127,127,127,.08));color:inherit;font:inherit;text-align:left;padding:6px 10px 6px 6px;cursor:pointer;border-left:4px solid transparent}
+.ad-w.late{border-left-color:#E8913A}
+.ad-wt{flex:1;min-width:0;display:grid;gap:1px}
+.ad-wt b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-wt small{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-wh{flex:none;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ad-w.late .ad-wh{color:#E8913A;font-weight:700}
+/* P2 · clientes en riesgo */
+.ad-l{display:grid;gap:8px}
+.ad-r{border-radius:14px;background:var(--surface-2,rgba(127,127,127,.08));border-left:4px solid var(--adk,#E9B949);padding:4px 8px 8px 4px}
+.ad-r.ad-hot{--adk:#E76F51}.ad-r.ad-warn{--adk:#E9B949}
+.ad-m{display:flex;align-items:flex-start;gap:10px;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:6px 4px;cursor:pointer}
+.ad-t{flex:1;min-width:0;display:grid;gap:5px}
+.ad-t>b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-chs{display:flex;flex-wrap:wrap;gap:4px}
+.ad-ch{font-size:12px;line-height:1.3;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--adk) 16%,transparent);color:var(--text,inherit)}
+.ad-ch.ad-arr,.ad-ch.ad-goal{margin-left:0;font-size:12px;font-weight:400;line-height:1.3;padding:2px 8px;background:transparent;border:1px solid color-mix(in srgb,var(--muted) 45%,transparent);color:var(--muted)}
+.ad-lv{flex:none;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--adk);padding-top:2px}
+.ad-lv i{width:10px;height:10px;border-radius:50%;background:var(--adk)}
+.ad-a{display:flex;flex-wrap:wrap;gap:6px;padding-left:50px}
+/* P3 · marca «Arranque» en Clientes */
+.ad-arr{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.6;white-space:nowrap;color:#2E9E6A;background:color-mix(in srgb,#3FB27F 16%,transparent);vertical-align:middle}
+/* A4 · objetivo de pasos */
+.ad-stp.gx-card{display:grid;gap:8px}
+.ad-sth{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.ad-sth>b{font-size:15px}.ad-sth span{font-size:13px;color:var(--muted)}.ad-sth span b{font-size:18px;color:var(--text,inherit);font-variant-numeric:tabular-nums}
+.ad-sb{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:6px;height:84px;align-items:end;padding-bottom:16px}
+.ad-sb em{position:absolute;left:0;right:0;bottom:calc(16px + (100% - 16px) * var(--g) / 100%);border-top:2px dashed color-mix(in srgb,#4fc6b4 70%,transparent);pointer-events:none}
+.ad-sd{position:relative;height:100%;display:flex;align-items:flex-end;justify-content:center}
+.ad-sd i{display:block;width:100%;max-width:26px;border-radius:6px 6px 3px 3px;background:color-mix(in srgb,#4fc6b4 35%,transparent)}
+.ad-sd.ok i{background:#4fc6b4}
+.ad-sd small{position:absolute;bottom:-16px;font-size:11px;color:var(--muted)}
+.ad-sd.ad-hoy small{color:var(--text,inherit);font-weight:700}
+.ad-stx{margin:0;font-size:13px;line-height:1.4}
+
 /* 11 dic 2026: tarjeta «Velocidad de la app» (solo entrenador principal, src/medir.js) */
 .pv-t{display:grid;gap:6px}
 .pv-r{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(64px,.7fr));gap:8px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}

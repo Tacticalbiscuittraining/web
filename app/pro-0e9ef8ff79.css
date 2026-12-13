@@ -9395,6 +9395,11 @@ body[data-ct=inicio] .hub::before{-webkit-mask:linear-gradient(180deg,transparen
 /* 12 dic (ronda 6): a 375 px «Necesitan tu atención» se cortaba por 2 px («ATENCI…») */
 @media (max-width:400px){.lp-dash #ds-att summary{gap:7px}}
 
+/* 13 dic: «N clientes te necesitan» se puede tocar */
+.dh-day.dh-go{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s ease,opacity .12s ease}
+.dh-day.dh-go:active{transform:scale(.98);opacity:.8}
+.dh-day.dh-go .dh-big::after{content:' ›';opacity:.7}
+
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */
 html.rw-sala,html.rw-sala body,html.rw-sala .shell,html.rw-sala .app,html.rw-sala .main{background:#07060b!important}

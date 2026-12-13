@@ -22583,7 +22583,7 @@ window.addEventListener('pagehide',()=>{if(RB.role)saveNow()});
 window.addEventListener('beforeunload',e=>{if(!RB.role)return;const dirty=RB.saving||state.clients.some(c=>RB.base[c.id]&&diff(c,RB.base[c.id].s).n);if(dirty){saveNow();e.preventDefault();e.returnValue=''}});
 
 /* ---------- versión nueva disponible ---------- */
-const APP_VER='20261212184032';let verTop=APP_VER,verT=0,verNew=false,verTouch=false,verLast=0,verOpen=Date.now(),verGo=false;
+const APP_VER='20261213093810';let verTop=APP_VER,verT=0,verNew=false,verTouch=false,verLast=0,verOpen=Date.now(),verGo=false;
 /* versión nueva (7 nov): el cliente no ve ningún aviso y no tiene que abrir la app dos veces.
    Se mira version.json nada más abrir (y al volver a la app) y, si hay versión nueva, se pone sola:
    - al momento, si acaba de abrir (sin tocar nada, o en los primeros 10 s y con 1,5 s sin tocar);
@@ -43967,6 +43967,37 @@ if(typeof xTools==='function'){const T0=xTools;xTools=function(c){let h=T0.apply
 if(window.__tbF4)window.__f4={cur:()=>cur(),st:()=>state,render:()=>renderAll(),today:()=>xToday(),wp:(c,wo)=>weekPlan(c,wo),sg:(c,e,w)=>suggest(c,e,w),mt:c=>mtAsk(c),pd:c=>progData(c),dirty:()=>markDirty()};
 /* 12 dic: al salir del chat (otra pestaña o pantalla) también se calla */
 document.addEventListener('click',()=>{if(!F4_SAY)return;setTimeout(()=>{if(F4_SAY&&!document.querySelector('.f4-say[data-f4say="'+CSS.escape(F4_SAY)+'"]')){try{speechSynthesis.cancel()}catch(_){}F4_SAY=''}},0)});
+
+/* 13 dic 2026 (Robert, Ana): cliente «solo dieta». Con c.soloDieta=true su app no enseña nada de entrenamiento:
+   ni la pestaña Entreno de la isla, ni el calendario, ni las tarjetas o la foto de Entreno/Carrera en Inicio, ni avisos de «hoy toca».
+   No se borra nada: su rutina, su plan de carrera/pasos y todo su historial siguen en la ficha. Se quita la marca y vuelve como estaba.
+   Se enciende en la ficha › Datos y archivos (debajo de Estado). Solo afecta a la app del cliente y a «Ver como cliente». */
+const soloD=c=>!!(c&&c.soloDieta);
+const SD_TABS=['entreno','carrera'];
+const SD_SEL='[data-act="ctab"][data-t="entreno"],[data-act="ctab"][data-t="carrera"],[data-act="calTop"],.pe-run';
+/* isla: sin Entreno */
+{const D=clientDock;clientDock=function(c,tabs){return D.call(this,c,soloD(c)?(tabs||[]).filter(x=>SD_TABS.indexOf(x[0])<0):tabs)}}
+/* vista del cliente: si estaba en Entreno/Carrera vuelve a Inicio, y fuera todo botón que lleve allí */
+{const V=clientView;clientView=function(c){
+  if(!soloD(c))return V.apply(this,arguments);
+  if(SD_TABS.indexOf(state.ctab)>=0||state.cal){state.ctab='inicio';state.cal=false}
+  const h=V.apply(this,arguments);
+  try{const t=document.createElement('template');t.innerHTML=h;t.content.querySelectorAll(SD_SEL).forEach(el=>el.remove());return t.innerHTML}catch(e){console.warn(e);return h}}}
+/* Inicio: sin «tu semana de entreno» ni la foto del entreno de hoy */
+if(typeof evWplHome==='function'){const W=evWplHome;evWplHome=function(c){return soloD(c)?'':W.apply(this,arguments)}}
+if(typeof nvToday==='function'){const N=nvToday;nvToday=function(c){return soloD(c)?null:N.apply(this,arguments)}}
+/* aviso al móvil a la hora de entrenar (worker/entrena.js lee c.a1): sin días */
+if(typeof adA1==='function'){const A=adA1;adA1=function(c){return soloD(c)?null:A.apply(this,arguments)}}
+/* por si queda algún enlace (aviso antiguo, atajo): no abre Entreno */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest(SD_SEL);if(!b||state.mode!=='client')return;const c=typeof cur==='function'?cur():null;if(!soloD(c))return;
+  e.preventDefault();e.stopImmediatePropagation()},true);
+/* ficha › Datos y archivos: interruptor para el entrenador */
+function sdCard(c){return '<div class="cell sd-c"><span class="lbl show">App del cliente</span>'+
+  '<label class="st-acc"><input type="checkbox" data-solo-dieta'+(soloD(c)?' checked':'')+'> Solo dieta: ocultar Entreno en su app</label>'+
+  '<p class="muted small">'+(soloD(c)?'No ve la pestaña Entreno, ni el calendario, ni avisos de entreno. Su rutina, su plan de pasos o carrera y su historial se conservan: quita la marca y vuelve todo.':'Ve su dieta y su entreno como siempre.')+'</p></div>'}
+{const V=datosPanel;datosPanel=function(c){const h=V.apply(this,arguments);return h.indexOf('<div class="cell st-c">')>=0?h.replace('<div class="cell st-c">',sdCard(c)+'<div class="cell st-c">'):h+sdCard(c)}}
+document.addEventListener('change',e=>{const t=e.target;if(!t.matches||!t.matches('[data-solo-dieta]')||RB.role!=='coach'||state.mode==='client')return;const c=cur();if(!c)return;
+  if(t.checked)c.soloDieta=true;else delete c.soloDieta;renderMain();markDirty();toast(t.checked?c.name+': solo dieta · sin Entreno en su app':c.name+': vuelve a ver su entreno')});
 
 boot();
 })();

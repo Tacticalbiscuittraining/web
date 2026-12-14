@@ -3506,7 +3506,11 @@
 "fib": 0.1,
 "src": "BEDCA: Arroz con leche (id 2479)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+125,
+"envase"
+]
 },
 {
 "n": "Azúcar",
@@ -3627,7 +3631,11 @@
 "fib": 2.5,
 "src": "BEDCA: Croquetas de pollo (id 2268)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+30,
+"croqueta"
+]
 },
 {
 "n": "Cruasán",
@@ -3660,7 +3668,11 @@
 "fib": 5.4,
 "src": "BEDCA: Empanadilla (id 2619)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+45,
+"empanadilla"
+]
 },
 {
 "n": "Ensaladilla rusa",
@@ -3682,7 +3694,11 @@
 "fib": 7.8,
 "src": "BEDCA: Fabada (id 2616)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+300,
+"plato"
+]
 },
 {
 "n": "Flan de huevo",
@@ -3748,7 +3764,11 @@
 "fib": 0.8,
 "src": "BEDCA: Lasaña (id 2604)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+300,
+"ración"
+]
 },
 {
 "n": "Magdalena",
@@ -3814,7 +3834,11 @@
 "fib": 0.5,
 "src": "BEDCA: Paella (id 2597)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+300,
+"plato"
+]
 },
 {
 "n": "Patatas chips",
@@ -3836,7 +3860,15 @@
 "fib": 1.7,
 "src": "BEDCA: Pizza, precocinada (id 2589)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+400,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Salsa barbacoa",
@@ -9680,7 +9712,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000641465)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+53,
+"helado"
+]
 },
 {
 "n": "Helado sándwich sabor nata Hacendado sin azúcares añadidos",
@@ -9921,7 +9957,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636232)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza Americana Hacendado ultracongelada",
@@ -9932,7 +9976,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636430)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+540,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza Kebab con pollo asado Hacendado ultracongelada",
@@ -9943,7 +9995,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001047534)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza Pepperoni barbacoa Hacendado ultracongelada",
@@ -9954,7 +10014,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000226488)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+540,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza Truffata con queso, champiñones y trufa Hacendado ultracongelada",
@@ -9965,7 +10033,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001035340)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza atún Hacendado ultracongelada",
@@ -9976,7 +10052,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635013)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+390,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza masa fina 4 quesos Hacendado ultracongelada",
@@ -9987,7 +10071,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000633408)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+390,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza masa fina Barbacoa Hacendado ultracongelada",
@@ -9998,7 +10090,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000226495)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+390,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza masa fina jamón Hacendado ultracongelada",
@@ -10009,7 +10109,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000633392)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+400,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizzas tomate y queso Hacendado ultracongeladas",
@@ -10020,7 +10128,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635976)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+285,
+"pizza"
+],
+"pz": [
+4,
+"porción"
+]
 },
 {
 "n": "Albóndigas de bacalao Camós congeladas",
@@ -10075,7 +10191,11 @@
 "fib": 2.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001052118)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+16.75,
+"bocadito"
+]
 },
 {
 "n": "Croquetas caprichos de camembert Hacendado ultracongelados",
@@ -10086,7 +10206,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001047473)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+30,
+"croqueta"
+]
 },
 {
 "n": "Croquetas caprichos de jamón Hacendado ultracongeladas",
@@ -10097,7 +10221,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000231277)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+30,
+"croqueta"
+]
 },
 {
 "n": "Croquetas de jamón Hacendado ultracongeladas",
@@ -10207,7 +10335,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631404)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+85,
+"filete"
+]
 },
 {
 "n": "Muslitos de surimi Hacendado ultracongelados",
@@ -10262,7 +10394,11 @@
 "fib": 1.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001024382)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+87.5,
+"san jacobo"
+]
 },
 {
 "n": "Tequeños de queso Hacendado ultracongelados",
@@ -10343,7 +10479,16 @@
 "fib": 16,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000060631)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+830,
+"tarta"
+],
+"pz": [
+10,
+"porción",
+1
+]
 },
 {
 "n": "Tarta Ferrer bombón crujiente Hacendado congelada",
@@ -10354,7 +10499,16 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000876096)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+800,
+"tarta"
+],
+"pz": [
+10,
+"porción",
+1
+]
 },
 {
 "n": "Tarta San Marcos Hacendado congelada",
@@ -10420,7 +10574,16 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000086921)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+880,
+"tarta"
+],
+"pz": [
+10,
+"porción",
+1
+]
 },
 {
 "n": "Tarta tres leches con dulce de leche Hacendado congelada",
@@ -10541,7 +10704,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001054686)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+500,
+"empanada"
+],
+"pz": [
+8,
+"porción",
+1
+]
 },
 {
 "n": "Almendras rellenas de turrón Hacendado",
@@ -11340,7 +11512,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000600912)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+1300,
+"tortilla"
+],
+"pz": [
+12,
+"porción",
+1
+]
 },
 {
 "n": "Tortilla de patata con cebolla Listo para Comer",
@@ -11351,7 +11532,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000600899)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+1300,
+"tortilla"
+],
+"pz": [
+12,
+"porción",
+1
+]
 },
 {
 "n": "Ñoquis pesto rojo Listo para Comer",
@@ -11362,7 +11552,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000178299)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+400,
+"envase"
+]
 },
 {
 "n": "Focaccia con tomates cherry Hacendado",
@@ -11417,7 +11611,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635808)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza 4 quesos familiar Hacendado",
@@ -11428,7 +11630,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636287)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+580,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza Formaggi Hacendado 4 quesos",
@@ -11443,6 +11653,10 @@
 "ud": [
 400,
 "pizza"
+],
+"pz": [
+6,
+"porción"
 ]
 },
 {
@@ -11454,7 +11668,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001036613)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza Prosciutto Hacendado jamón y queso",
@@ -11469,6 +11691,10 @@
 "ud": [
 400,
 "pizza"
+],
+"pz": [
+6,
+"porción"
 ]
 },
 {
@@ -11480,7 +11706,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001058691)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza atún y bacón Hacendado",
@@ -11491,7 +11725,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635822)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+415,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza barbacoa Hacendado",
@@ -11502,7 +11744,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636133)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+415,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza barbacoa familiar Hacendado",
@@ -11513,7 +11763,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636294)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza carbonara Hacendado",
@@ -11524,7 +11782,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636539)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+430,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza carbonara familiar Hacendado",
@@ -11535,7 +11801,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636324)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza carnívora Hacendado",
@@ -11546,7 +11820,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001030796)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza jamón y queso Hacendado",
@@ -11557,7 +11839,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635815)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+415,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza jamón y queso familiar Hacendado",
@@ -11568,7 +11858,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636270)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"pizza"
+],
+"pz": [
+8,
+"porción"
+]
 },
 {
 "n": "Pizza jamón y queso sin gluten y sin lactosa Hacendado",
@@ -11579,7 +11877,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635143)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+420,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza pepperoni Hacendado",
@@ -11590,7 +11896,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635563)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+410,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza pollo Hacendado",
@@ -11601,7 +11915,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635297)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+430,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza pollo y bacón Hacendado",
@@ -11612,7 +11934,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000636454)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+420,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza romana Hacendado con champiñones salteados",
@@ -11623,7 +11953,15 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000635037)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+430,
+"pizza"
+],
+"pz": [
+6,
+"porción"
+]
 },
 {
 "n": "Pizza serrana Hacendado",
@@ -11638,6 +11976,10 @@
 "ud": [
 400,
 "pizza"
+],
+"pz": [
+6,
+"porción"
 ]
 },
 {
@@ -11686,7 +12028,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000047977)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+275,
+"envase"
+]
 },
 {
 "n": "Alubias a la jardinera Hacendado",
@@ -11943,7 +12289,16 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000044884)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+700,
+"bandeja"
+],
+"pz": [
+2,
+"ración",
+1
+]
 },
 {
 "n": "Lasaña de espinacas y requesón Hacendado",
@@ -12096,7 +12451,11 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000044983)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+280,
+"envase"
+]
 },
 {
 "n": "Roti de pollo relleno de jamón y queso Hacendado",
@@ -12159,7 +12518,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807717)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"tortilla"
+],
+"pz": [
+6,
+"porción",
+1
+]
 },
 {
 "n": "Tortilla de patata con chorizo Hacendado",
@@ -12170,7 +12538,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807731)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"tortilla"
+],
+"pz": [
+6,
+"porción",
+1
+]
 },
 {
 "n": "Tortilla de patata y cebolla Hacendado",
@@ -12181,7 +12558,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000808950)",
 "sw": false,
-"al": []
+"al": [],
+"ud": [
+600,
+"tortilla"
+],
+"pz": [
+6,
+"porción",
+1
+]
 },
 {
 "n": "Ensalada de pasta al estilo Italiana Hacendado",

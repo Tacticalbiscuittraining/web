@@ -14860,6 +14860,20 @@ html[data-tbl] .p-dock .pd-ic svg{filter:drop-shadow(0 1px 0 #fff) drop-shadow(0
 .rn-row.rn-row-pend{border-left-color:var(--line)}
 /* 4 dic: en ordenador, con solo 2 tarjetas en «¿Por dónde empezamos hoy?» quedaba un hueco vacío a la derecha: ahora ocupan media fila cada una */
 @media (min-width:1001px){.hub-grid>.hc:first-child:nth-last-child(2),.hub-grid>.hc:first-child:nth-last-child(2)+.hc{grid-column:span 3}}
+/* 14 dic: calentamiento en pasos (wuHtml en helpers2.js) */
+.wu{--wu:#E76F51;padding:2px 16px 16px;display:grid;gap:14px}
+.wu-s{position:relative}
+.wu-m .wu-s{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:12px}
+.wu-m .wu-s:not(:last-child)::after{content:'';position:absolute;left:12.5px;top:32px;bottom:-10px;width:1px;background:linear-gradient(var(--wu),transparent);opacity:.45}
+.wu-n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;line-height:1;color:var(--wu);background:color-mix(in srgb,var(--wu) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--wu) 45%,transparent)}
+.wu-b{min-width:0;padding-top:3px}
+.wu-t{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:1px 0 6px}
+.wu-i{margin:0;font-size:15px;line-height:1.4}
+.wu-i+.wu-i{margin-top:9px}
+.wu-d{display:inline-block;margin-right:7px;padding:1px 8px;border-radius:999px;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--wu);background:color-mix(in srgb,var(--wu) 15%,transparent);vertical-align:1px}
+.wu-i small{display:block;margin-top:3px;font-size:13px;line-height:1.4;color:var(--muted)}
+.pl-fold .wu{padding:8px 0 4px}
+.tfold.note .wu{--wu:#2A9D8F}
 .rp{--rp-fg:#1d2b30;--rp-mu:#6B7C85;--rp-ln:#E3E9EA;--rp-ac:#2A9D8F;--rp-nv:#264653;--rp-up:#1B7F47;--rp-dn:#C2410C;color:var(--rp-fg);font:400 11.5px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .rp *{box-sizing:border-box}
 .rp-pg{position:relative;width:210mm;min-height:297mm;padding:15mm 15mm 20mm;background:#fff;margin:0 auto 16px;box-shadow:0 2px 14px rgba(0,0,0,.12);overflow:hidden}

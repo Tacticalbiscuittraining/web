@@ -15082,6 +15082,11 @@ html[data-tbl] .p-dock .pd-ic svg{filter:drop-shadow(0 1px 0 #fff) drop-shadow(0
 .sm-rp b{display:block}
 .sm-rp small{color:var(--muted);font-size:12.5px}
 @media (max-width:560px){.sm-rp{flex-wrap:wrap}.sm-rp .btn{width:100%}}
+/* 14 dic: sensaciones del cliente al terminar la sesión */
+.rp-sens{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.rp-sens li{display:grid;grid-template-columns:80px 1fr;gap:10px;align-items:baseline;font-size:10px;line-height:1.4}
+.rp-sens span{color:#6b7478;font-weight:700;font-size:9.5px}
+.rp-sens p{margin:0;border-left:2px solid var(--rp-ac);padding-left:8px}
 /* ---- 21 oct: cada pestaña del cliente con su propio ambiente (misma cabecera, menú y marca; cambian color, textura y efectos de entrada) ----
    body[data-ct] = pestaña abierta (ambiente.js); body[data-ctin] = acaba de entrar en ella (solo entonces hay efectos); body[data-tod] = mañana/tarde/noche */
 body[data-ct]{--ct-l:#5FD3C4}

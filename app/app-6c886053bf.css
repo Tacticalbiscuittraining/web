@@ -3154,6 +3154,9 @@ span.c2-qb{opacity:.55}span.c2-qb.on{opacity:1;background:var(--teal);color:#fff
 @media (prefers-reduced-motion:reduce){.c3-pop,.c3-typ i,.c2-lockh,.c3-ban{animation:none}}
 /* 12 dic (panel P14): con el teclado abierto el chat es bajito y la píldora del día fija tapaba los mensajes: deja de ir fija */
 html.c4-kb .ch-day{position:static}html.c4-kb .ch-day.c5-under{visibility:visible}
+/* 14 dic (M4, Robert): en el móvil la burbuja enviada casi tocaba el borde derecho (12 px). Aire de 18 px a los dos lados, igual para
+   las enviadas y las recibidas, alineado con el «+» y el micro de abajo */
+@media (max-width:760px){.chat-card.cli .ch-body{padding-left:18px!important;padding-right:18px!important}}
 
 /* ---------- 31 oct (3): estilo «Vestuario» del chat (negro y dorado) y pantalla completa en el móvil (src/chat4.js) ---------- */
 .chat.c4-a{--surface:#141311;--surface-2:#0d0c0b;--fg:#efe6d2;--muted:#a1977f;--line:#2e2b24;--teal:#d9a94b;--teal-ink:#e9c46f;--teal-soft:rgba(217,169,75,.14);--coral-soft:rgba(217,169,75,.14);--coral-ink:#e9c46f;--c4g:linear-gradient(135deg,#f2d283,#c9952e);
@@ -3255,6 +3258,12 @@ html.c4-kb .rf2 .rf-act{position:static!important}
 @keyframes c4KbIn{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
 html.c4-kbo:not(.c4-kb) .p-dock,html.c4-kbo:not(.c4-kb) #tmDock{animation:c4KbIn .28s cubic-bezier(.2,.9,.3,1.1) both}
 @media (prefers-reduced-motion:reduce){html.c4-kbo .p-dock,html.c4-kbo #tmDock{animation:none!important}}
+/* 14 dic (M15, Robert): con el teclado abierto, las ventanas de buscar alimento dejaban 8 px entre ellas y el teclado y por ese hueco
+   se veían los botones de detrás. Ahora la ventana llega hasta el teclado (sin hueco) */
+html.c4-kb .dsh .dsh-p,html.c4-kb :is(.esh,.fl-esh) .esh-p{margin-bottom:var(--kb,0px)!important;padding-bottom:16px;border-bottom-left-radius:0;border-bottom-right-radius:0}
+/* 14 dic (M15, Robert): en Safari del iPhone queda una franja entre la hoja y el teclado (la barra flotante de Safari) por la que
+   se veía la Dieta de detrás. La hoja se alarga por debajo con su mismo color: parece que llega hasta el teclado */
+html.c4-kb .dsh .dsh-p,html.c4-kb :is(.esh,.fl-esh) .esh-p{box-shadow:0 240px 0 0 #17150F}
 
 /* ---------- 3 nov: barra de escribir con ＋ y bandeja (src/chat5.js) ---------- */
 .c5-row>.c3-pill .ch-in{padding-left:14px}
@@ -6040,6 +6049,11 @@ html.d4-sum-on .p-dock{opacity:0;pointer-events:none}
 .d4-nx-i .cs-g{font-size:.82em;color:rgba(255,255,255,.5)}
 li.cs>b{color:var(--muted);font-weight:500;font-size:.86em}
 .d4-nx-i .cs-m{color:#F6D27A}
+/* 14 dic (simulador): la barra «‹ Hoy · Desayuno · 1 de 6» no se quedaba arriba al bajar por la comida: .portal tiene overflow:hidden
+   y eso anula el sticky. Con clip recorta igual (bordes redondeados) pero deja que la barra se quede fija */
+.portal:has(.mx.open.d4-o){overflow:clip}
+/* …y el sombreado de arriba de la barra fina (html::after, solo cuando sale la isla) tapaba esta barra y la dejaba apagada: aquí la isla no sale */
+html.d4-meal::after{opacity:0!important}
 
 /* ---------- 18 nov 2026 · Entreno «en directo + reto contigo mismo» (src/directo.js) ---------- */
 .dx-rs{display:block;width:100%;height:100%;overflow:visible}
@@ -6381,6 +6395,9 @@ html body.at-on #tbLso,html body.at-on #tbLs{display:none!important}
 html body.at-on[data-ct]::before{display:block!important}
 /* 12 dic (ronda 6): con «Zoom de pantalla» en iPhone (320 px) se cortaba «0 de 5 comi…»; anillo más pequeño */
 @media (max-width:350px){.pe-dt{grid-template-columns:84px 1fr;gap:10px}.pe-rw{width:84px;height:84px}.pe-rw svg{width:100%;height:100%}}
+/* 14 dic (M16, Robert): el trofeo decorativo de «Tus últimos 30 días» (150 px arriba a la derecha) se montaba sobre la casilla «N récords».
+   Ahora es pequeño y se queda en la línea del título, sin tocar las casillas */
+.stack.pm>.pe-mes{background-size:46px 46px,auto,auto!important;background-position:right 14px top 10px,0 0,0 0!important}
 
 /* 18 nov (Robert, A + B): botones fáciles de tocar en el móvil y más contraste en textos que se leían mal */
 /* A · botones pequeños a 40 px de alto en pantallas táctiles */
@@ -8911,7 +8928,8 @@ body.at-lt .d4-tl>.mx:not(.open)>.mx-h::after{opacity:.2}
 .hub .xm-home .xm-q3b i{display:none}
 .hub .xm-home .xm-qs{grid-column:1/-1}
 .hub .nv-wb .nv-wbl,.hub .nv-wb .nv-wbn{display:none!important}
-.hub .nv-wb .nv-wbl.nv-wbl-a{display:flex!important}
+/* 14 dic (M2, Robert): el texto bajo los iconos (Muy mal … Excelente) sale en las tres preguntas, no solo en agujetas */
+.hub .nv-wb .nv-wbl{display:flex!important}
 /* 2 · Progreso */
 .lp-ob{display:flex;align-items:center;gap:12px;margin:0 0 14px}
 .lp-obt{flex:1;min-width:0;font-size:14px;color:inherit;opacity:.85}
@@ -9418,6 +9436,17 @@ body[data-ct=inicio] .hub::before{-webkit-mask:linear-gradient(180deg,transparen
 .dh-day.dh-go{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .12s ease,opacity .12s ease}
 .dh-day.dh-go:active{transform:scale(.98);opacity:.8}
 .dh-day.dh-go .dh-big::after{content:' ›';opacity:.7}
+/* 14 dic: en ventanas largas («Antes de tu revisión») los botones quedaban cortados abajo; ahora siempre a la vista */
+#impbox .impbox-c>.actions{position:sticky;bottom:-18px;z-index:2;margin:14px -18px -18px!important;padding:12px 18px calc(18px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--surface,#fff) 94%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:0 0 16px 16px}
+/* 14 dic (M2, Robert): las tres preguntas del check-in con la misma altura (la primera era más alta y la tarjeta daba saltos al contestar) */
+.hub .nv-wb:not(.on):not(.nv-wbmin){min-height:184px;box-sizing:border-box}
+.hub .nv-wb:not(.on):not(.nv-wbmin) .nv-wbh b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+/* 14 dic (M19, Robert): en modo claro «Fase 2» (amarillo claro) apenas se leía sobre el degradado rosa de Inicio: en claro va en blanco con sombra, como el saludo */
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .hub .lp-hd .hub-eye .hub-ph{color:#fff;text-shadow:0 1px 2px rgba(90,20,30,.7),0 0 10px rgba(90,20,30,.35)}}
+:root[data-theme=light] .hub .lp-hd .hub-eye .hub-ph{color:#fff;text-shadow:0 1px 2px rgba(90,20,30,.7),0 0 10px rgba(90,20,30,.35)}
+/* 14 dic (M3, Robert): «Antes de tu revisión» tenía dos desplazamientos (la lista de preguntas dentro de la ventana): el título se iba y la
+   introducción se quedaba encima de las preguntas cortadas. Ahora toda la ventana se desplaza de una pieza */
+#impbox .impbox-c .ck-f{max-height:none;overflow:visible}
 
 /* ===== PULIR RECOMPENSAS (5 dic 2026) · ver src/pulir.js ===== */
 /* ---------- 1 · sala de trofeos oscura ---------- */
@@ -9635,6 +9664,11 @@ tb-z.zr{white-space:normal}
 html.tb-zn .p-dock .pd-l,html.tb-zn .rail .ft-seg>button,html.tb-zn .rail .ft-seg .at-l{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.07em}
 /* accesos del panel (icono + nombre): letra estrecha para que «Nuevo cliente» quepa en una línea */
 html.tb-zn .at-q span{font-family:'Barlow Condensed',var(--f-display),sans-serif!important;font-size:14px;font-weight:600!important;letter-spacing:.02em;white-space:nowrap}
+/* 14 dic (M8, Robert): el subtítulo de cada ejercicio salía a veces en MAYÚSCULAS («HECHO: 10 S») y a veces no («4 × 8 · 60 kg · RIR 1»),
+   según su largo. Siempre en minúsculas normales; las unidades siguen como en toda la app (pequeñas: KG, S) */
+html.tb-zn #main .tx-t>span,html.tb-zn #main .tx-t>span[data-zr]{text-transform:none!important;font-family:inherit!important;letter-spacing:normal!important}
+/* 14 dic (M17, Robert): las toneladas siempre «t» (salían «1,4 T / 17,2 T» en unos sitios y «1,4 t» en otros) */
+html.tb-zn :is(.cl-wk b,.cl-sv b,.cl-sv small,.pmc-s>span,.pz-kpis b){text-transform:none!important}
 
 /* ---------- 7 dic 2026 · Entreno y Dieta más inmersivos (src/inmersivo.js) · solo transform y opacidad en lo que se mueve ---------- */
 @media (max-width:880px){
@@ -10170,6 +10204,17 @@ body.sn-kpo .mxs .mxs-go{display:none}
 #rtBar .rb-b:not(.rb-sk):not(.rb-x){width:48px;padding:0}
 /* 12 dic (simulador M05): con la barra del descanso, hueco al final para poder subir las últimas series por encima de ella */
 @media (max-width:880px){#main .tr2{padding-bottom:110px}}/* siempre (no solo con la barra): si el hueco se quitaba al cerrar el descanso, la página saltaba y el siguiente toque caía fuera */
+/* 14 dic (M9, Robert): la barra de descanso en una sola línea («→ Serie 2 · 12/12×15 kg» se partía en dos o tres) y botones algo más estrechos;
+   con la barra a la vista, la página deja sitio abajo para poder subir lo que queda detrás */
+#rtBar .rb-tx small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;-webkit-line-clamp:unset;font-size:12.5px}
+#rtBar .rb-b:not(.rb-sk):not(.rb-x){width:44px}
+#rtBar .rb-sk{padding:0 10px}
+html.rtb-on #main .portal{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 150px)}
+#rtBar{gap:4px}
+#rtBar .rb-b:not(.rb-sk):not(.rb-x){width:42px}
+#rtBar .rb-sk{padding:0 9px}
+/* 14 dic (M10, Robert): con la barra de descanso abajo, el aviso «¡Récord! Enviado ✓ Deshacer» salía pegado a ella: sube y deja aire */
+html.rtb-on .undo-bar{bottom:calc(env(safe-area-inset-bottom,0px) + 180px)!important}
 
 /* 8 dic noche · «Tu turno» con filas de series y teclado propio (src/series-nuevo.js). Solo transform/opacity animados. */
 #main#main .exo-r.todo.sn-on>.setrow2.setrow2{display:block!important;padding:0!important;margin:0 0 6px!important;min-height:0!important;background:none!important;border:0!important;box-shadow:none!important;outline:0!important;transform:none!important;grid-template-columns:none!important}
@@ -10336,6 +10381,11 @@ html:not(.tm-bar)::after{transition-duration:.12s}
 #main .snr.u .snv.ed::after{left:0;right:0}
 #main .snr.u .sns{margin:0 5px}
 #main .snr .snv.las small{letter-spacing:.04em}
+/* 14 dic (M1, Robert): en Safari (iOS 26) lo que pasaba por arriba se veía detrás de la hora del móvil y chocaba con ella. Safari pinta esa franja
+   con el color de una barra fija de todo el ancho pegada arriba (#sbTint, src/moderno.js): una franja fina del color de fondo, sin animación ni desenfoque.
+   En la app instalada (pantalla completa) ya lo tapaba el sombreado de arriba */
+#sbTint{position:fixed;left:0;right:0;top:0;height:calc(env(safe-area-inset-top,0px) + 8px);z-index:59;pointer-events:none;background:var(--bg,#0E0C08)}
+@media print{#sbTint{display:none}}
 
 /* 9 dic 2026 · foto de perfil: mismo encuadre en todas partes (centrada) + editor redondo (src/foto-perfil.js) */
 .avatar.av-ph{overflow:hidden}
@@ -10602,6 +10652,9 @@ html.hfs-on #rt{visibility:hidden!important;pointer-events:none!important}
 .x-adj .x-inc{display:block;margin-top:4px;padding:0;border:0;background:none;color:var(--teal);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 /* en reposo (12 s sin tocar) los adornos que no paran se quedan quietos: menos trabajo y menos calor */
 html.calma :is(#fvBg .fv-l,.i2-bg) :is(.i2-a,.i2-b),html.calma body[data-ct=entreno] .tx.open::before,html.calma .p-dock .pd.on::after,html.calma .exo-ph img.tb-f2.ok{animation-play-state:paused!important}
+/* 14 dic (M5, Robert): en los ejercicios por lados, al pasar de «Prepárate» a «Aguanta» salían los chips Lado 1 / Lado 2 y el círculo
+   subía de golpe ~50 px. El hueco de los chips queda siempre reservado (invisibles cuando no tocan): el círculo no se mueve */
+#hfs .hf-sd[hidden]{display:flex;visibility:hidden}
 
 /* 11 dic 2026: Dieta fase 4, D1-D5 (src/dieta6.js). Mismo estilo de la pestaña Dieta (dorado #E7B93E). Solo transform/opacity. */
 /* D4 · hambre al cerrar el día */
@@ -10718,6 +10771,8 @@ html.calma :is(#fvBg .fv-l,.i2-bg) :is(.i2-a,.i2-b),html.calma body[data-ct=entr
 #main .tx-t>.ep-ssl{display:inline-block;justify-self:start;align-self:flex-start;width:fit-content;margin:0 6px 2px 0;padding:1px 7px;border-radius:999px;font:700 11px/1.5 var(--f-body,'Barlow',sans-serif);font-style:normal;letter-spacing:.04em;color:#1b1406;background:#E9A23B;vertical-align:middle}
 /* 12 dic (simulador): «➕ Añadido por ti» pegado a la esquina redondeada de la foto: el «+» quedaba cortado */
 #main .exo-body .rx.xnote{padding-left:14px;padding-right:8px;box-sizing:border-box}
+/* 14 dic (simulador): «Añadido por ti · no cambia tu plan» pegaba con el borde de abajo de la tarjeta y «Quitar ejercicio» quedaba montado: aire abajo y fila flexible */
+#main .tx-b .exo-body.xl-c>.rx.xnote{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px;padding:4px 12px 14px 14px;overflow:visible;height:auto}
 
 /* 12 dic 2026 · propuestas del sector (src/sector.js) */
 /* S2 · Panel «Cómo llegan hoy» */
@@ -13866,7 +13921,7 @@ body.pcam-on{overflow:hidden}
 .cal-wn.nx{color:#6A5BC4;background:color-mix(in srgb,#7A6FD0 14%,transparent)}
 .cal-c{position:relative}
 .cal-c.nx{background:color-mix(in srgb,#7A6FD0 9%,var(--surface))}
-.cal-c.end{box-shadow:inset -3px 0 0 #1F7A6F}
+/* 14 dic (M12, Robert): fuera la raya turquesa del último día del plan (nadie sabía qué era; lo dice la etiqueta al tocar el día) */
 .cal-c.rv::after,.cal-rvd{content:'';position:absolute;top:4px;right:5px;width:7px;height:7px;border-radius:50%;background:#E8663A}
 .cal-rvd{position:static;display:inline-block}
 .cal-c.today:not(.sel){border-color:#2A9D8F;border-width:2px}

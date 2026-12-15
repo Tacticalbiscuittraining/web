@@ -10601,6 +10601,35 @@ span.pg-k{display:block;white-space:nowrap;font-family:'Barlow Condensed',var(--
 .ad-sd.ad-hoy small{color:var(--text,inherit);font-weight:700}
 .ad-stx{margin:0;font-size:13px;line-height:1.4}
 
+/* 15 dic: cuentas guardadas (src/cuentas.js) */
+.acu-box{padding:24px 26px 0}
+@media (max-width:620px){.acu-box{padding:20px 18px 0}}
+.acu-box h2{margin:0 0 10px;font-size:18px}
+.acu-list{display:flex;flex-direction:column;gap:8px}
+.acu-r{display:flex;align-items:center;gap:6px}
+.acu-go{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line,#d9e2e0);border-radius:14px;background:var(--surface,#fff);color:var(--fg,inherit);font:inherit;text-align:left;cursor:pointer;transition:transform .15s}
+.acu-go:active{transform:scale(.98)}
+.acu-go:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.acu-av{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--teal,#2a9d8f);color:#fff;font-weight:700;font-size:16px}
+.acu-av.co{background:var(--ink,#264653)}
+.acu-t{flex:1;min-width:0;display:flex;flex-direction:column}
+.acu-t b{font-size:15.5px;color:var(--fg,inherit);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acu-t small{font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acu-go em{font-style:normal;font-size:22px;color:var(--muted);line-height:1}
+.acu-x{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--muted);font-size:15px;cursor:pointer}
+.acu-t small.acu-em{white-space:normal;overflow:visible;overflow-wrap:break-word}/* el email entero: si no cabe, pasa de línea tras la @ */
+.acu-n{margin:10px 0 0;font-size:12.5px}
+.acu-sh .acu-sub{margin:0 0 8px;font-size:13px;font-weight:600;color:var(--muted)}
+.acu-sh .acu-list{margin-bottom:16px}
+.acu-opt{margin:0 0 14px}.acu-opt .btn{width:100%}.acu-opt p{margin:6px 2px 0}
+.acu-sh .acu-list{background:none;border:0;padding:0;box-shadow:none}
+/* «No hay conexión»: botones con aire, no pegados al borde de la tarjeta */
+.lg-load .actions:has([data-ac-sw]){flex-wrap:wrap;gap:8px;padding:0 16px 18px}
+/* «Sin conexión» en modo oscuro: el rojo oscuro no se leía sobre el fondo oscuro */
+:root[data-theme="dark"] .sync[data-st="off"],:root[data-theme="dark"] .sync[data-st="err"]{color:#ffb4a6;border-color:rgba(255,150,130,.45)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sync[data-st="off"],:root:not([data-theme="light"]) .sync[data-st="err"]{color:#ffb4a6;border-color:rgba(255,150,130,.45)}}
+:root[data-theme="dark"] .sync[data-st="off"],:root[data-theme="dark"] .sync[data-st="err"]{color:#ffb4a6;border-color:rgba(255,150,130,.45)}
+
 /* 11 dic 2026: tarjeta «Velocidad de la app» (solo entrenador principal, src/medir.js) */
 .pv-t{display:grid;gap:6px}
 .pv-r{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(64px,.7fr));gap:8px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}

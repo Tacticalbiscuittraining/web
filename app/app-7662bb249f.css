@@ -1903,7 +1903,8 @@ button.xr-fm.e{cursor:pointer;font:inherit;background:transparent}
 @media (prefers-reduced-motion:reduce){.sx-hoy{animation:none}}
 
 /* 16 nov: el lunes, «‹D» = domingo pasado (apuntar la cena de anoche) */
-.sx-wd.sx-wdp{flex:.85;font-size:12px}
+.sx-wd.sx-wdp{flex:.85;font-size:24px;font-weight:600;line-height:1;padding-bottom:4px}
+.sx-wd:disabled{opacity:.25;cursor:default}
 
 /* 30 oct: vista del entrenador por temas (src/ficha.js) */
 .ft-tabs .tab{flex:1 1 auto}

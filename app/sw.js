@@ -18,6 +18,9 @@ self.addEventListener('fetch', (e) => {
     const nav = r.mode === 'navigate';
     const key = nav ? u.origin + u.pathname : r;
     if (r.cache === 'no-store') return fetch(r).catch(async () => (await c.match(u.origin + u.pathname)) || Response.error()); // la app lo guarda ella misma (sin ?t=)
+    /* 16 dic: lo que no cambia no se vuelve a pedir en cada apertura. El código y los estilos llevan su huella en el nombre (si cambian, cambia el nombre);
+       las imágenes y las letras se repasan como mucho una vez al día. Antes cada apertura volvía a pedir al servidor todo lo que ya estaba guardado */
+    if (!nav) { const hit = await c.match(r); if (hit && fija(u, hit)) return hit; }
     /* 9 nov (3): la página se pide con ?t= para saltarse la copia del servidor de la web (GitHub Pages la guarda hasta 10 min):
        si no, justo después de publicar podía bajar la vieja y pisar la nueva que acababa de guardar la app */
     /* 13 nov: el código y los estilos van aparte (app-<huella>.js/.css). La página nueva solo se guarda cuando ya están
@@ -40,6 +43,11 @@ self.addEventListener('fetch', (e) => {
     return old;
   })());
 });
+function fija(u, res) {
+  if (u.origin !== self.location.origin || !res.ok) return false;
+  if (/\/(?:app|pro)-[0-9a-f]{10}\.(?:js|css)$/.test(u.pathname)) return true;
+  return /\.(?:webp|png|jpe?g|svg|woff2)$/.test(u.pathname) && Date.now() - Date.parse(res.headers.get('date') || '') < 864e5;
+}
 const APP = /app-[0-9a-f]{10}\.(?:js|css)/g;
 async function assets(c, t, u) {
   for (const n of new Set(t.match(APP) || [])) {

@@ -1,0 +1,3 @@
+Fotos de ejercicios (public/ex)
+- Casi todas: free-exercise-db (github.com/yuhonas/free-exercise-db), dominio público (Unlicense).
+- Tobillo_Rodilla_TB.jpg: «Banded Ankle Mobility», autor Davidgj32 en wger.de (imagen 633), licencia CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0/). Recortada a 640×427.

@@ -46,7 +46,7 @@ self.addEventListener('fetch', (e) => {
 function fija(u, res) {
   if (u.origin !== self.location.origin || !res.ok) return false;
   if (/\/(?:app|pro)-[0-9a-f]{10}\.(?:js|css)$/.test(u.pathname)) return true;
-  return /\.(?:webp|png|jpe?g|svg|woff2)$/.test(u.pathname) && Date.now() - Date.parse(res.headers.get('date') || '') < 864e5;
+  return /\.(?:webp|png|jpe?g|svg|woff2|mp3)$/.test(u.pathname) && Date.now() - Date.parse(res.headers.get('date') || '') < 864e5;
 }
 const APP = /app-[0-9a-f]{10}\.(?:js|css)/g;
 async function assets(c, t, u) {

@@ -2,7 +2,131 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval' 'unsafe-hashes' 'sha256-kDeEMVmLwEA2aBinkgH/HBnJV7HsrvKFROpTo6ZW/ig=' 'sha256-HRWgevWxZ6lR6EkFtIGB5JQR27yzJhVFxwUehW0hx3U=' 'sha256-McFlqbV46fBU2M9VhrehloYX9wOO1H5+iEDQ5uCfXHw=' 'sha256-9gOBGqEQINNDuds+tkXbNzih6klbz+KeCyxEj4KRLeM=' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; object-src 'none'; base-uri 'self'">
+<meta http-equiv="Content-Security-Policy" content="script-src 'sha256-dedOAhG6ht+QFleky2zp/Fxz3RBbfr9uR/UkUS94rt0=' 'self' 'unsafe-eval' 'wasm-unsafe-eval' 'unsafe-hashes' 'sha256-kDeEMVmLwEA2aBinkgH/HBnJV7HsrvKFROpTo6ZW/ig=' 'sha256-HRWgevWxZ6lR6EkFtIGB5JQR27yzJhVFxwUehW0hx3U=' 'sha256-McFlqbV46fBU2M9VhrehloYX9wOO1H5+iEDQ5uCfXHw=' 'sha256-9gOBGqEQINNDuds+tkXbNzih6klbz+KeCyxEj4KRLeM=' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; object-src 'none'; base-uri 'self'"><script>/* «TB Prueba» con perfil de pruebas (20 dic, Robert eligió «Copia de tu perfil en el móvil»).
+   Este archivo lo mete tools/publish_prueba.sh al principio de app-prueba/index.html, antes que la app.
+   Robert entra con su cuenta de siempre y ve SUS datos reales, pero NADA vuelve al servidor:
+   · leer (planes, historial, clientes…) va a Supabase como siempre;
+   · guardar (save_client, app_state, fotos, mensajes, avisos…) se queda en este móvil (IndexedDB «tbp-copia»);
+   · al leer, lo cambiado aquí se pone encima de lo del servidor, así la copia sigue igual al volver a abrir;
+   · el almacén del móvil (localStorage, IndexedDB) va aparte del de la app normal (prefijo «tbp:»);
+   · la etiqueta PRUEBA de arriba: tocarla → «Volver a empezar» borra la copia y vuelve a tus datos reales. */
+(function () {
+  'use strict';
+  if (window.__tbSandbox) return;
+  window.__tbSandbox = 1;
+  var P = 'tbp:';
+  /* 1 · almacén del móvil aparte */
+  var S = Storage.prototype, gi = S.getItem, si = S.setItem, ri = S.removeItem, ky = S.key, cl = S.clear;
+  var LS = window.localStorage, ld = Object.getOwnPropertyDescriptor(S, 'length');
+  var mine = function () { var a = [], n = ld.get.call(LS); for (var i = 0; i < n; i++) { var k = ky.call(LS, i); if (k && k.indexOf(P) === 0) a.push(k.slice(P.length)); } return a; };
+  S.getItem = function (k) { return this === LS ? gi.call(this, P + k) : gi.call(this, k); };
+  S.setItem = function (k, v) { return this === LS ? si.call(this, P + k, v) : si.call(this, k, v); };
+  S.removeItem = function (k) { return this === LS ? ri.call(this, P + k) : ri.call(this, k); };
+  S.key = function (i) { return this === LS ? (mine()[i] == null ? null : mine()[i]) : ky.call(this, i); };
+  S.clear = function () { if (this !== LS) return cl.call(this); mine().forEach(function (k) { ri.call(LS, P + k); }); };
+  try { Object.defineProperty(S, 'length', { configurable: true, get: function () { return this === LS ? mine().length : ld.get.call(this); } }); } catch (_) {}
+  var io = null;
+  if (window.indexedDB) { io = indexedDB.open.bind(indexedDB); indexedDB.open = function (n, v) { return v == null ? io(P + n) : io(P + n, v); }; }
+
+  /* 2 · copia de lo cambiado (IndexedDB propio, sin pasar por el prefijo) */
+  var dbP = null;
+  function db() { return dbP || (dbP = new Promise(function (ok, ko) { var r = io('tbp-copia', 1); r.onupgradeneeded = function () { r.result.createObjectStore('k'); }; r.onsuccess = function () { ok(r.result); }; r.onerror = function () { dbP = null; ko(r.error); }; })); }
+  function tx(m, f) { return db().then(function (d) { return new Promise(function (ok, ko) { var t = d.transaction('k', m), q = f(t.objectStore('k')); t.oncomplete = function () { ok(q && q.result); }; t.onerror = function () { ko(t.error); }; }); }); }
+  var put = function (k, v) { return tx('readwrite', function (s) { return s.put(v, k); }); };
+  var get = function (k) { return tx('readonly', function (s) { return s.get(k); }); };
+  var all = function () { return tx('readonly', function (s) { return s.getAllKeys(); }); };
+  window.__tbpReset = function () { return tx('readwrite', function (s) { return s.clear(); }).catch(function () {}).then(function () { mine().forEach(function (k) { if (k !== 'tb-auth') ri.call(LS, P + k); }); }); };
+
+  /* 3 · peticiones: leer sí, escribir aquí */
+  var F = window.fetch.bind(window);
+  var RPC_LEER = /^(is_coach|my_perms|my_folder|is_pro|my_plan|helper_cfg|hist_log_get|my_gastos|admin_coaches|owns_client|my_coach|main_coach|is_main_coach|my_email)$/;
+  var json = function (b, st) { return new Response(b === undefined ? '' : JSON.stringify(b), { status: st || 200, headers: { 'content-type': 'application/json; charset=utf-8' } }); };
+  var hdr = function (o, k) { var h = o && o.headers; if (!h) return ''; if (typeof h.get === 'function') return h.get(k) || ''; for (var x in h) if (x.toLowerCase() === k) return h[x]; return ''; };
+  var tabla = function (u) { var m = u.match(/\/rest\/v1\/([a-z_]+)/); return m ? m[1] : ''; };
+  var param = function (u, k) { var m = u.match(new RegExp('[?&]' + k + '=eq\\.([^&]+)')); return m ? decodeURIComponent(m[1]) : null; };
+  window.__tbpLog = [];
+  function nota(m, u) { try { window.__tbpLog.push(m + ' ' + u.replace(/^https?:\/\/[^/]+/, '').slice(0, 90)); if (window.__tbpLog.length > 200) window.__tbpLog.shift(); } catch (_) {} }
+
+  /* filas leídas del servidor + lo cambiado aquí encima */
+  function encima(t, rows) {
+    var one = !Array.isArray(rows), L = one ? (rows ? [rows] : []) : rows, key = t === 'clients' ? 'id' : 'key';
+    return Promise.all(L.map(function (r) { return r && r[key] != null ? get(t + ':' + r[key]).then(function (c) { if (c) { if ('ver' in r) r.ver = c.ver; if ('data' in r) r.data = c.data; } }).catch(function () {}) : null; })).then(function () { return one ? L[0] || null : L; });
+  }
+  function leer(u, o, t) {
+    return F(u, o).then(function (r) {
+      if (!r.ok || (t !== 'clients' && t !== 'app_state')) return r;
+      return r.clone().json().then(function (b) { return encima(t, b).then(function (b2) { return new Response(JSON.stringify(b2), { status: r.status, headers: r.headers }); }); }).catch(function () { return r; });
+    });
+  }
+  /* la copia de partida de un cliente / app_state: lo último guardado aquí o, si no, lo del servidor */
+  function base(t, id, o) {
+    return get(t + ':' + id).then(function (c) {
+      if (c) return c;
+      var url = (window.__tbpUrl || '') + '/rest/v1/' + t + '?' + (t === 'clients' ? 'id' : 'key') + '=eq.' + encodeURIComponent(id) + '&select=ver,data';
+      return F(url, { headers: { apikey: hdr(o, 'apikey'), Authorization: hdr(o, 'authorization') } }).then(function (r) { return r.json(); }).then(function (a) { return a && a[0] ? { ver: a[0].ver || 0, data: a[0].data || {} } : { ver: 0, data: {} }; });
+    });
+  }
+  function guardarCliente(o) {
+    var b = {}; try { b = JSON.parse(o.body || '{}'); } catch (_) {}
+    return base('clients', b.p_id, o).then(function (c) {
+      var d = Object.assign({}, c.data, b.p_patch || {}); (b.p_remove || []).forEach(function (k) { delete d[k]; });
+      var v = (c.ver || 0) + 1; return put('clients:' + b.p_id, { ver: v, data: d }).then(function () { return json(v); });
+    });
+  }
+  function guardarApp(u, o) {
+    var k = param(u, 'key'), b = {}; try { b = JSON.parse(o.body || '{}'); } catch (_) {}
+    if (!k) return Promise.resolve(json([], 200));
+    return base('app_state', k, o).then(function (c) {
+      var v = b.ver != null ? b.ver : (c.ver || 0) + 1, d = 'data' in b ? b.data : c.data;
+      return put('app_state:' + k, { ver: v, data: d }).then(function () { return json([{ ver: v, key: k }]); });
+    });
+  }
+  window.fetch = function (u, o) {
+    o = o || {}; var s = String(u && u.url || u), m = String(o.method || (u && u.method) || 'GET').toUpperCase();
+    try {
+      var sbm = s.match(/^(https:\/\/[a-z0-9]+\.supabase\.co)/); if (sbm) window.__tbpUrl = sbm[1];
+      if (/\/rest\/v1\/rpc\//.test(s)) {
+        var fn = (s.match(/\/rpc\/([a-z_]+)/) || [])[1] || '';
+        if (fn === 'save_client') { nota('guardado aquí', s); return guardarCliente(o); }
+        if (RPC_LEER.test(fn)) return F(u, o);
+        nota('no enviado', s); return Promise.resolve(json(null));
+      }
+      if (/\/rest\/v1\//.test(s)) {
+        var t = tabla(s);
+        if (m === 'GET' || m === 'HEAD') return leer(u, o, t);
+        if (t === 'app_state' && m === 'PATCH') { nota('guardado aquí', s); return guardarApp(s, o); }
+        nota('no enviado', s); return Promise.resolve(/return=representation/.test(hdr(o, 'prefer')) ? json([]) : new Response(null, { status: 201 }));
+      }
+      if (/\/storage\/v1\//.test(s)) {
+        if (m === 'GET' || m === 'HEAD' || /\/object\/sign\//.test(s) || /\/object\/list\//.test(s)) return F(u, o);
+        nota('no enviado', s); return Promise.resolve(json({ Key: 'prueba', Id: 'prueba' }));
+      }
+      if (/\/auth\/v1\/user/.test(s) && m !== 'GET') { nota('no enviado', s); return Promise.resolve(json({})); }
+      if (/workers\.dev\/api\/|\/api\//.test(s) && !/\/api\/(meal-guess|meal-warm|push-key)/.test(s) && m !== 'GET') { nota('no enviado', s); return Promise.resolve(json({ ok: true })); }
+    } catch (e) { console.warn('prueba', e); }
+    return F(u, o);
+  };
+  /* el «enviar al cerrar» (sendBeacon) tampoco sale */
+  if (navigator.sendBeacon) navigator.sendBeacon = function () { return true; };
+
+  /* 4 · etiqueta PRUEBA: tocarla para volver a empezar */
+  function etiqueta() {
+    var e = document.getElementById('tbPrueba'); if (!e) return setTimeout(etiqueta, 300);
+    e.textContent = 'PRUEBA · no se guarda'; e.style.pointerEvents = 'auto'; e.style.cursor = 'pointer'; e.removeAttribute('aria-hidden'); e.setAttribute('role', 'button');
+    e.setAttribute('aria-label', 'Perfil de pruebas: tocar para volver a empezar');
+    e.addEventListener('click', function (ev) {
+      ev.preventDefault(); ev.stopPropagation();
+      all().then(function (k) {
+        var n = (k || []).length;
+        if (window.confirm('Perfil de pruebas\n\nLo que haces aquí no se guarda en tu cuenta ni lo ven tus clientes.' + (n ? '\n\n¿Volver a empezar? Se borran los cambios hechos aquí y vuelves a ver tus datos reales.' : '\n\nTodavía no has cambiado nada.'))) {
+          if (n) window.__tbpReset().then(function () { location.reload(); });
+        }
+      }).catch(function () {});
+    }, true);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', etiqueta); else etiqueta();
+})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>/*! © Tactical Biscuit Training. Todos los derechos reservados. Prohibida su copia o reutilización sin autorización. */
 !function(){var t=navigator.userAgent;if(/iP(hone|ad|od)/.test(t)||/Macintosh/.test(t)&&navigator.maxTouchPoints>1){var e=document.querySelector("meta[name=viewport]");e&&e.setAttribute("content","width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover")}}();</script>
@@ -38,7 +162,7 @@ try{var tbT=localStorage.getItem("tbTheme");tbT&&document.documentElement.setAtt
 <link rel="preload" href="fonts/barlow-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
-<meta name="tb-ver" content="20261220184608">
+<meta name="tb-ver" content="20261220200002">
 <link rel="stylesheet" href="app-7e68cbb902.css">
 </head>
 <body>
@@ -62,7 +186,7 @@ try{var tbT=localStorage.getItem("tbTheme");tbT&&document.documentElement.setAtt
 </div>
 
 <script src="vendor/supabase.js"></script>
-<script src="app-3ae6f47ac7.js" onerror="this.onerror=null;try{if(navigator.onLine&&!sessionStorage.getItem('tbR')){sessionStorage.setItem('tbR','1');location.reload();return}}catch(e){}document.body.innerHTML='<div style=\'font:16px system-ui,sans-serif;padding:48px 24px;text-align:center;color:#1E1C17\'><p style=\'font-weight:700;font-size:18px\'>Hay una versión nueva de la app</p><p>Ábrela una vez con conexión para terminar de ponerla.</p><button onclick=\'location.reload()\' style=\'font:inherit;padding:12px 22px;border-radius:999px;border:0;background:#E9B949;font-weight:700\'>Reintentar</button></div>'"></script>
+<script src="app-e396a78daa.js" onerror="this.onerror=null;try{if(navigator.onLine&&!sessionStorage.getItem('tbR')){sessionStorage.setItem('tbR','1');location.reload();return}}catch(e){}document.body.innerHTML='<div style=\'font:16px system-ui,sans-serif;padding:48px 24px;text-align:center;color:#1E1C17\'><p style=\'font-weight:700;font-size:18px\'>Hay una versión nueva de la app</p><p>Ábrela una vez con conexión para terminar de ponerla.</p><button onclick=\'location.reload()\' style=\'font:inherit;padding:12px 22px;border-radius:999px;border:0;background:#E9B949;font-weight:700\'>Reintentar</button></div>'"></script>
 
 <div id="tbPrueba" aria-hidden="true" style="position:fixed;z-index:2147483647;top:calc(env(safe-area-inset-top) + 2px);left:8px;pointer-events:none;font:700 9px/1 system-ui;letter-spacing:.12em;color:#111;background:#ffd400;padding:3px 6px;border-radius:6px;opacity:.9">PRUEBA</div></body>
 </html>

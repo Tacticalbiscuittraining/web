@@ -11,7 +11,8 @@
 "al": [
 "pechuga pollo",
 "pollo"
-]
+],
+"mx": 300
 },
 {
 "n": "Muslo de pollo sin piel",
@@ -25,7 +26,8 @@
 "al": [
 "contramuslo",
 "muslo"
-]
+],
+"mx": 300
 },
 {
 "n": "Pechuga de pollo a la plancha (cocinada)",
@@ -40,7 +42,8 @@
 "pollo cocinado",
 "pollo cocido",
 "pechuga cocinada"
-]
+],
+"mx": 300
 },
 {
 "n": "Pechuga de pavo",
@@ -55,7 +58,8 @@
 "solomillo de pavo",
 "solomillo pavo",
 "pavo"
-]
+],
+"mx": 300
 },
 {
 "n": "Carne picada de pavo",
@@ -69,7 +73,8 @@
 "al": [
 "picada de pavo",
 "picada pavo"
-]
+],
+"mx": 300
 },
 {
 "n": "Carne picada de pollo",
@@ -83,7 +88,8 @@
 "al": [
 "picada de pollo",
 "picada pollo"
-]
+],
+"mx": 300
 },
 {
 "n": "Ternera magra",
@@ -98,7 +104,8 @@
 "ternera",
 "filete de ternera",
 "solomillo de ternera"
-]
+],
+"mx": 300
 },
 {
 "n": "Carne picada de ternera (5 % grasa)",
@@ -113,7 +120,8 @@
 "picada de ternera",
 "picada ternera",
 "picada vacuno"
-]
+],
+"mx": 300
 },
 {
 "n": "Lomo de cerdo",
@@ -128,7 +136,8 @@
 "lomo cerdo",
 "lomo",
 "cerdo"
-]
+],
+"mx": 300
 },
 {
 "n": "Solomillo de cerdo",
@@ -141,7 +150,8 @@
 "sw": true,
 "al": [
 "solomillo cerdo"
-]
+],
+"mx": 300
 },
 {
 "n": "Secreto de cerdo",
@@ -156,7 +166,8 @@
 "secreto",
 "secreto cerdo",
 "secreto de cerdo blanco"
-]
+],
+"mx": 300
 },
 {
 "n": "Secreto ibérico",
@@ -170,7 +181,8 @@
 "al": [
 "secreto iberico",
 "secreto de cerdo iberico"
-]
+],
+"mx": 300
 },
 {
 "n": "Pluma ibérica",
@@ -185,7 +197,8 @@
 "pluma",
 "pluma iberica",
 "pluma de cerdo"
-]
+],
+"mx": 300
 },
 {
 "n": "Presa / aguja de cerdo",
@@ -202,7 +215,8 @@
 "aguja de cerdo",
 "cabezada",
 "cinta de cerdo"
-]
+],
+"mx": 300
 },
 {
 "n": "Chuleta de cerdo",
@@ -217,7 +231,8 @@
 "chuleta",
 "chuletas de cerdo",
 "chuleta de aguja"
-]
+],
+"mx": 300
 },
 {
 "n": "Costillas de cerdo",
@@ -233,7 +248,8 @@
 "costillas",
 "costilla de cerdo",
 "costillar de cerdo"
-]
+],
+"mx": 300
 },
 {
 "n": "Panceta de cerdo",
@@ -261,7 +277,8 @@
 "sw": true,
 "al": [
 "pescado blanco"
-]
+],
+"mx": 400
 },
 {
 "n": "Bacalao fresco",
@@ -274,7 +291,8 @@
 "sw": true,
 "al": [
 "bacalao"
-]
+],
+"mx": 400
 },
 {
 "n": "Dorada",
@@ -285,7 +303,8 @@
 "fib": 0,
 "src": "Tablas Moreiras 2013 (ficha MAPA)",
 "sw": true,
-"al": []
+"al": [],
+"mx": 400
 },
 {
 "n": "Lubina",
@@ -296,7 +315,8 @@
 "fib": 0,
 "src": "Tablas Moreiras 2013 (ficha MAPA)",
 "sw": true,
-"al": []
+"al": [],
+"mx": 400
 },
 {
 "n": "Rape",
@@ -307,7 +327,8 @@
 "fib": 0.0,
 "src": "USDA: Fish, monkfish, raw",
 "sw": true,
-"al": []
+"al": [],
+"mx": 400
 },
 {
 "n": "Salmón",
@@ -320,7 +341,8 @@
 "sw": true,
 "al": [
 "salmon"
-]
+],
+"mx": 300
 },
 {
 "n": "Caballa",
@@ -331,7 +353,8 @@
 "fib": 0.0,
 "src": "USDA: Fish, mackerel, Atlantic, raw",
 "sw": true,
-"al": []
+"al": [],
+"mx": 300
 },
 {
 "n": "Boquerón",
@@ -345,7 +368,8 @@
 "al": [
 "boquerones",
 "anchoa fresca"
-]
+],
+"mx": 400
 },
 {
 "n": "Atún fresco",
@@ -359,7 +383,8 @@
 "al": [
 "atún rojo",
 "bonito"
-]
+],
+"mx": 300
 },
 {
 "n": "Atún al natural (escurrido)",
@@ -376,7 +401,8 @@
 "atún",
 "atun",
 "lata de atún"
-]
+],
+"mx": 200
 },
 {
 "n": "Sepia",
@@ -390,7 +416,8 @@
 "al": [
 "calamar",
 "choco"
-]
+],
+"mx": 400
 },
 {
 "n": "Pulpo",
@@ -401,7 +428,8 @@
 "fib": 0.0,
 "src": "USDA: Mollusks, octopus, common, raw",
 "sw": true,
-"al": []
+"al": [],
+"mx": 400
 },
 {
 "n": "Gambas / langostinos",
@@ -417,7 +445,8 @@
 "langostino",
 "gambas",
 "langostinos"
-]
+],
+"mx": 250
 },
 {
 "n": "Mejillones",
@@ -430,7 +459,8 @@
 "sw": true,
 "al": [
 "mejillón"
-]
+],
+"mx": 300
 },
 {
 "n": "Huevos",
@@ -448,7 +478,8 @@
 "ud": [
 55,
 "huevo M"
-]
+],
+"mx": 220
 },
 {
 "n": "Huevos S",
@@ -468,7 +499,8 @@
 "ud": [
 45,
 "huevo S"
-]
+],
+"mx": 220
 },
 {
 "n": "Huevos L",
@@ -488,7 +520,8 @@
 "ud": [
 62,
 "huevo L"
-]
+],
+"mx": 220
 },
 {
 "n": "Huevos XL",
@@ -508,7 +541,8 @@
 "ud": [
 70,
 "huevo XL"
-]
+],
+"mx": 220
 },
 {
 "n": "Claras de huevo",
@@ -526,7 +560,8 @@
 "ud": [
 33,
 "clara"
-]
+],
+"mx": 300
 },
 {
 "n": "Jamón cocido extra",
@@ -541,7 +576,8 @@
 "jamón cocido",
 "jamon cocido",
 "jamón york"
-]
+],
+"mx": 150
 },
 {
 "n": "Pechuga de pavo (fiambre)",
@@ -557,7 +593,8 @@
 "lonchas de pavo",
 "fiambre de pavo",
 "pechuga pavo fiambre"
-]
+],
+"mx": 150
 },
 {
 "n": "Jamón serrano",
@@ -572,7 +609,8 @@
 "jamon serrano",
 "jamon",
 "jamón"
-]
+],
+"mx": 80
 },
 {
 "n": "Tofu firme",
@@ -585,7 +623,8 @@
 "sw": true,
 "al": [
 "tofu"
-]
+],
+"mx": 250
 },
 {
 "n": "Proteína whey",
@@ -615,7 +654,8 @@
 "griego 0%",
 "yogur griego",
 "griego"
-]
+],
+"mx": 250
 },
 {
 "n": "Yogur +Proteínas natural (Hacendado)",
@@ -634,7 +674,8 @@
 "yogur de proteínas",
 "yogur +proteínas",
 "+proteínas"
-]
+],
+"mx": 250
 },
 {
 "n": "Yogur natural",
@@ -647,7 +688,8 @@
 "sw": true,
 "al": [
 "yogur"
-]
+],
+"mx": 250
 },
 {
 "n": "Yogur natural desnatado",
@@ -662,7 +704,8 @@
 "yogur desnatado",
 "yogur natural 0",
 "yogur 0"
-]
+],
+"mx": 250
 },
 {
 "n": "Queso fresco batido 0%",
@@ -676,7 +719,8 @@
 "al": [
 "queso batido",
 "queso fresco batido"
-]
+],
+"mx": 300
 },
 {
 "n": "Queso fresco de Burgos 0%",
@@ -690,7 +734,8 @@
 "al": [
 "burgos 0%",
 "queso burgos"
-]
+],
+"mx": 150
 },
 {
 "n": "Skyr natural",
@@ -703,7 +748,8 @@
 "sw": true,
 "al": [
 "skyr"
-]
+],
+"mx": 250
 },
 {
 "n": "Queso fresco",
@@ -716,7 +762,8 @@
 "sw": true,
 "al": [
 "queso fresco tipo burgos"
-]
+],
+"mx": 150
 },
 {
 "n": "Requesón",
@@ -729,7 +776,8 @@
 "sw": true,
 "al": [
 "cottage"
-]
+],
+"mx": 200
 },
 {
 "n": "Leche semidesnatada",
@@ -742,7 +790,8 @@
 "sw": true,
 "al": [
 "leche"
-]
+],
+"mx": 300
 },
 {
 "n": "Leche desnatada",
@@ -755,7 +804,8 @@
 "sw": true,
 "al": [
 "leche desnatada"
-]
+],
+"mx": 300
 },
 {
 "n": "Kéfir",
@@ -768,7 +818,8 @@
 "sw": true,
 "al": [
 "kefir"
-]
+],
+"mx": 300
 },
 {
 "n": "Arroz (crudo)",
@@ -782,7 +833,8 @@
 "al": [
 "arroz",
 "arroz blanco"
-]
+],
+"mx": 120
 },
 {
 "n": "Arroz basmati (crudo)",
@@ -796,7 +848,8 @@
 "al": [
 "arroz basmati",
 "basmati"
-]
+],
+"mx": 120
 },
 {
 "n": "Arroz integral (crudo)",
@@ -809,7 +862,8 @@
 "sw": true,
 "al": [
 "arroz integral"
-]
+],
+"mx": 120
 },
 {
 "n": "Arroz cocido",
@@ -822,7 +876,8 @@
 "sw": true,
 "al": [
 "arroz hervido"
-]
+],
+"mx": 350
 },
 {
 "n": "Pasta (cruda)",
@@ -838,7 +893,8 @@
 "macarrones",
 "espaguetis",
 "fideos"
-]
+],
+"mx": 125
 },
 {
 "n": "Pasta integral (cruda)",
@@ -851,7 +907,8 @@
 "sw": true,
 "al": [
 "pasta integral"
-]
+],
+"mx": 125
 },
 {
 "n": "Pasta cocida",
@@ -862,7 +919,8 @@
 "fib": 1.8,
 "src": "USDA: Pasta, cooked, enriched, without added salt",
 "sw": true,
-"al": []
+"al": [],
+"mx": 350
 },
 {
 "n": "Patata (cruda)",
@@ -876,7 +934,8 @@
 "al": [
 "patata",
 "patatas"
-]
+],
+"mx": 450
 },
 {
 "n": "Patata cocida",
@@ -890,7 +949,8 @@
 "al": [
 "patata hervida",
 "patata asada"
-]
+],
+"mx": 400
 },
 {
 "n": "Boniato (crudo)",
@@ -904,7 +964,8 @@
 "al": [
 "boniato",
 "batata"
-]
+],
+"mx": 400
 },
 {
 "n": "Boniato asado",
@@ -917,7 +978,8 @@
 "sw": true,
 "al": [
 "boniato cocido"
-]
+],
+"mx": 350
 },
 {
 "n": "Avena en copos",
@@ -932,7 +994,8 @@
 "avena",
 "copos de avena",
 "harina de avena"
-]
+],
+"mx": 100
 },
 {
 "n": "Pan integral",
@@ -948,7 +1011,8 @@
 "base integral",
 "base de pizza integral",
 "tostada integral"
-]
+],
+"mx": 150
 },
 {
 "n": "Pan blanco (barra)",
@@ -963,7 +1027,8 @@
 "pan",
 "barra de pan",
 "pan de masa madre"
-]
+],
+"mx": 150
 },
 {
 "n": "Pan tostado integral",
@@ -978,7 +1043,8 @@
 "tostadas",
 "tostada integral",
 "biscotes"
-]
+],
+"mx": 80
 },
 {
 "n": "Tortitas de arroz",
@@ -996,7 +1062,8 @@
 "ud": [
 8,
 "tortita"
-]
+],
+"mx": 40
 },
 {
 "n": "Quinoa (cruda)",
@@ -1009,7 +1076,8 @@
 "sw": true,
 "al": [
 "quinoa"
-]
+],
+"mx": 120
 },
 {
 "n": "Cuscús (crudo)",
@@ -1023,7 +1091,8 @@
 "al": [
 "cuscus",
 "cuscús"
-]
+],
+"mx": 120
 },
 {
 "n": "Lentejas cocidas",
@@ -1037,7 +1106,8 @@
 "al": [
 "lentejas",
 "legumbre"
-]
+],
+"mx": 300
 },
 {
 "n": "Lentejas (crudas)",
@@ -1050,7 +1120,8 @@
 "sw": true,
 "al": [
 "lentejas secas"
-]
+],
+"mx": 100
 },
 {
 "n": "Garbanzos cocidos",
@@ -1063,7 +1134,8 @@
 "sw": true,
 "al": [
 "garbanzos"
-]
+],
+"mx": 300
 },
 {
 "n": "Alubias cocidas",
@@ -1077,7 +1149,8 @@
 "al": [
 "alubias",
 "judías blancas"
-]
+],
+"mx": 300
 },
 {
 "n": "Aceite de oliva",
@@ -1092,7 +1165,8 @@
 "aove",
 "aceite de oliva virgen extra",
 "aceite"
-]
+],
+"mx": 20
 },
 {
 "n": "Nueces",
@@ -1105,7 +1179,8 @@
 "sw": true,
 "al": [
 "nuez"
-]
+],
+"mx": 40
 },
 {
 "n": "Almendras",
@@ -1119,7 +1194,8 @@
 "al": [
 "almendra",
 "frutos secos"
-]
+],
+"mx": 40
 },
 {
 "n": "Avellanas",
@@ -1130,7 +1206,8 @@
 "fib": 9.7,
 "src": "USDA: Nuts, hazelnuts or filberts",
 "sw": true,
-"al": []
+"al": [],
+"mx": 40
 },
 {
 "n": "Pistachos",
@@ -1141,7 +1218,8 @@
 "fib": 10.6,
 "src": "USDA: Nuts, pistachio nuts, raw",
 "sw": true,
-"al": []
+"al": [],
+"mx": 40
 },
 {
 "n": "Cacahuetes",
@@ -1154,7 +1232,8 @@
 "sw": true,
 "al": [
 "cacahuete"
-]
+],
+"mx": 40
 },
 {
 "n": "Crema de cacahuete",
@@ -1167,7 +1246,8 @@
 "sw": true,
 "al": [
 "mantequilla de cacahuete"
-]
+],
+"mx": 35
 },
 {
 "n": "Aguacate",
@@ -1178,7 +1258,8 @@
 "fib": 6.7,
 "src": "USDA: Avocados, raw, all commercial varieties",
 "sw": true,
-"al": []
+"al": [],
+"mx": 150
 },
 {
 "n": "Semillas de chía",
@@ -1192,7 +1273,8 @@
 "al": [
 "chía",
 "chia"
-]
+],
+"mx": 30
 },
 {
 "n": "Mozzarella",
@@ -1205,7 +1287,8 @@
 "sw": true,
 "al": [
 "mozarella"
-]
+],
+"mx": 125
 },
 {
 "n": "Queso curado",
@@ -1219,7 +1302,8 @@
 "al": [
 "queso viejo",
 "manchego curado"
-]
+],
+"mx": 50
 },
 {
 "n": "Chocolate negro 70-85 %",
@@ -1233,7 +1317,8 @@
 "al": [
 "chocolate negro",
 "chocolate"
-]
+],
+"mx": 30
 },
 {
 "n": "Leche de coco ligera",
@@ -1266,7 +1351,8 @@
 "ud": [
 120,
 "plátano"
-]
+],
+"rc": 120
 },
 {
 "n": "Manzana",
@@ -1281,7 +1367,8 @@
 "ud": [
 150,
 "manzana"
-]
+],
+"rc": 150
 },
 {
 "n": "Pera",
@@ -1292,7 +1379,8 @@
 "fib": 3.1,
 "src": "USDA: Pears, raw",
 "sw": true,
-"al": []
+"al": [],
+"rc": 150
 },
 {
 "n": "Kiwi",
@@ -1307,7 +1395,8 @@
 "ud": [
 75,
 "kiwi"
-]
+],
+"rc": 150
 },
 {
 "n": "Naranja",
@@ -1322,7 +1411,8 @@
 "ud": [
 150,
 "naranja"
-]
+],
+"rc": 150
 },
 {
 "n": "Fresas",
@@ -1333,7 +1423,8 @@
 "fib": 2.0,
 "src": "USDA: Strawberries, raw",
 "sw": true,
-"al": []
+"al": [],
+"rc": 150
 },
 {
 "n": "Arándanos",
@@ -1346,7 +1437,8 @@
 "sw": true,
 "al": [
 "frutos rojos"
-]
+],
+"rc": 125
 },
 {
 "n": "Melón",
@@ -1357,7 +1449,8 @@
 "fib": 0.9,
 "src": "USDA: Melons, cantaloupe, raw",
 "sw": true,
-"al": []
+"al": [],
+"rc": 250
 },
 {
 "n": "Sandía",
@@ -1368,7 +1461,8 @@
 "fib": 0.4,
 "src": "USDA: Watermelon, raw",
 "sw": true,
-"al": []
+"al": [],
+"rc": 250
 },
 {
 "n": "Piña",
@@ -1379,7 +1473,8 @@
 "fib": 1.4,
 "src": "USDA: Pineapple, raw, all varieties",
 "sw": true,
-"al": []
+"al": [],
+"rc": 150
 },
 {
 "n": "Mango",
@@ -1390,7 +1485,8 @@
 "fib": 1.6,
 "src": "USDA: Mangos, raw",
 "sw": true,
-"al": []
+"al": [],
+"rc": 150
 },
 {
 "n": "Uvas",
@@ -1401,7 +1497,8 @@
 "fib": 0.9,
 "src": "USDA: Grapes, raw",
 "sw": true,
-"al": []
+"al": [],
+"rc": 120
 },
 {
 "n": "Dátiles",
@@ -1412,7 +1509,8 @@
 "fib": 6.7,
 "src": "USDA: Dates, medjool",
 "sw": true,
-"al": []
+"al": [],
+"rc": 30
 },
 {
 "n": "Fruta variada",
@@ -1426,7 +1524,8 @@
 "al": [
 "fruta",
 "pieza de fruta"
-]
+],
+"rc": 150
 },
 {
 "n": "Mix frutos rojos ultracongelado",
@@ -1444,7 +1543,8 @@
 "frutos del bosque",
 "mezcla de frutos rojos",
 "berries"
-]
+],
+"rc": 150
 },
 {
 "n": "Verdura variada",
@@ -1519,7 +1619,8 @@
 "fib": 2.1,
 "src": "USDA: Lettuce, cos or romaine, raw",
 "sw": true,
-"al": []
+"al": [],
+"mx": 150
 },
 {
 "n": "Pimiento rojo",
@@ -1643,7 +1744,8 @@
 "al": [
 "bebida de avena",
 "leche de avena"
-]
+],
+"mx": 300
 },
 {
 "n": "Pepino",
@@ -1654,7 +1756,8 @@
 "fib": 0.5,
 "src": "USDA: Cucumber, with peel, raw",
 "sw": true,
-"al": []
+"al": [],
+"mx": 200
 },
 {
 "n": "Almejas",

@@ -3190,8 +3190,15 @@
 "f": 0,
 "fib": 1.9,
 "src": "BEDCA: Mandarina (id 2229)",
-"sw": false,
-"al": []
+"sw": true,
+"al": [
+   "mandarinas"
+  ],
+  "ud": [
+   75,
+   "mandarina"
+  ],
+  "rc": 150
 },
 {
 "n": "Melocotón",

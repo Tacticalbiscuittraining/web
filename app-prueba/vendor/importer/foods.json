@@ -900,10 +900,10 @@
 "n": "Pasta integral (cruda)",
 "g": "c",
 "p": 13.9,
-"c": 60.6,
+"c": 64.2,
 "f": 2.5,
 "fib": 9.2,
-"src": "USDA SR28: Pasta, whole-wheat, dry (P 13,9 / HC 71,9 / fibra 9,2 / G 2,5)",
+"src": "USDA FDC 169738: Pasta, whole-wheat, dry (P 13,9 / HC 73,4 / fibra 9,2 / G 2,5)",
 "sw": true,
 "al": [
 "pasta integral"
@@ -1894,11 +1894,11 @@
 {
 "n": "Chorizo",
 "g": "p",
-"p": 27.0,
+"p": 24.0,
 "c": 1.9,
-"f": 23.1,
+"f": 36.0,
 "fib": 0,
-"src": "BEDCA: Chorizo (id 2264)",
+"src": "CIQUAL 2025 (ANSES): chorizo curado (P 24 / G 36, ~425 kcal); BEDCA daba G 23,1 (322 kcal), muy por debajo de un chorizo curado normal",
 "sw": false,
 "al": []
 },
@@ -2572,11 +2572,11 @@
 {
 "n": "Guisantes cocidos",
 "g": "c",
-"p": 6.0,
-"c": 6.9,
-"f": 0.9,
-"fib": 7.3,
-"src": "BEDCA: Guisante, congelado, hervido (id 1045)",
+"p": 5.2,
+"c": 9.8,
+"f": 0.3,
+"fib": 4.5,
+"src": "USDA SR28 11313: Peas, green, frozen, boiled, drained (P 5,15 / HC 14,26 / fibra 4,5 / G 0,27); BEDCA daba HC 6,9",
 "sw": false,
 "al": []
 },
@@ -3367,11 +3367,11 @@
 {
 "n": "Brócoli cocido",
 "g": "v",
-"p": 3.1,
-"c": 1.1,
-"f": 0.8,
-"fib": 0.7,
-"src": "BEDCA: Brécol, hervido (id 2372)",
+"p": 2.4,
+"c": 3.9,
+"f": 0.4,
+"fib": 3.3,
+"src": "USDA SR28 11091: Broccoli, cooked, boiled, drained (P 2,38 / HC 7,18 / fibra 3,3 / G 0,41); BEDCA daba HC 1,1",
 "sw": false,
 "al": []
 },
@@ -3869,11 +3869,11 @@
 {
 "n": "Kétchup",
 "g": "x",
-"p": 3.4,
-"c": 21.7,
-"f": 0.2,
-"fib": 0.9,
-"src": "BEDCA: Ketchup (id 2605)",
+"p": 1.0,
+"c": 27.1,
+"f": 0.1,
+"fib": 0.3,
+"src": "USDA SR28 11935: Catsup (P 1,04 / HC 27,4 / fibra 0,3 / G 0,1); BEDCA daba P 3,4",
 "sw": false,
 "al": []
 },

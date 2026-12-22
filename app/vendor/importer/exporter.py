@@ -120,16 +120,22 @@ def g_of(i):
     g = i.get('g')
     return fnum(g, 0) if g not in (None, '') else ''
 
+def u_of(i):
+    # 22 dic: la leche o el aceite en ml salían «300 g» en el Word aunque la app pone «300 ml»
+    return (i.get('u') or 'g').strip() or 'g'
+
 def meal_compact(m):
-    its = [('%s g %s' % (g_of(i), i.get('food', ''))).strip() for i in m.get('items', []) if i.get('food')]
+    its = [('%s %s %s' % (g_of(i), u_of(i), i.get('food', ''))).strip() for i in m.get('items', []) if i.get('food')]
     return ' + '.join(its)
 
 def meal_menu(m):
     """Celda del menú semanal: plato y alimentos (como en tus planes: 1.ª línea el plato, luego cantidades)."""
-    its = [('%s g %s' % (g_of(i), i.get('food', ''))).strip() for i in m.get('items', []) if i.get('food')]
+    its = [('%s %s %s' % (g_of(i), u_of(i), i.get('food', ''))).strip() for i in m.get('items', []) if i.get('food')]
     dish = (m.get('dish') or '').strip()
-    if dish: return '\n'.join([dish] + its)
-    return ' + '.join(its) or '—'
+    # 22 dic: la nota de la comida («Sin sal añadida») no salía en el Word; va en su línea y el importador la recupera
+    nota = ['Nota: ' + x.strip() for x in (m.get('note') or '').split('\n') if x.strip()]
+    if dish: return '\n'.join([dish] + its + nota)
+    return '\n'.join([' + '.join(its) or '—'] + nota)
 
 def fill_plan(J):
     import docx
@@ -171,8 +177,9 @@ def fill_plan(J):
                 if lab in kv and kv[lab] not in (None, ''): set_cell(cs[i + 1], kv[lab], R[0])
         elif h == 'PESO ACTUAL':
             cs = cells(R[1])
-            for c, v in zip(cs, [fnum(wt), fnum(d.get('goalW')), thousands(d.get('bmr')) if d.get('bmr') else '', thousands(d.get('tdee')) if d.get('tdee') else '']):
+            for c, v in zip(cs, [fnum(wt) if wt else '', fnum(d.get('goalW')), thousands(d.get('bmr')) if d.get('bmr') else '', thousands(d.get('tdee')) if d.get('tdee') else '']):
                 replace_blank(c, v)
+            if not wt: set_cell(cs[0], '—', R[1])  # 22 dic: sin pesajes salía «0 kg»
         elif h == 'KCAL DÍA ENTRENO':
             cs = cells(R[1]); bal = round(avg - float(d['tdee'])) if d.get('tdee') and avg else None
             vals = [thousands(kt) if kt else '', thousands(kr) if kr else '',
@@ -228,6 +235,11 @@ def fill_plan(J):
                 cs = cells(total_row)
                 for j, v in enumerate(S[:3]): set_cell(cs[3 + j], fnum(v), total_row)
                 set_cell(cs[6], str(round(S[3])), total_row)
+            # 22 dic (repaso de descargas): en la copia del cliente no salen tomas vacías («Media mañana», «Pre-entreno»…
+            # sin nada); en la de Robert se quedan para que pueda rellenarlas y volver a subir el plan
+            if J.get('client') and ms:
+                for r in body_rows:
+                    if not ctext(cells(r)[2]): t.remove(r)
         elif h in ('DÍA', 'DIA') and len(cells(R[0])) > 2 and ctext(cells(R[0])[1]).upper().startswith('DESAYUNO') and not menu_done:
             menu_done = True
             cols = [norm_meal(ctext(c)) for c in cells(R[0])[1:]]
@@ -416,12 +428,32 @@ def fill_training(J):
         res.set('F%d' % r, w.get('vol') or ''); res.set('G%d' % r, w.get('int') or ''); res.set('H%d' % r, w.get('notes') or '')
     day_sheets = [s.get('name') for s in wb.find(qs('sheets')) if s.get('name').startswith('Día')]
     left = []
+    def ss_pairs(exs):
+        # 22 dic: superseries del editor (e.ss igual en ejercicios seguidos), como las ve el cliente (src/editor-extra.js):
+        # letra por grupo de 2 o más; solo las parejas llevan A1/A2 y 15 s tras el primero
+        out, j, k = {}, 0, 0
+        while k < len(exs):
+            s0 = exs[k].get('ss'); m = k
+            while s0 and m + 1 < len(exs) and exs[m + 1].get('ss') == s0: m += 1
+            if m > k:
+                L = chr(65 + j); j += 1
+                if m == k + 1:
+                    a, b = exs[k], exs[m]
+                    out[k] = (L + '1', 'Superserie %s1: tras cada serie, 15 s y pasa a %s.' % (L, b.get('name', '')))
+                    out[m] = (L + '2', 'Superserie %s2: tras cada serie, descansa y vuelve a %s.' % (L, a.get('name', '')))
+            k = m + 1
+        return out
+
     def fill_day(ws, d):
         exs = d['exs'][:8]
+        SS = ss_pairs(exs)
         for i, e in enumerate(exs):
             r = 10 + i
             ws.set('D%d' % r, e.get('name', '')); ws.set('E%d' % r, e.get('group') or '')
-            ws.set('F%d' % r, e.get('tempo') or ''); ws.set('G%d' % r, e.get('rest') or ''); ws.set('H%d' % r, e.get('tech') or '')
+            ssl, sst = SS.get(i, ('', ''))
+            rest = '15' if ssl.endswith('1') else (e.get('rest') or '')
+            tech = ' '.join(x for x in (sst, e.get('tech') or '') if x)
+            ws.set('F%d' % r, e.get('tempo') or ''); ws.set('G%d' % r, rest); ws.set('H%d' % r, tech)
             wk = e.get('wk') or {}
             for wi, top in enumerate((28, 41, 54, 67)):
                 rw = top + i; P = wk.get(str(wi)) or {}
@@ -429,6 +461,10 @@ def fill_training(J):
                     ws.set('E%d' % rw, numish(P.get('sets') or e.get('sets'))); ws.set('F%d' % rw, numish(e.get('reps')))
                 elif P.get('sets'):
                     ws.set('E%d' % rw, numish(P['sets']))
+                elif (wk.get(str(wi - 1)) or {}).get('sets') and str(wk[str(wi - 1)]['sets']) != str(e.get('sets') or ''):
+                    # 22 dic: la plantilla arrastra las series de la semana anterior (=E41), pero en la app la semana sin cambio
+                    # vuelve a las de la fila: si la S2 lleva 4 series, la S3 salía con 4 en el Excel y con 3 en la app
+                    ws.set('E%d' % rw, numish(e.get('sets')))
                 kg = P.get('kg') if P.get('kg') not in (None, '') else e.get('kg')
                 if kg not in (None, ''):
                     ws.set('G%d' % rw, 'RIR' if kg == 'Según RIR' else 'BW' if kg == 'Peso corporal' else numish(kg))

@@ -319,7 +319,12 @@ def parse_plan(path):
                 day = []
                 for mname, cell in zip(cols, r[1:]):
                     lines = [x.strip() for x in cell.split('\n') if x.strip()]
-                    if not lines or lines[0] in ('—', '-'): continue
+                    # 22 dic: la nota de la comida (la escribe la descarga del panel como «Nota: …» en la última línea)
+                    mnotes = [re.sub(r'^Notas?\s*:\s*', '', x, flags=re.I) for x in lines if re.match(r'^Notas?\s*:', x, re.I)]
+                    lines = [x for x in lines if not re.match(r'^Notas?\s*:', x, re.I)]
+                    if not lines or lines[0] in ('—', '-'):
+                        if mnotes: day.append({'id': nid(), 'name': mname, 'dish': '', 'time': '', 'note': ' · '.join(mnotes), 'items': []})
+                        continue
                     dish, items, notes = lines[0], [], []
                     # también texto libre con cantidades: «Tostada de pan integral (40g) con aguacate (70g) y pavo (80g)»
                     if len(lines) == 1 and ('+' in lines[0] or ',' in lines[0] or re.match(r'^\d', lines[0]) or re.search(r'\d\s*(?:g|ml)\b', lines[0], re.I)):
@@ -333,7 +338,7 @@ def parse_plan(path):
                         if it is None: continue
                         if 'note' in it: notes.append(it['note'])
                         else: items.append(it)
-                    day.append({'id': nid(), 'name': mname, 'dish': dish, 'time': '', 'note': ' · '.join(notes), 'items': items})
+                    day.append({'id': nid(), 'name': mname, 'dish': dish, 'time': '', 'note': ' · '.join(notes + mnotes), 'items': items})
                 week.append(day)
         elif h.startswith('GRUPO'):
             exch = []
@@ -378,6 +383,23 @@ def parse_plan(path):
                     if m['items'] and not m.get('_cal') and mok(m): check(m['items'], sm[m['name']]['tot'], '%s (%s)' % (m['name'], 'entreno' if key == 'train' else 'descanso')); m['_cal'] = 1
             src = week[cand[0]]
             types[key] = {'meals': [dict({k: v for k, v in m.items() if k != '_cal'}, id=nid(), items=[dict(it, id=nid()) for it in m['items']]) for m in src]}
+        if ('train' in types) != ('rest' in types) and len(week) == 7:
+            # 22 dic: solo se encontró uno de los dos días tipo (p. ej. un menú distinto cada día de descanso): el otro se perdía
+            # entero. Se rehace con la estructura del día si trae cantidades; si no, con el primer día marcado de ese tipo.
+            key = 'rest' if 'train' in types else 'train'
+            sm = struct.get(key) or {}
+            di = next((i for i in range(7) if week[i] and marks[i] == (1 if key == 'train' else 0)), None)
+            if sm and all(re.search(r'\d', v['text'] or '') for v in sm.values()):
+                # la estructura de ese día ya trae cada toma con sus cantidades («200 ml Bebida de soja + 30 g Pan»): se usa tal cual
+                ms = []
+                for nm, v in sm.items():
+                    r0 = len(REPORT); dish, items, notes = parse_compact(v['text']); del REPORT[r0:]
+                    ms.append({'id': nid(), 'name': nm, 'dish': dish, 'time': '', 'note': ' · '.join(notes), 'items': items})
+                types[key] = {'meals': ms}
+                REPORT[:] = [x for x in REPORT if x != 'No encuentro el día del menú que corresponde a la estructura de %s' % ('entreno' if key == 'train' else 'descanso')]
+            elif di is not None:
+                types[key] = {'meals': [dict(m, id=nid(), items=[dict(it, id=nid()) for it in m['items']]) for m in week[di]]}
+                REPORT[:] = [x for x in REPORT if x != 'No encuentro el día del menú que corresponde a la estructura de %s' % ('entreno' if key == 'train' else 'descanso')]
         if 'train' not in types and 'rest' not in types and len(week) == 7:
             # sin día modelo: el lunes hace de día de entreno y el domingo de descanso (los objetivos de kcal salen del plan)
             for key, di in (('train', 0), ('rest', 6)):
@@ -401,6 +423,11 @@ def parse_plan(path):
                 o = MEALS.index(nm) if nm in MEALS else len(MEALS)
                 at = next((i for i, m in enumerate(ty['meals']) if (MEALS.index(m['name']) if m['name'] in MEALS else -1) > o), len(ty['meals']))
                 ty['meals'].insert(at, {'id': nid(), 'name': nm, 'dish': dish, 'time': '', 'note': ' · '.join(notes), 'items': items})
+        # 22 dic: la hora de cada toma (columna HORA de la estructura del día) se perdía al importar
+        for k, ty in types.items():
+            sm = struct.get('train' if k == 'train' or (k[:1] == 'd' and k[1:].isdigit() and marks[int(k[1:])] == 1) else 'rest') or struct.get('train') or struct.get('rest') or {}
+            for m in ty['meals']:
+                if not m.get('time') and sm.get(m['name'], {}).get('time'): m['time'] = str(sm[m['name']]['time']).strip()
         for k, ty in types.items():
             K = sum(4 * i['p'] + 4 * i['c'] + 9 * i['f'] for m in ty['meals'] for i in m['items'])
             ty['kcal'] = round(K); ty['p'] = round(sum(i['p'] for m in ty['meals'] for i in m['items']))
@@ -531,6 +558,13 @@ def parse_training(path):
             if not name: continue
             exs.append({'id': nid(), 'name': str(name).strip(), 'sets': '', 'reps': '', 'kg': '', 'rest': norm_rest(v('G%d' % r)), '_n': v('B%d' % r), 'tempo': str(v('F%d' % r) or ''), 'tech': str(v('H%d' % r) or ''), 'wk': {}})
         if not exs: continue
+        # 22 dic: superseries que escribe la descarga del panel («Superserie A1: tras cada serie, 15 s y pasa a …»): vuelven a ser
+        # una superserie (e.ss) y la frase no se queda pegada a la técnica (si no, cada vuelta Excel → app la duplicaba)
+        for e in exs:
+            m = re.match(r'^Superserie ([A-Z])([12]): tras cada serie, [^.]*\.\s*', e['tech'])
+            if m: e['tech'] = e['tech'][m.end():]; e['ss'] = 'ss' + m.group(1)
+        for k, e in enumerate(exs):
+            if e.get('ss') and not any(x.get('ss') == e['ss'] for x in exs[max(0, k - 1):k] + exs[k + 1:k + 2]): e.pop('ss')
         byname = {e['name']: e for e in exs}
         warm = [str(v('B%d' % r)) for r in range(20, 23) if v('B%d' % r)]
         cool = [str(v('B%d' % r)) for r in range(89, 92) if v('B%d' % r)]
@@ -961,6 +995,22 @@ def build(plan=None, entreno=None, carrera=None, comp=None, ficha=None, extra=No
         for k, v in extra.items():
             if isinstance(v, dict) and isinstance(data.get(k), dict): data[k].update(v)
             else: data[k] = v
+    # 22 dic: un archivo que no es la plantilla (una carta, un Excel de gastos, la plantilla en blanco) salía «leído» con la
+    # dieta o el entreno vacíos y, al aplicarlo, dejaba al cliente sin plan. Lo vacío no se importa y se dice por qué.
+    D = data.get('diet')
+    if plan and D is not None and not any(m.get('items') or re.sub(r'[—\-\s]', '', m.get('dish') or '') for t in (D.get('types') or {}).values() for m in t.get('meals') or []):
+        warn('El Word no tiene ninguna comida: no he usado la dieta')
+        for k in ('diet', 'goal', 'phase', 'review'): data.pop(k, None)
+    T = data.get('training')
+    if entreno and T is not None and not T.get('days'):
+        warn('El Excel no tiene ningún ejercicio: no he usado el entrenamiento')
+        for k in ('training', 'log', 'chk'): data.pop(k, None)
+    C = data.get('comp')
+    if comp and C is not None and not data.get('weights') and not C.get('revs') and not C.get('altura'):
+        warn('El Excel de composición corporal no tiene medidas: no lo he usado')
+        data.pop('comp', None); data.pop('weights', None)
+    if extra is None and not any(k in data for k in ('diet', 'training', 'run', 'comp', 'int')):
+        raise ValueError('No encuentro comidas, ejercicios ni medidas en estos archivos. ¿Son tus plantillas de Word y Excel?')
     if name: data['name'] = name
     out = {'tbImport': 1, 'version': 1, 'created': dt.datetime.now().isoformat(timespec='seconds'), 'name': name, 'data': data}
     return out, list(dict.fromkeys(REPORT))

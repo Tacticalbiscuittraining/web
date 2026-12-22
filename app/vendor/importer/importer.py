@@ -28,6 +28,8 @@ def num(s):
 # USDA FoodData Central + tablas españolas (Moreiras/MAPA) + etiquetas de supermercado.
 # Valores por 100 g de porción comestible; HC = hidratos disponibles (sin fibra).
 import os, unicodedata
+# 22 dic: el aceite en ml pesa menos (densidad); igual que ML_D en mockup/v7/data_head.js
+ML_D = {'Aceite de oliva': 0.91, 'Aceite de girasol': 0.92, 'Aceite de coco': 0.92}
 FOODDB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'src', 'foods.json'), encoding='utf-8'))
 def _n(t):
     t = unicodedata.normalize('NFD', t.lower())
@@ -141,7 +143,8 @@ def parse_free(cell):
                 x = next((x for x in FOODDB if x['n'] == RAW_OF[f[1]]), None)
                 if x: f = (x['n'], x['n'], [x['p'], x['c'], x['f']])
             disp, ref, per = f
-            it = {'id': nid(), 'food': disp, 'g': g, 'p': r1(per[0] * g / 100), 'c': r1(per[1] * g / 100), 'f': r1(per[2] * g / 100), 'ref': ref, 'alt': '', '_src': name or disp}
+            ge = g * ML_D.get(ref, 1) if unit == 'ml' else g
+            it = {'id': nid(), 'food': disp, 'g': g, 'p': r1(per[0] * ge / 100), 'c': r1(per[1] * ge / 100), 'f': r1(per[2] * ge / 100), 'ref': ref, 'alt': '', '_src': name or disp}
             if unit == 'ml': it['u'] = 'ml'
             items.append(it)
         nm2 = re.sub(r'\s*\(.*\)$', '', items[-1]['food']).lower() if items[-1].get('ref') else name.lower()
@@ -184,7 +187,8 @@ def parse_item(line):
     if re.search(r'duro', name, re.I): disp = 'Huevo duro'
     if re.search(r'plancha', name, re.I) and ref == 'Huevos': disp = 'Huevo a la plancha'
     if re.search(r'tostad', name, re.I): disp += ' tostado'
-    it = {'id': nid(), 'food': disp, 'g': g, 'p': r1(per[0] * g / 100), 'c': r1(per[1] * g / 100), 'f': r1(per[2] * g / 100), 'ref': ref, 'alt': ''}
+    ge = g * ML_D.get(ref, 1) if unit == 'ml' else g
+    it = {'id': nid(), 'food': disp, 'g': g, 'p': r1(per[0] * ge / 100), 'c': r1(per[1] * ge / 100), 'f': r1(per[2] * ge / 100), 'ref': ref, 'alt': ''}
     it['_src'] = name
     if unit == 'ml': it['u'] = 'ml'
     return it

@@ -970,11 +970,11 @@
 {
 "n": "Boniato asado",
 "g": "c",
-"p": 1.6,
-"c": 14.9,
-"f": 0.4,
-"fib": 3.1,
-"src": "USDA: Sweet potato, baked, no added fat",
+"p": 2.0,
+"c": 17.4,
+"f": 0.2,
+"fib": 3.3,
+"src": "USDA SR28 11508: Sweet potato, cooked, baked in skin, flesh, without salt (HC 20,7 − fibra 3,3). Antes 14,9 g HC (FNDDS), menos que en crudo",
 "sw": true,
 "al": [
 "boniato cocido"
@@ -2129,11 +2129,11 @@
 {
 "n": "Pollo asado con piel",
 "g": "p",
-"p": 32.6,
+"p": 27.3,
 "c": 0,
-"f": 5.0,
+"f": 13.6,
 "fib": 0,
-"src": "BEDCA: Pollo, entero, con piel, asado (id 980)",
+"src": "USDA: Chicken, broilers or fryers, meat and skin, cooked, roasted. Antes BEDCA id 980 con solo 5 g de grasa",
 "sw": false,
 "al": []
 },
@@ -2338,13 +2338,16 @@
 {
 "n": "Bebida de almendra",
 "g": "k",
-"p": 14.5,
-"c": 60.0,
-"f": 5.5,
-"fib": 6.0,
-"src": "BEDCA: Leche de almendra (id 2490)",
+"p": 0.4,
+"c": 0.1,
+"f": 1.1,
+"fib": 0.4,
+"src": "Etiqueta tipo de bebida de almendra sin azúcar (Alpro sin azúcar: 13 kcal/100 ml). Antes BEDCA id 2490, que era otro producto (60 g HC, 348 kcal)",
 "sw": false,
-"al": []
+"al": [
+"leche de almendra",
+"bebida de almendras"
+]
 },
 {
 "n": "Bebida de soja",
@@ -2624,13 +2627,15 @@
 {
 "n": "Maíz dulce",
 "g": "c",
-"p": 8.4,
-"c": 85.6,
-"f": 0.9,
-"fib": 2.7,
-"src": "BEDCA: Maíz, en mazorca, crudo (id 1114)",
+"p": 3.3,
+"c": 16.7,
+"f": 1.4,
+"fib": 2.0,
+"src": "USDA: Corn, sweet, yellow, raw (HC 18,7 − fibra 2,0). Antes BEDCA id 1114, que era grano seco (85,6 g HC)",
 "sw": false,
-"al": []
+"al": [
+"maiz dulce"
+]
 },
 {
 "n": "Muesli",
@@ -2833,13 +2838,16 @@
 {
 "n": "Crema de almendras",
 "g": "f",
-"p": 4.6,
-"c": 59.7,
-"f": 13.2,
-"fib": 0.5,
-"src": "BEDCA: Crema de almendras (id 2188)",
+"p": 21.0,
+"c": 8.5,
+"f": 55.5,
+"fib": 10.3,
+"src": "USDA: Nuts, almond butter, plain, without salt added (HC 18,8 − fibra 10,3). Antes BEDCA id 2188, que era un dulce",
 "sw": false,
-"al": []
+"al": [
+"crema de almendra",
+"mantequilla de almendra"
+]
 },
 {
 "n": "Mantequilla",
@@ -3065,12 +3073,14 @@
 "n": "Semillas de lino",
 "g": "f",
 "p": 18.3,
-"c": 28.9,
+"c": 1.6,
 "f": 42.2,
 "fib": 27.3,
-"src": "BEDCA: Semilla de lino (id 2178)",
+"src": "BEDCA: Semilla de lino (id 2178); HC sin fibra (28,9 − 27,3), como el resto de la tabla",
 "sw": false,
-"al": []
+"al": [
+"linaza"
+]
 },
 {
 "n": "Sésamo",
@@ -3467,11 +3477,11 @@
 {
 "n": "Judías verdes cocidas",
 "g": "v",
-"p": 1.8,
-"c": 3.9,
-"f": 6.8,
-"fib": 2.2,
-"src": "BEDCA: Judia verde, hervida (id 2397)",
+"p": 1.9,
+"c": 4.7,
+"f": 0.3,
+"fib": 3.2,
+"src": "USDA: Beans, snap, green, cooked, boiled, drained, without salt (HC 7,9 − fibra 3,2). Antes BEDCA id 2397 con 6,8 g de grasa (rehogadas)",
 "sw": false,
 "al": []
 },
@@ -3599,13 +3609,15 @@
 {
 "n": "Altramuces",
 "g": "x",
-"p": 36.2,
-"c": 40.4,
-"f": 9.7,
-"fib": 0,
-"src": "BEDCA: Altramuz (id 2183)",
+"p": 15.6,
+"c": 7.1,
+"f": 2.9,
+"fib": 2.8,
+"src": "USDA: Lupins, mature seeds, cooked, boiled (HC 9,9 − fibra 2,8): como se comen, en salmuera. Antes BEDCA id 2183, que era la semilla seca",
 "sw": false,
-"al": []
+"al": [
+"altramuz"
+]
 },
 {
 "n": "Arroz con leche",

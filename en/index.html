@@ -101,7 +101,7 @@ section { padding-block: 96px 0; }
 /* Novedades: recetas y Garmin (14 nov) */
 .app-new { margin-top: 96px; display: grid; gap: 80px; }
 .nw { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
-.nw + .nw .nw-txt { order: 2; }
+.nw:nth-child(even) .nw-txt { order: 2; }
 .nw h3 { font-size: clamp(28px, 3.4vw, 40px); font-weight: 800; line-height: 1.1; margin: 8px 0 14px; color: var(--band-fg); }
 .nw-txt > p { color: var(--band-muted); max-width: 52ch; }
 .nw .feats { margin-top: 22px; }
@@ -109,7 +109,7 @@ section { padding-block: 96px 0; }
 .nw-ph .phone { width: 46%; max-width: 240px; }
 .nw-ph .phone:nth-child(2) { transform: translateY(28px); }
 .nw-tm { margin: 0; font-size: 12px; line-height: 1.5; color: var(--band-muted); }
-@media (max-width: 800px) { .nw { grid-template-columns: minmax(0, 1fr); gap: 28px; } .nw + .nw .nw-txt { order: 0; } }
+@media (max-width: 800px) { .nw { grid-template-columns: minmax(0, 1fr); gap: 28px; } .nw:nth-child(even) .nw-txt { order: 0; } }
 @media (max-width: 1000px) { .shots { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; } }
 
 /* Sobre mí */
@@ -442,9 +442,9 @@ html.intro, html.intro body { overflow: hidden; }
       </div>
       <div>
       <div class="phones rv" aria-label="Team Biscuit app screenshots">
-        <div class="phone"><video class="app-vid" autoplay muted loop playsinline preload="metadata" poster="img/app-video.webp?v=1" width="390" height="650" aria-label="The app in motion: Home, Training, Diet and Progress (sample client)"><source src="../img/app-video.webm?v=1" type="video/webm"><source src="../img/app-video.mp4?v=1" type="video/mp4"></video><script>(function(){var v=document.currentScript.previousElementSibling;if(!v)return;if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();return}if("IntersectionObserver"in window)new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){}):v.pause()},{threshold:.2}).observe(v)})()</script></div>
-        <div class="phone"><img src="../img/app-ent.webp?v=22" alt="Training screen" width="390" height="650"></div>
-        <div class="phone"><img src="../img/app-diet.webp?v=24" alt="Today's meal with its foods and amounts" width="390" height="650"></div>
+        <div class="phone"><video class="app-vid" autoplay muted loop playsinline preload="metadata" poster="../img/app-video.webp?v=1" width="390" height="650" aria-label="The app in motion: Home, Training, Diet and Progress (sample client)"><source src="../img/app-video.webm?v=1" type="video/webm"><source src="../img/app-video.mp4?v=1" type="video/mp4"></video><script>(function(){var v=document.currentScript.previousElementSibling;if(!v)return;if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();return}if("IntersectionObserver"in window)new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){}):v.pause()},{threshold:.2}).observe(v)})()</script></div>
+        <div class="phone"><img src="../img/app-ent.webp?v=24" alt="Training screen" width="390" height="650"></div>
+        <div class="phone"><img src="../img/app-diet.webp?v=25" alt="Today's meal with its foods and amounts" width="390" height="650"></div>
       </div>
       <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
       </div>
@@ -456,17 +456,49 @@ html.intro, html.intro body { overflow: hidden; }
       </div>
       <div class="rv">
         <div class="shots" aria-label="More app screenshots">
-          <figure class="shot"><div class="phone"><img src="../img/app-nivel.webp?v=24" alt="Rewards screen of a sample client" width="390" height="650" loading="lazy"></div><figcaption><b>My rewards</b>: your level and the lockers you unlock by training.</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="../img/app-logros.webp?v=23" alt="Achievements showcase" width="390" height="650" loading="lazy"></div><figcaption><b>Achievements and medals</b> for consistency, strength and running.</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="../img/app-comoestas.webp?v=22" alt="«How are you today?» card" width="390" height="650" loading="lazy"></div><figcaption><b>How are you today?</b> Sleep, energy and soreness in three taps.</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="../img/app-semana.webp?v=22" alt="“My week” card" width="390" height="650" loading="lazy"></div><figcaption><b>My week</b> on a card to share.</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="../img/app-temporizador.webp?v=22" alt="Rest timer" width="390" height="650" loading="lazy"></div><figcaption><b>Timed rest</b>, showing your next set.</figcaption></figure>
-          <figure class="shot"><div class="phone"><img src="../img/app-molestias.webp?v=22" alt="Aches and pains map" width="390" height="650" loading="lazy"></div><figcaption><b>Aches and pains</b>: mark the spot and I see it right away.</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="../img/app-nivel.webp?v=25" alt="Rewards screen of a sample client" width="390" height="650" loading="lazy"></div><figcaption><b>My rewards</b>: your level and the lockers you unlock by training.</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="../img/app-logros.webp?v=24" alt="Achievements showcase" width="390" height="650" loading="lazy"></div><figcaption><b>Achievements and medals</b> for consistency, strength and running.</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="../img/app-comoestas.webp?v=23" alt="«How are you today?» card" width="390" height="650" loading="lazy"></div><figcaption><b>How are you today?</b> Sleep, energy and soreness in three taps.</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="../img/app-semana.webp?v=23" alt="“My week” card" width="390" height="650" loading="lazy"></div><figcaption><b>My week</b> on a card to share.</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="../img/app-temporizador.webp?v=24" alt="Rest timer" width="390" height="650" loading="lazy"></div><figcaption><b>Timed rest</b>, showing your next set.</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="../img/app-molestias.webp?v=23" alt="Aches and pains map" width="390" height="650" loading="lazy"></div><figcaption><b>Aches and pains</b>: mark the spot and I see it right away.</figcaption></figure>
         </div>
         <p class="swipe-hint" aria-hidden="true">Swipe to see more →</p>
       </div>
     </section>
     <section class="app-new" aria-label="New in the app">
+      <div class="nw">
+        <div class="nw-txt rv">
+          <p class="eyebrow">New · Progress</p>
+          <h3>The film of your change</h3>
+          <p>Your app puts together a 30-second video of your last 12 weeks: the days you trained, week by week, your personal bests, the kilos you lifted and the kilometres you ran. With music, ready to watch, save or share.</p>
+          <ul class="feats">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Made on your phone</b>: it isn’t uploaded anywhere. It only leaves your phone if you share it.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>No scales</b>: it tells the story of the work you put in, not what you weigh.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Your progress photos, only if you want</b>: they’re off by default.</span></li>
+          </ul>
+        </div>
+        <div class="nw-ph rv">
+          <div class="phone"><video class="app-vid" autoplay muted loop playsinline preload="none" poster="../img/app-peli-poster.webp?v=1" width="390" height="650" aria-label="The film of your change for a sample client"><source src="../img/app-peli.webm?v=1" type="video/webm"><source src="../img/app-peli.mp4?v=1" type="video/mp4"></video><script>(function(){var v=document.currentScript.previousElementSibling;if(!v)return;if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause();return}if("IntersectionObserver"in window)new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){}):v.pause()},{threshold:.2}).observe(v)})()</script></div>
+          <div class="phone"><img src="../img/app-peli.webp?v=1" alt="“The film of your change” card in Progress" width="390" height="650" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="nw">
+        <div class="nw-txt rv">
+          <p class="eyebrow">New · Your plan</p>
+          <h3>A plan that learns from you</h3>
+          <p>Every week the app goes over your workouts, your logs and how you’re feeling, and prepares specific adjustments for me, each with its reason. I review them one by one and decide which to apply: nothing changes on its own. The screenshots show what I see.</p>
+          <ul class="feats">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>If you have reps to spare</b>, I raise the load when it’s time, step by step.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>If an ache won’t go away</b>, I swap what loads that area for an alternative.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>If you’re tired several days in a row</b>, I give you an easier week.</span></li>
+          </ul>
+        </div>
+        <div class="nw-ph rv">
+          <div class="phone"><img src="../img/app-aprende.webp?v=1" alt="A weekly adjustment with its reason, as I review it in a sample client’s profile" width="390" height="650" loading="lazy"></div>
+          <div class="phone"><img src="../img/app-aprende-panel.webp?v=1" alt="Weekly adjustments in my coach dashboard" width="390" height="650" loading="lazy"></div>
+        </div>
+      </div>
       <div class="nw">
         <div class="nw-txt rv">
           <p class="eyebrow">New · Nutrition</p>
@@ -479,8 +511,8 @@ html.intro, html.intro body { overflow: hidden; }
           </ul>
         </div>
         <div class="nw-ph rv">
-          <div class="phone"><img src="../img/app-receta.webp?v=14" alt="Recipe with a photo for today’s lunch" width="390" height="650" loading="lazy"></div>
-          <div class="phone"><img src="../img/app-receta-pasos.webp?v=14" alt="Recipe ingredients in grams and steps" width="390" height="650" loading="lazy"></div>
+          <div class="phone"><img src="../img/app-receta.webp?v=15" alt="Recipe with a photo for today’s lunch" width="390" height="650" loading="lazy"></div>
+          <div class="phone"><img src="../img/app-receta-pasos.webp?v=15" alt="Recipe ingredients in grams and steps" width="390" height="650" loading="lazy"></div>
         </div>
       </div>
       <div class="nw">
@@ -495,8 +527,8 @@ html.intro, html.intro body { overflow: hidden; }
           </ul>
         </div>
         <div class="nw-ph rv">
-          <div class="phone"><img src="../img/app-garmin-sesion.webp?v=16" alt="Running session completed automatically from a Garmin watch" width="390" height="650" loading="lazy"></div>
-          <div class="phone"><img src="../img/app-garmin-ficha.webp?v=15" alt="Full run details with pace and heart rate charts" width="390" height="650" loading="lazy"></div>
+          <div class="phone"><img src="../img/app-garmin-sesion.webp?v=17" alt="Running session completed automatically from a Garmin watch" width="390" height="650" loading="lazy"></div>
+          <div class="phone"><img src="../img/app-garmin-ficha.webp?v=16" alt="Full run details with pace and heart rate charts" width="390" height="650" loading="lazy"></div>
         </div>
       </div>
       <p class="nw-tm">Garmin and Garmin Connect are trademarks of Garmin Ltd. or its subsidiaries. Tactical Biscuit Training is not sponsored by Garmin.</p>

@@ -9,7 +9,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Calculadora de calorías y macros · Tactical Biscuit Training">
 <meta property="og:description" content="Calcula gratis tus calorías de mantenimiento y tus macros (proteína, hidratos y grasa) para perder grasa, mantener o ganar músculo.">
-<meta property="og:image" content="https://tacticalbiscuit.com/img/logo.jpg">
+<meta property="og:image" content="https://tacticalbiscuit.com/img/og-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://tacticalbiscuit.com/calculadoras/calorias-macros.html">
 <link rel="canonical" href="https://tacticalbiscuit.com/calculadoras/calorias-macros.html">
 <link rel="alternate" hreflang="es" href="https://tacticalbiscuit.com/calculadoras/calorias-macros.html">
@@ -69,9 +72,13 @@
 .c-feat b { font-family: var(--font-display); font-size: 24px; text-transform: uppercase; } .c-feat span { color: var(--muted); font-size: 15px; }
 .c-more { margin-top: 36px; font-size: 15px; } .c-more a { color: var(--teal-ink); }
 .c-src { font-size: 14px; color: var(--muted); }
-.c-faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
-.c-faq summary { cursor: pointer; font-weight: 600; min-height: 32px; }
-.c-faq details p { margin-top: 10px; color: var(--fg); max-width: 68ch; }
+.c-faq { display: grid; gap: 10px; }
+.c-faq details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.c-faq summary { cursor: pointer; list-style: none; padding: 18px 22px; font-weight: 600; font-size: 17px; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+.c-faq summary::-webkit-details-marker { display: none; }
+.c-faq summary::after { content: "+"; font-family: var(--font-display); font-size: 30px; line-height: 1; color: var(--teal-ink); transition: transform .25s; flex: none; }
+.c-faq details[open] summary::after { transform: rotate(45deg); }
+.c-faq details p { padding: 0 22px 20px; color: var(--muted); max-width: 68ch; }
 .c-facts th { width: 34%; color: var(--muted); font-weight: 600; } .c-facts td:last-child { text-align: left; }
 @media (prefers-reduced-motion: reduce) { .c-list a { transition: none; } .c-list a:hover { transform: none; } }
 </style>

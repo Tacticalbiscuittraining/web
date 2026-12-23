@@ -4,12 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tactical Biscuit Training · Entrenamiento personal y nutrición deportiva en Valencia</title>
-<meta name="description" content="Entrenamiento personal y alimentación deportiva en un solo plan, con seguimiento en todo momento. Valencia y online.">
+<meta name="description" content="Entrenamiento personal y alimentación deportiva en un solo plan, con seguimiento en todo momento. Presencial y online.">
 <meta name="theme-color" content="#0B1211">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tactical Biscuit Training">
-<meta property="og:description" content="Entrenamiento personal y alimentación deportiva en un solo plan. Valencia y online.">
-<meta property="og:image" content="https://tacticalbiscuit.com/img/logo.jpg">
+<meta property="og:description" content="Entrenamiento personal y alimentación deportiva en un solo plan. Presencial y online.">
+<meta property="og:image" content="https://tacticalbiscuit.com/img/og-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://tacticalbiscuit.com/">
 <link rel="canonical" href="https://tacticalbiscuit.com/">
 <link rel="alternate" hreflang="es" href="https://tacticalbiscuit.com/">
@@ -714,9 +717,16 @@ html.intro, html.intro body { overflow: hidden; }
   var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   els.forEach(function (e) { io.observe(e); });
   var wa = document.getElementById('waFloat'), hero = document.querySelector('.hero-band'), ct = document.getElementById('contacto');
+  var btns = document.querySelectorAll('main .btn');
+  function covers() { /* 23 dic: no tapar «Me interesa» u otro botón de la página */
+    var w = wa.getBoundingClientRect(), pad = 10;
+    for (var i = 0; i < btns.length; i++) { var b = btns[i].getBoundingClientRect();
+      if (b.right > w.left - pad && b.left < w.right + pad && b.bottom > w.top - pad && b.top < w.bottom + pad) return true; }
+    return false;
+  }
   function onScroll() {
     var past = hero.getBoundingClientRect().bottom < 0, inContact = ct.getBoundingClientRect().top < window.innerHeight * 0.6;
-    wa.classList.toggle('show', past && !inContact);
+    wa.classList.toggle('show', past && !inContact && !covers());
   }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   var head = document.querySelector('.site-head'), nb = document.getElementById('navBtn');

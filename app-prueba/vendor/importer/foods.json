@@ -11681,6 +11681,27 @@
 ]
 },
 {
+"n": "Pasta fresca gnocchi Hacendado",
+"g": "c",
+"p": 4.5,
+"c": 37.6,
+"f": 0.4,
+"fib": 0,
+"src": "Mercadona: etiqueta (tienda.mercadona.es, EAN 8015057003760; 174 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"gnocchi",
+"ñoquis",
+"ñoquis de patata",
+"gnocchis",
+"noquis"
+],
+"ud": [
+500,
+"paquete"
+]
+},
+{
 "n": "Focaccia con tomates cherry Hacendado",
 "g": "x",
 "p": 6.1,

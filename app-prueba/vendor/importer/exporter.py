@@ -536,10 +536,16 @@ def fill_training(J):
         wd = d.get('wd'); wdn = WD[wd] if isinstance(wd, int) and 0 <= wd < 7 else ''
         if di < len(day_sheets):
             name = day_sheets[di]; ws = sh(name); rr = 22 + di
+            if (d.get('name') or '').strip() and d['name'].strip() != name:
+                # 22 dic: tras borrar o duplicar un día, el «Día D» caía en la hoja «Día B» y al volver a subir el Excel se llamaba
+                # «Día B». El nombre de verdad va en el Resumen (columna DÍA) y en la cabecera de la hoja; el importador lo lee de ahí.
+                res.set('B%d' % rr, d['name'].strip()); ws.set('B2', 'PLAN DE ENTRENAMIENTO · %s' % d['name'].strip().upper())
             res.set('C%d' % rr, wdn); res.set('D%d' % rr, d.get('focus') or '')
             res.set('G%d' % rr, numish(d.get('dur') or '')); res.set('H%d' % rr, d.get('place') or '')
         else:  # más días que la plantilla: hoja nueva igual que la del último día
             name = 'Día ' + LET[di] if di < len(LET) else 'Día %d' % (di + 1)
+            nm = (d.get('name') or '').strip()
+            if re.match(r'^D[ií]a \S+$', nm) and nm not in sheets and nm not in [n for n, _ in all_days]: name = nm
             ws = clone(day_sheets[-1], name, all_days[-1][0] if all_days else day_sheets[-1])
             ws.set('F5', d.get('focus') or ''); ws.set('K5', wdn)
             ws.set('B3', 'Tactical Biscuit Training · %s min · %s' % (d.get('dur') or '60', d.get('place') or 'Gimnasio'))

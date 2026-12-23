@@ -549,6 +549,11 @@ def parse_training(path):
         if str(notes).startswith('✔'): notes = ''
         meso['weeks'].append({'phase': cells.get('D%d' % row) or '', 'rir': cells.get('E%d' % row) if cells.get('E%d' % row) is not None else '', 'vol': cells.get('F%d' % row) or '', 'int': cells.get('G%d' % row) or '', 'notes': notes})
     days, logs = [], []
+    # 22 dic: la hoja va por posición (la 2.ª es «Día B») pero el día puede llamarse de otra forma («Día D» tras borrar el B):
+    # el nombre real está en la columna DÍA del Resumen, en la fila de esa hoja
+    plain = [t for t in wb.sheetnames if re.match(r'^D[ií]a \S+$', t)]
+    ren = {t: str(cells.get('B%d' % (22 + i))).strip() for i, t in enumerate(plain[:8])
+           if re.match(r'^D[ií]a \S+', str(cells.get('B%d' % (22 + i)) or '').strip()) and str(cells.get('B%d' % (22 + i))).strip() != t}
     for ws in wb.worksheets:
         if not ws.title.startswith('Día'): continue
         v = lambda a: ws[a].value
@@ -562,17 +567,22 @@ def parse_training(path):
         # una superserie (e.ss) y la frase no se queda pegada a la técnica (si no, cada vuelta Excel → app la duplicaba)
         for e in exs:
             m = re.match(r'^Superserie ([A-Z])([12]): tras cada serie, [^.]*\.\s*', e['tech'])
-            if m: e['tech'] = e['tech'][m.end():]; e['ss'] = 'ss' + m.group(1)
+            if m: e['tech'] = e['tech'][m.end():]; e['ss'] = 'ss' + m.group(1); e['_s1'] = m.group(2) == '1'
         for k, e in enumerate(exs):
             if e.get('ss') and not any(x.get('ss') == e['ss'] for x in exs[max(0, k - 1):k] + exs[k + 1:k + 2]): e.pop('ss')
+            # el Excel pone 15 s en el A1 (lo que hace el cliente entre los dos); su descanso de verdad es el del A2
+            if e.pop('_s1', False) and e.get('ss') and e['rest'] == '15' and k + 1 < len(exs) and exs[k + 1].get('ss') == e['ss']: e['rest'] = exs[k + 1]['rest']
         byname = {e['name']: e for e in exs}
         warm = [str(v('B%d' % r)) for r in range(20, 23) if v('B%d' % r)]
         cool = [str(v('B%d' % r)) for r in range(89, 92) if v('B%d' % r)]
         note = [str(v('B%d' % r)) for r in range(99, 102) if v('B%d' % r)]
         dname = ws.title.strip()
+        for t0, t1 in ren.items():
+            if dname == t0: dname = t1; break
+            if dname.startswith(t0 + ' ('): dname = t1 + dname[len(t0):]; break
         # variante de otro día: hoja «Día B (Casa)» → el cliente elige entre el Día B y esta
         vm = re.match(r'^(D[ií]a\s+\S+)\s*(?:\((.+)\)|[·\-–]\s*(.+))$', dname)
-        if vm and not any(x.strip() == vm.group(1) for x in wb.sheetnames): vm = None  # «Día A - Pierna» sin hoja «Día A»: día propio
+        if vm and not any(ren.get(x.strip(), x.strip()) == vm.group(1) for x in wb.sheetnames): vm = None  # «Día A - Pierna» sin hoja «Día A»: día propio
         # «Día A (cont.)»: los ejercicios del 9 en adelante del Día A
         cont = bool(vm and re.match(r'^cont\.?(\s*\d+)?$', (vm.group(2) or '').strip(), re.I))
         if cont: dname = vm.group(1).replace('Dia', 'Día'); vm = None

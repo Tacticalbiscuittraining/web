@@ -12,12 +12,12 @@
   var r05 = function (v) { return Math.round(v * 2) / 2; };
   var T = en ? {
     kg: 'kg', perSide: 'Per side', onlyBar: 'Just the bar', left: 'cannot be loaded with these plates', warm: 'Suggested warm-up',
-    bar: 'bar', reps: 'reps', fill: 'Fill in the fields to see the result.', loss: 'Fat loss', keep: 'Maintenance', gain: 'Muscle gain',
+    bar: 'bar', rep: 'rep', reps: 'reps', under: 'Less than the bar', max20: 'Up to 20 reps: beyond that the estimate is not reliable.', fill: 'Fill in the fields to see the result.', loss: 'Fat loss', keep: 'Maintenance', gain: 'Muscle gain',
     prot: 'Protein', fat: 'Fat', carb: 'Carbohydrate', kcal: 'kcal a day', g: 'g', maint: 'Maintenance', bmr: 'Resting', target: 'Your target',
     weekly: 'Expected change: about ', perWeek: ' of body weight a week', precise: 'Less precise above 12 reps: take it as a guide.'
   } : {
     kg: 'kg', perSide: 'Por lado', onlyBar: 'Solo la barra', left: 'no se pueden poner con estos discos', warm: 'Calentamiento sugerido',
-    bar: 'barra', reps: 'reps', fill: 'Rellena los datos para ver el resultado.', loss: 'Perder grasa', keep: 'Mantener', gain: 'Ganar músculo',
+    bar: 'barra', rep: 'rep', reps: 'reps', under: 'Menos que la barra', max20: 'Hasta 20 repeticiones: con más, la estimación no es fiable.', fill: 'Rellena los datos para ver el resultado.', loss: 'Perder grasa', keep: 'Mantener', gain: 'Ganar músculo',
     prot: 'Proteína', fat: 'Grasa', carb: 'Hidratos', kcal: 'kcal al día', g: 'g', maint: 'Mantenimiento', bmr: 'En reposo', target: 'Tu objetivo',
     weekly: 'Cambio esperado: en torno a ', perWeek: ' del peso a la semana', precise: 'Menos preciso por encima de 12 repeticiones: tómalo como orientación.'
   };
@@ -36,17 +36,17 @@
   var run = {
     '1rm': function () {
       var w = num('w'), r = num('r'), rir = num('rir') || 0;
-      if (!(w > 0 && r >= 1 && r <= 20)) return out('<p class="c-empty">' + T.fill + '</p>');
+      if (!(w > 0 && r >= 1 && r <= 20)) return out('<p class="c-empty">' + (r > 20 ? T.max20 : T.fill) + '</p>');
       var eff = r + rir, rm = w / (pct(eff) / 100);
       var rows = [100, 95, 90, 85, 80, 75, 70, 65, 60].map(function (p) { return '<tr><td>' + p + '&nbsp;%</td><td>' + nf(p === 100 ? r05(rm) : r25(rm * p / 100)) + ' ' + T.kg + '</td></tr>'; }).join('');
-      var reps = [1, 2, 3, 4, 5, 6, 8, 10, 12].map(function (n) { return '<tr><td>' + n + ' ' + T.reps + '</td><td>' + nf(n === 1 ? r05(rm) : r25(rm * pct(n) / 100)) + ' ' + T.kg + '</td></tr>'; }).join('');
+      var reps = [1, 2, 3, 4, 5, 6, 8, 10, 12].map(function (n) { return '<tr><td>' + n + ' ' + (n === 1 ? T.rep : T.reps) + '</td><td>' + nf(n === 1 ? r05(rm) : r25(rm * pct(n) / 100)) + ' ' + T.kg + '</td></tr>'; }).join('');
       out('<p class="c-big"><b>' + nf(r05(rm)) + '</b> ' + T.kg + '</p>' + (eff > 12 ? '<p class="c-note">' + T.precise + '</p>' : '') +
         '<div class="c-two"><table><caption>' + (en ? 'By percentage' : 'Por porcentaje') + '</caption>' + rows + '</table>' +
         '<table><caption>' + (en ? 'Maximum for each rep count' : 'Tu máximo para cada número de reps') + '</caption>' + reps + '</table></div>');
     },
     rir: function () {
       var r = num('r'), rir = num('rir'), rm = num('rm');
-      if (!(r >= 1 && r <= 20 && rir >= 0)) return out('<p class="c-empty">' + T.fill + '</p>');
+      if (!(r >= 1 && r <= 20 && rir >= 0)) return out('<p class="c-empty">' + (r > 20 ? T.max20 : T.fill) + '</p>');
       var p = pct(r + rir);
       out('<div class="c-tiles"><p><small>RIR</small><b>' + nf(rir) + '</b></p><p><small>RPE</small><b>' + nf(10 - rir) + '</b></p><p><small>% 1RM</small><b>' + nf(p, 0) + ' %</b></p></div>' +
         (rm > 0 ? '<p class="c-big"><b>' + nf(r25(rm * p / 100)) + '</b> ' + T.kg + '</p><p class="c-note">' + (en ? 'Load for ' : 'Peso para ') + r + ' ' + T.reps + (en ? ' at RIR ' : ' con RIR ') + nf(rir) + '</p>' : ''));
@@ -67,7 +67,7 @@
       var kg = num('w'), bar = parseFloat($('bar').value);
       var P = [].slice.call(document.querySelectorAll('[name="pl"]:checked')).map(function (x) { return parseFloat(x.value); }).sort(function (a, b) { return b - a; });
       if (!(kg > 0)) return out('<p class="c-empty">' + T.fill + '</p>');
-      if (kg <= bar) return out('<p class="c-big"><b>' + T.onlyBar + '</b></p>');
+      if (kg <= bar) return out('<p class="c-big"><b>' + (kg < bar ? T.under : T.onlyBar) + '</b></p>' + (kg < bar ? '<p class="c-note">' + T.bar.charAt(0).toUpperCase() + T.bar.slice(1) + ': ' + nf(bar) + ' ' + T.kg + '</p>' : ''));
       var s = Math.round((kg - bar) / 2 * 100) / 100, L = [];
       P.forEach(function (p) { while (s >= p - 1e-9) { L.push(p); s = Math.round((s - p) * 100) / 100; } });
       var disc = function (p) { return '<i class="c-d c-d' + String(p).replace('.', '_') + '" style="height:' + Math.round(34 + p * 3.2) + 'px">' + nf(p, 2) + '</i>'; };

@@ -57,7 +57,8 @@ p { margin: 0; }
 /* Pie */
 .site-foot { background: var(--band); color: var(--band-muted); font-size: 13px; }
 .site-foot .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between; padding-block: 28px; border-top: 1px solid var(--band-line); }
-.site-foot nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.site-foot nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.site-foot nav a { display: inline-block; padding-block: 4px; } /* 23 dic: zona de toque ≥ 24 px sin cambiar el aspecto */
 .site-foot a { text-decoration: none; color: var(--band-muted); }
 .site-foot a:hover { color: var(--band-fg); text-decoration: underline; }
 

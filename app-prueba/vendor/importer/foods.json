@@ -103,7 +103,8 @@
 "al": [
 "ternera",
 "filete de ternera",
-"solomillo de ternera"
+"solomillo de ternera",
+"entrecot"
 ],
 "mx": 300
 },
@@ -278,7 +279,8 @@
 "al": [
 "pescado blanco"
 ],
-"mx": 400
+"mx": 400,
+"alg": "P"
 },
 {
 "n": "Bacalao fresco",
@@ -292,7 +294,8 @@
 "al": [
 "bacalao"
 ],
-"mx": 400
+"mx": 400,
+"alg": "P"
 },
 {
 "n": "Dorada",
@@ -304,7 +307,8 @@
 "src": "Tablas Moreiras 2013 (ficha MAPA)",
 "sw": true,
 "al": [],
-"mx": 400
+"mx": 400,
+"alg": "P"
 },
 {
 "n": "Lubina",
@@ -316,7 +320,8 @@
 "src": "Tablas Moreiras 2013 (ficha MAPA)",
 "sw": true,
 "al": [],
-"mx": 400
+"mx": 400,
+"alg": "P"
 },
 {
 "n": "Rape",
@@ -328,7 +333,8 @@
 "src": "USDA: Fish, monkfish, raw",
 "sw": true,
 "al": [],
-"mx": 400
+"mx": 400,
+"alg": "P"
 },
 {
 "n": "Salmón",
@@ -342,7 +348,8 @@
 "al": [
 "salmon"
 ],
-"mx": 300
+"mx": 300,
+"alg": "P"
 },
 {
 "n": "Caballa",
@@ -354,7 +361,8 @@
 "src": "USDA: Fish, mackerel, Atlantic, raw",
 "sw": true,
 "al": [],
-"mx": 300
+"mx": 300,
+"alg": "P"
 },
 {
 "n": "Boquerón",
@@ -369,7 +377,8 @@
 "boquerones",
 "anchoa fresca"
 ],
-"mx": 400
+"mx": 400,
+"alg": "P"
 },
 {
 "n": "Atún fresco",
@@ -384,7 +393,8 @@
 "atún rojo",
 "bonito"
 ],
-"mx": 300
+"mx": 300,
+"alg": "P"
 },
 {
 "n": "Atún al natural (escurrido)",
@@ -400,9 +410,12 @@
 "atun al natural",
 "atún",
 "atun",
-"lata de atún"
+"lata de atún",
+"atun en lata",
+"atun lata"
 ],
-"mx": 200
+"mx": 200,
+"alg": "P"
 },
 {
 "n": "Sepia",
@@ -415,9 +428,13 @@
 "sw": true,
 "al": [
 "calamar",
-"choco"
+"choco",
+"chipirones",
+"chipiron",
+"calamares"
 ],
-"mx": 400
+"mx": 400,
+"alg": "M"
 },
 {
 "n": "Pulpo",
@@ -429,7 +446,8 @@
 "src": "USDA: Mollusks, octopus, common, raw",
 "sw": true,
 "al": [],
-"mx": 400
+"mx": 400,
+"alg": "M"
 },
 {
 "n": "Gambas / langostinos",
@@ -446,7 +464,8 @@
 "gambas",
 "langostinos"
 ],
-"mx": 250
+"mx": 250,
+"alg": "K"
 },
 {
 "n": "Mejillones",
@@ -460,7 +479,8 @@
 "al": [
 "mejillón"
 ],
-"mx": 300
+"mx": 300,
+"alg": "M"
 },
 {
 "n": "Huevos",
@@ -479,7 +499,8 @@
 55,
 "huevo M"
 ],
-"mx": 220
+"mx": 220,
+"alg": "H"
 },
 {
 "n": "Huevos S",
@@ -500,7 +521,8 @@
 45,
 "huevo S"
 ],
-"mx": 220
+"mx": 220,
+"alg": "H"
 },
 {
 "n": "Huevos L",
@@ -521,7 +543,8 @@
 62,
 "huevo L"
 ],
-"mx": 220
+"mx": 220,
+"alg": "H"
 },
 {
 "n": "Huevos XL",
@@ -542,7 +565,8 @@
 70,
 "huevo XL"
 ],
-"mx": 220
+"mx": 220,
+"alg": "H"
 },
 {
 "n": "Claras de huevo",
@@ -561,7 +585,8 @@
 33,
 "clara"
 ],
-"mx": 300
+"mx": 300,
+"alg": "H"
 },
 {
 "n": "Jamón cocido extra",
@@ -624,7 +649,8 @@
 "al": [
 "tofu"
 ],
-"mx": 250
+"mx": 250,
+"alg": "S"
 },
 {
 "n": "Proteína whey",
@@ -639,7 +665,8 @@
 "whey",
 "proteína en polvo",
 "batido de proteína"
-]
+],
+"alg": "L"
 },
 {
 "n": "Yogur griego 0%",
@@ -655,7 +682,8 @@
 "yogur griego",
 "griego"
 ],
-"mx": 250
+"mx": 250,
+"alg": "L"
 },
 {
 "n": "Yogur +Proteínas natural (Hacendado)",
@@ -675,7 +703,8 @@
 "yogur +proteínas",
 "+proteínas"
 ],
-"mx": 250
+"mx": 250,
+"alg": "L"
 },
 {
 "n": "Yogur natural",
@@ -689,7 +718,8 @@
 "al": [
 "yogur"
 ],
-"mx": 250
+"mx": 250,
+"alg": "L"
 },
 {
 "n": "Yogur natural desnatado",
@@ -705,7 +735,8 @@
 "yogur natural 0",
 "yogur 0"
 ],
-"mx": 250
+"mx": 250,
+"alg": "L"
 },
 {
 "n": "Queso fresco batido 0%",
@@ -720,7 +751,8 @@
 "queso batido",
 "queso fresco batido"
 ],
-"mx": 300
+"mx": 300,
+"alg": "L"
 },
 {
 "n": "Queso fresco de Burgos 0%",
@@ -735,7 +767,8 @@
 "burgos 0%",
 "queso burgos"
 ],
-"mx": 150
+"mx": 150,
+"alg": "L"
 },
 {
 "n": "Skyr natural",
@@ -749,7 +782,8 @@
 "al": [
 "skyr"
 ],
-"mx": 250
+"mx": 250,
+"alg": "L"
 },
 {
 "n": "Queso fresco",
@@ -763,7 +797,8 @@
 "al": [
 "queso fresco tipo burgos"
 ],
-"mx": 150
+"mx": 150,
+"alg": "L"
 },
 {
 "n": "Requesón",
@@ -777,7 +812,8 @@
 "al": [
 "cottage"
 ],
-"mx": 200
+"mx": 200,
+"alg": "L"
 },
 {
 "n": "Leche semidesnatada",
@@ -791,7 +827,8 @@
 "al": [
 "leche"
 ],
-"mx": 300
+"mx": 300,
+"alg": "L"
 },
 {
 "n": "Leche desnatada",
@@ -805,7 +842,8 @@
 "al": [
 "leche desnatada"
 ],
-"mx": 300
+"mx": 300,
+"alg": "L"
 },
 {
 "n": "Kéfir",
@@ -819,7 +857,8 @@
 "al": [
 "kefir"
 ],
-"mx": 300
+"mx": 300,
+"alg": "L"
 },
 {
 "n": "Arroz (crudo)",
@@ -894,7 +933,8 @@
 "espaguetis",
 "fideos"
 ],
-"mx": 125
+"mx": 125,
+"alg": "G"
 },
 {
 "n": "Pasta integral (cruda)",
@@ -908,7 +948,8 @@
 "al": [
 "pasta integral"
 ],
-"mx": 125
+"mx": 125,
+"alg": "G"
 },
 {
 "n": "Pasta cocida",
@@ -920,7 +961,8 @@
 "src": "USDA: Pasta, cooked, enriched, without added salt",
 "sw": true,
 "al": [],
-"mx": 350
+"mx": 350,
+"alg": "G"
 },
 {
 "n": "Patata (cruda)",
@@ -995,7 +1037,8 @@
 "copos de avena",
 "harina de avena"
 ],
-"mx": 100
+"mx": 100,
+"alg": "G"
 },
 {
 "n": "Pan integral",
@@ -1012,7 +1055,9 @@
 "base de pizza integral",
 "tostada integral"
 ],
-"mx": 150
+"mx": 150,
+"alg": "G",
+"tr": "OS"
 },
 {
 "n": "Pan blanco (barra)",
@@ -1028,7 +1073,8 @@
 "barra de pan",
 "pan de masa madre"
 ],
-"mx": 150
+"mx": 150,
+"alg": "G"
 },
 {
 "n": "Pan tostado integral",
@@ -1044,7 +1090,9 @@
 "tostada integral",
 "biscotes"
 ],
-"mx": 80
+"mx": 80,
+"alg": "G",
+"tr": "CL"
 },
 {
 "n": "Tortitas de arroz",
@@ -1063,7 +1111,8 @@
 8,
 "tortita"
 ],
-"mx": 40
+"mx": 40,
+"tr": "LS"
 },
 {
 "n": "Quinoa (cruda)",
@@ -1092,7 +1141,8 @@
 "cuscus",
 "cuscús"
 ],
-"mx": 120
+"mx": 120,
+"alg": "G"
 },
 {
 "n": "Lentejas cocidas",
@@ -1180,7 +1230,8 @@
 "al": [
 "nuez"
 ],
-"mx": 40
+"mx": 40,
+"alg": "F"
 },
 {
 "n": "Almendras",
@@ -1195,7 +1246,8 @@
 "almendra",
 "frutos secos"
 ],
-"mx": 40
+"mx": 40,
+"alg": "F"
 },
 {
 "n": "Avellanas",
@@ -1207,7 +1259,8 @@
 "src": "USDA: Nuts, hazelnuts or filberts",
 "sw": true,
 "al": [],
-"mx": 40
+"mx": 40,
+"alg": "F"
 },
 {
 "n": "Pistachos",
@@ -1219,7 +1272,8 @@
 "src": "USDA: Nuts, pistachio nuts, raw",
 "sw": true,
 "al": [],
-"mx": 40
+"mx": 40,
+"alg": "F"
 },
 {
 "n": "Cacahuetes",
@@ -1233,7 +1287,8 @@
 "al": [
 "cacahuete"
 ],
-"mx": 40
+"mx": 40,
+"alg": "C"
 },
 {
 "n": "Crema de cacahuete",
@@ -1247,7 +1302,8 @@
 "al": [
 "mantequilla de cacahuete"
 ],
-"mx": 35
+"mx": 35,
+"alg": "C"
 },
 {
 "n": "Aguacate",
@@ -1288,7 +1344,8 @@
 "al": [
 "mozarella"
 ],
-"mx": 125
+"mx": 125,
+"alg": "L"
 },
 {
 "n": "Queso curado",
@@ -1303,7 +1360,8 @@
 "queso viejo",
 "manchego curado"
 ],
-"mx": 50
+"mx": 50,
+"alg": "L"
 },
 {
 "n": "Chocolate negro 70-85 %",
@@ -1745,7 +1803,8 @@
 "bebida de avena",
 "leche de avena"
 ],
-"mx": 300
+"mx": 300,
+"alg": "G"
 },
 {
 "n": "Pepino",
@@ -1768,7 +1827,8 @@
 "fib": 0,
 "src": "BEDCA: Almeja (id 2640)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Anchoas en aceite",
@@ -1779,7 +1839,8 @@
 "fib": 0,
 "src": "BEDCA: Anchoas en aceite vegetal (id 2129)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Atún a la plancha",
@@ -1790,7 +1851,8 @@
 "fib": 0,
 "src": "BEDCA: Atún, plancha (id 2135)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Atún en aceite de oliva",
@@ -1801,7 +1863,12 @@
 "fib": 0,
 "src": "BEDCA: Atún en aceite de oliva isabel (id 2130)",
 "sw": false,
-"al": []
+"al": [
+"atun en lata",
+"atun en aceite",
+"atun lata"
+],
+"alg": "P"
 },
 {
 "n": "Bacalao desalado",
@@ -1812,7 +1879,8 @@
 "fib": 0,
 "src": "BEDCA: Bacalao, salado, remojado, crudo (id 797)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Bacon",
@@ -1823,7 +1891,10 @@
 "fib": 0,
 "src": "BEDCA: Bacon, crudo, con grasa separable (id 682)",
 "sw": false,
-"al": []
+"al": [
+"beicon",
+"bacón"
+]
 },
 {
 "n": "Berberechos en conserva",
@@ -1834,7 +1905,8 @@
 "fib": 0,
 "src": "BEDCA: Berberechos en conserva (id 2307)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Besugo",
@@ -1845,7 +1917,8 @@
 "fib": 0,
 "src": "BEDCA: Besugo (id 2312)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Bonito del norte en aceite",
@@ -1856,7 +1929,8 @@
 "fib": 0,
 "src": "BEDCA: Bonito del norte, enlatado en aceite de soja (id 801)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Butifarra",
@@ -1933,7 +2007,8 @@
 "fib": 0,
 "src": "BEDCA: Dorada, plancha (id 2333)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Emperador a la plancha",
@@ -1944,7 +2019,8 @@
 "fib": 0,
 "src": "BEDCA: Pez espada, emperador, plancha (id 2356)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Fuet",
@@ -1970,7 +2046,8 @@
 "ud": [
 55,
 "huevo"
-]
+],
+"alg": "H"
 },
 {
 "n": "Huevo frito",
@@ -1981,7 +2058,8 @@
 "fib": 0,
 "src": "BEDCA: Huevo de gallina, frito (id 759)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Hígado de pollo",
@@ -2025,7 +2103,8 @@
 "fib": 0,
 "src": "BEDCA: Lenguado (id 2341)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Lomo embuchado",
@@ -2047,7 +2126,8 @@
 "fib": 0,
 "src": "BEDCA: Mejillón, en escabeche (id 2346)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Mero",
@@ -2058,7 +2138,8 @@
 "fib": 0,
 "src": "BEDCA: Mero, crudo (id 826)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Morcilla",
@@ -2091,7 +2172,8 @@
 "fib": 0,
 "src": "BEDCA: Panga, cruda (id 2351)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Pavo en lonchas bajo en grasa",
@@ -2124,7 +2206,8 @@
 "fib": 0,
 "src": "BEDCA: Pescadilla, congelada, cruda (id 1174)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Pollo asado con piel",
@@ -2157,7 +2240,8 @@
 "fib": 0,
 "src": "BEDCA: Pulpo, hervido (id 2374)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Salchichas de pollo",
@@ -2201,7 +2285,8 @@
 "fib": 0,
 "src": "BEDCA: Salmonete (id 2629)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Salmón a la plancha",
@@ -2212,7 +2297,8 @@
 "fib": 0,
 "src": "BEDCA: Salmón, plancha (id 2628)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Salmón ahumado",
@@ -2223,7 +2309,8 @@
 "fib": 0,
 "src": "BEDCA: Salmón ahumado (id 2627)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Sardinas",
@@ -2234,7 +2321,8 @@
 "fib": 0,
 "src": "BEDCA: Sardina (id 2630)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Sardinas en aceite",
@@ -2245,7 +2333,8 @@
 "fib": 0,
 "src": "BEDCA: Sardina, enlatada, en aceite, escurrida (id 2632)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Seitán",
@@ -2256,7 +2345,8 @@
 "fib": 0,
 "src": "BEDCA: Seitán (id 2568)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Sobrasada",
@@ -2278,7 +2368,8 @@
 "fib": 6.1,
 "src": "BEDCA: Soja, seca, remojada, hervida (id 1122)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Surimi",
@@ -2289,7 +2380,8 @@
 "fib": 0,
 "src": "BEDCA: Surimi (id 2562)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HP"
 },
 {
 "n": "Tortilla francesa",
@@ -2300,7 +2392,8 @@
 "fib": 0,
 "src": "BEDCA: Tortilla, a la francesa (id 779)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Trucha",
@@ -2311,7 +2404,8 @@
 "fib": 0,
 "src": "BEDCA: Trucha (id 2636)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Yema de huevo",
@@ -2322,7 +2416,8 @@
 "fib": 0,
 "src": "BEDCA: Huevo de gallina, yema, cruda (id 2125)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Queso fresco de cabra",
@@ -2333,7 +2428,8 @@
 "fib": 0,
 "src": "BEDCA: Queso fresco, cabra (id 934)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Bebida de almendra",
@@ -2347,7 +2443,8 @@
 "al": [
 "leche de almendra",
 "bebida de almendras"
-]
+],
+"alg": "F"
 },
 {
 "n": "Bebida de soja",
@@ -2358,7 +2455,11 @@
 "fib": 1.3,
 "src": "BEDCA: Bebida de soja (id 2491)",
 "sw": false,
-"al": []
+"al": [
+"leche de soja",
+"leche soja"
+],
+"alg": "S"
 },
 {
 "n": "Café con leche",
@@ -2369,7 +2470,8 @@
 "fib": 0,
 "src": "BEDCA: Café, con leche (id 681)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Cuajada",
@@ -2380,7 +2482,8 @@
 "fib": 0,
 "src": "BEDCA: Cuajada (id 2485)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Leche de cabra",
@@ -2391,7 +2494,8 @@
 "fib": 0,
 "src": "BEDCA: Leche de cabra (id 1000)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Leche entera",
@@ -2402,7 +2506,8 @@
 "fib": 0,
 "src": "BEDCA: Leche de vaca, entera (id 2493)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur desnatado azucarado",
@@ -2413,7 +2518,8 @@
 "fib": 0,
 "src": "BEDCA: Yogur, desnatado, sabor natural, azucarado (id 2531)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur desnatado con frutas",
@@ -2424,7 +2530,8 @@
 "fib": 1.1,
 "src": "BEDCA: Yogur, desnatado, con frutas (id 2527)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur griego entero",
@@ -2435,7 +2542,8 @@
 "fib": 0,
 "src": "BEDCA: Yogur griego (id 2520)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur líquido (tipo Actimel)",
@@ -2446,7 +2554,8 @@
 "fib": 0,
 "src": "BEDCA: Yogur líquido, \"tipo actimel\" (id 2521)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Arroz inflado",
@@ -2468,7 +2577,8 @@
 "fib": 3.5,
 "src": "BEDCA: Pan blanco, tipo \"baguette\" (id 1066)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Barrita de cereales con chocolate",
@@ -2479,7 +2589,8 @@
 "fib": 1.5,
 "src": "BEDCA: Barrita cereales con chocolate (id 2662)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Barrita de cereales con frutas",
@@ -2490,7 +2601,8 @@
 "fib": 1.5,
 "src": "BEDCA: Barrita cereales con frutas (id 2663)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Castañas asadas",
@@ -2512,7 +2624,8 @@
 "fib": 3.4,
 "src": "BEDCA: Cereales desayuno base de maíz y trigo (id 1032)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Cereales ricos en fibra (tipo All-Bran)",
@@ -2523,7 +2636,8 @@
 "fib": 29.0,
 "src": "BEDCA: Cereales para el desayuno, ricos en fibra, tipo \"all-bran\" (id 1119)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Galletas digestive",
@@ -2534,7 +2648,8 @@
 "fib": 4.6,
 "src": "BEDCA: Galleta, tipo \"Digestiva\" (id 1102)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Galletas integrales",
@@ -2545,7 +2660,8 @@
 "fib": 12.5,
 "src": "BEDCA: Galletas integrales (id 2674)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Galletas María",
@@ -2556,7 +2672,8 @@
 "fib": 3.1,
 "src": "BEDCA: Galletas tipo maria (id 2675)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Gofio",
@@ -2594,13 +2711,14 @@
 {
 "n": "Harina de trigo",
 "g": "c",
-"p": 10.0,
-"c": 71.5,
-"f": 0,
-"fib": 3.5,
-"src": "BEDCA: Harina de trigo (id 2677)",
+"p": 10.3,
+"c": 73.6,
+"f": 1.0,
+"fib": 2.7,
+"src": "USDA SR 168894: Wheat flour, white, all-purpose (HC 76,3 − fibra 2,7; 364 kcal)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Harina de trigo integral",
@@ -2611,7 +2729,8 @@
 "fib": 9.0,
 "src": "BEDCA: Harina de trigo, integral (id 1113)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Lentejas en conserva",
@@ -2646,7 +2765,8 @@
 "fib": 6.1,
 "src": "BEDCA: Cereales desayuno base muesli (id 2155)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Palomitas (sin aceite)",
@@ -2668,7 +2788,8 @@
 "fib": 6.5,
 "src": "BEDCA: Pan de centeno (id 2167)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pan de hamburguesa",
@@ -2679,29 +2800,32 @@
 "fib": 4.1,
 "src": "BEDCA: Pan, tipo hamburguesa (id 2174)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pan de molde tostado",
 "g": "c",
-"p": 7.3,
-"c": 45.7,
-"f": 3.7,
-"fib": 3.6,
-"src": "BEDCA: Pan blanco, de molde, tostado (id 2161)",
+"p": 9.0,
+"c": 51.6,
+"f": 4.0,
+"fib": 2.9,
+"src": "USDA SR 174925: Bread, white, commercially prepared, toasted (HC 54,5 − fibra 2,9; 290 kcal). Antes salía con menos kcal que el pan sin tostar",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pan rallado",
 "g": "c",
-"p": 8.5,
-"c": 51.5,
-"f": 1.6,
-"fib": 3.5,
-"src": "BEDCA: Pan rallado (id 2171)",
+"p": 13.4,
+"c": 67.5,
+"f": 5.3,
+"fib": 4.5,
+"src": "USDA SR 174928: Bread, crumbs, dry, grated, plain (HC 72 − fibra 4,5; 395 kcal). Antes BEDCA con cifras de pan fresco (254 kcal)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pasta al huevo (cruda)",
@@ -2712,10 +2836,11 @@
 "fib": 2.8,
 "src": "BEDCA: Pasta alimenticia, con huevo, cruda (id 1118)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH"
 },
 {
-"n": "Pasta rellena (tortellini)",
+"n": "Pasta rellena (tortellini) cocida",
 "g": "c",
 "p": 4.7,
 "c": 12.7,
@@ -2723,7 +2848,8 @@
 "fib": 1.8,
 "src": "BEDCA: Pasta alimenticia, rellena con carne, hervida (id 1077)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL"
 },
 {
 "n": "Patatas fritas (caseras)",
@@ -2756,7 +2882,8 @@
 "fib": 42.8,
 "src": "BEDCA: Salvado de trigo (id 2177)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Sémola de trigo",
@@ -2767,7 +2894,8 @@
 "fib": 4.0,
 "src": "BEDCA: Sémola de trigo, cruda (id 1084)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Aceite de coco",
@@ -2811,7 +2939,8 @@
 "fib": 1.4,
 "src": "BEDCA: Anacardo, crudo (id 922)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Cacahuetes tostados con sal",
@@ -2822,7 +2951,8 @@
 "fib": 6.9,
 "src": "BEDCA: Cacahuete, tostado, salado (id 2186)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "C"
 },
 {
 "n": "Coco rallado",
@@ -2847,7 +2977,8 @@
 "al": [
 "crema de almendra",
 "mantequilla de almendra"
-]
+],
+"alg": "F"
 },
 {
 "n": "Mantequilla",
@@ -2858,7 +2989,8 @@
 "fib": 0,
 "src": "BEDCA: Mantequilla salada (id 756)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Margarina ligera",
@@ -2869,7 +3001,8 @@
 "fib": 0,
 "src": "BEDCA: Margarina, baja en calorías (id 2552)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Mayonesa",
@@ -2880,7 +3013,8 @@
 "fib": 0,
 "src": "BEDCA: Mayonesa, aceite de oliva (id 874)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Mayonesa ligera",
@@ -2891,7 +3025,8 @@
 "fib": 0,
 "src": "BEDCA: Mayonesa, baja en calorías (id 2554)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Nata para cocinar",
@@ -2902,7 +3037,8 @@
 "fib": 0,
 "src": "BEDCA: Nata, líquida, para cocinar, 18% de grasa (id 923)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Pipas de calabaza",
@@ -2935,7 +3071,8 @@
 "fib": 1.9,
 "src": "BEDCA: Piñon (id 2244)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Queso azul",
@@ -2946,7 +3083,8 @@
 "fib": 0,
 "src": "BEDCA: Queso azul (id 2498)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso cheddar",
@@ -2957,7 +3095,8 @@
 "fib": 0,
 "src": "BEDCA: Queso Cheddar (id 1005)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso de untar",
@@ -2968,7 +3107,11 @@
 "fib": 0,
 "src": "BEDCA: Queso para untar (id 2511)",
 "sw": false,
-"al": []
+"al": [
+"philadelphia",
+"queso crema"
+],
+"alg": "L"
 },
 {
 "n": "Queso edam",
@@ -2979,7 +3122,8 @@
 "fib": 0,
 "src": "BEDCA: Queso edam (id 2504)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso emmental",
@@ -2990,7 +3134,8 @@
 "fib": 0,
 "src": "BEDCA: Queso emmental (id 2505)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso en porciones",
@@ -3001,7 +3146,8 @@
 "fib": 0,
 "src": "BEDCA: Queso en porciones (id 2506)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso gouda",
@@ -3012,7 +3158,8 @@
 "fib": 0,
 "src": "BEDCA: Queso Gouda (id 941)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso manchego",
@@ -3023,7 +3170,8 @@
 "fib": 0,
 "src": "BEDCA: Queso manchego (id 2508)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso parmesano",
@@ -3034,7 +3182,8 @@
 "fib": 0,
 "src": "BEDCA: Queso parmesano (id 2512)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso rallado",
@@ -3045,7 +3194,8 @@
 "fib": 0,
 "src": "BEDCA: Queso rallado, genérico (id 2513)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso semicurado",
@@ -3056,7 +3206,8 @@
 "fib": 0,
 "src": "BEDCA: Queso semicurado, genérico (id 2515)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso tierno",
@@ -3067,7 +3218,8 @@
 "fib": 0,
 "src": "BEDCA: Queso tierno, genérico (id 2516)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Semillas de lino",
@@ -3091,7 +3243,8 @@
 "fib": 11.0,
 "src": "BEDCA: Sésamo, semilla (id 1127)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "Z"
 },
 {
 "n": "Albaricoque",
@@ -3184,11 +3337,11 @@
 {
 "n": "Macedonia en su jugo",
 "g": "fr",
-"p": 0.9,
-"c": 25.0,
-"f": 0.1,
-"fib": 1.1,
-"src": "BEDCA: Macedonia de frutas, conserva en su jugo (id 943)",
+"p": 0.5,
+"c": 10.9,
+"f": 0,
+"fib": 1.0,
+"src": "USDA SR 174668: Fruit cocktail, canned, juice pack (HC 11,9 − fibra 1; 46 kcal). Antes 25 g HC, cifra de almíbar",
 "sw": false,
 "al": []
 },
@@ -3604,7 +3757,8 @@
 "fib": 0.1,
 "src": "BEDCA: Alioli (id 790)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Altramuces",
@@ -3617,7 +3771,8 @@
 "sw": false,
 "al": [
 "altramuz"
-]
+],
+"alg": "T"
 },
 {
 "n": "Arroz con leche",
@@ -3632,7 +3787,8 @@
 "ud": [
 125,
 "envase"
-]
+],
+"alg": "L"
 },
 {
 "n": "Azúcar",
@@ -3676,7 +3832,8 @@
 "fib": 0.3,
 "src": "BEDCA: Salsa bechamel (id 2580)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Bizcocho",
@@ -3687,7 +3844,8 @@
 "fib": 0.8,
 "src": "BEDCA: Bizcocho (id 2664)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL"
 },
 {
 "n": "Cacao en polvo azucarado",
@@ -3698,7 +3856,12 @@
 "fib": 3.5,
 "src": "BEDCA: Cacao en polvo, azucarado (id 2648)",
 "sw": false,
-"al": []
+"al": [
+"colacao",
+"cola cao",
+"cacao soluble",
+"nesquik"
+]
 },
 {
 "n": "Cerveza sin alcohol",
@@ -3709,7 +3872,9 @@
 "fib": 0,
 "src": "BEDCA: Cerveza sin alcohol (id 2438)",
 "sw": false,
-"al": []
+"al": ["cerveza 0", "cerveza sin", "sin alcohol", "0,0"],
+"alg": "G",
+"ud": [330, "tercio"]
 },
 {
 "n": "Chocolate blanco",
@@ -3720,7 +3885,8 @@
 "fib": 0.8,
 "src": "BEDCA: Chocolate blanco (id 2650)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Chocolate con leche",
@@ -3731,7 +3897,8 @@
 "fib": 0.8,
 "src": "BEDCA: Chocolate con leche (id 2651)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Crema de cacao y avellanas",
@@ -3742,7 +3909,8 @@
 "fib": 1.1,
 "src": "BEDCA: Crema de chocolate con avellanas (id 783)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL"
 },
 {
 "n": "Croquetas de pollo",
@@ -3757,7 +3925,8 @@
 "ud": [
 30,
 "croqueta"
-]
+],
+"alg": "GHL"
 },
 {
 "n": "Cruasán",
@@ -3768,7 +3937,8 @@
 "fib": 2.2,
 "src": "BEDCA: Croissant (id 2669)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL"
 },
 {
 "n": "Dónut",
@@ -3779,7 +3949,8 @@
 "fib": 3.0,
 "src": "BEDCA: Donut (id 2670)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS"
 },
 {
 "n": "Empanadilla",
@@ -3794,7 +3965,8 @@
 "ud": [
 45,
 "empanadilla"
-]
+],
+"alg": "G"
 },
 {
 "n": "Ensaladilla rusa",
@@ -3805,7 +3977,8 @@
 "fib": 2.3,
 "src": "BEDCA: Ensaladilla rusa (id 2617)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Fabada",
@@ -3831,7 +4004,8 @@
 "fib": 0,
 "src": "BEDCA: Flan de huevo (id 2486)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HL"
 },
 {
 "n": "Galletas con chocolate (tipo cookies)",
@@ -3842,7 +4016,8 @@
 "fib": 1.8,
 "src": "BEDCA: Galletas, con chocolate, tipo \"cookies\" (id 1051)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHLS"
 },
 {
 "n": "Helado de nata",
@@ -3853,7 +4028,8 @@
 "fib": 0,
 "src": "BEDCA: Helado de nata (id 2489)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Horchata",
@@ -3890,7 +4066,8 @@
 "ud": [
 300,
 "ración"
-]
+],
+"alg": "GHL"
 },
 {
 "n": "Magdalena",
@@ -3901,7 +4078,8 @@
 "fib": 1.0,
 "src": "BEDCA: Magdalena (id 2678)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL"
 },
 {
 "n": "Mermelada de fresa",
@@ -3934,7 +4112,8 @@
 "fib": 1.3,
 "src": "BEDCA: Mostaza (id 2600)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "O"
 },
 {
 "n": "Natillas",
@@ -3945,7 +4124,8 @@
 "fib": 0,
 "src": "BEDCA: Natillas sabor vainilla (id 2497)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Paella",
@@ -3960,7 +4140,8 @@
 "ud": [
 300,
 "plato"
-]
+],
+"alg": "KMP"
 },
 {
 "n": "Patatas chips",
@@ -3990,7 +4171,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Salsa barbacoa",
@@ -4001,7 +4183,8 @@
 "fib": 5.9,
 "src": "BEDCA: Salsa barbacoa (id 2581)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "O"
 },
 {
 "n": "Salsa de soja",
@@ -4012,7 +4195,8 @@
 "fib": 1.6,
 "src": "BEDCA: Salsa de soja (id 2575)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS"
 },
 {
 "n": "Tomate frito",
@@ -4034,7 +4218,8 @@
 "fib": 5.9,
 "src": "BEDCA: Turrón, tipo Alicante (id 785)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FH"
 },
 {
 "n": "Hummus",
@@ -4048,7 +4233,8 @@
 "al": [
 "humus",
 "crema de garbanzos"
-]
+],
+"alg": "Z"
 },
 {
 "n": "Limón exprimido Hacendado",
@@ -4059,7 +4245,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000049032)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "U"
 },
 {
 "n": "Allioli Hacendado",
@@ -4070,7 +4257,8 @@
 "fib": 0.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000171726)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Ketchup en sobres individuales Hacendado",
@@ -4092,7 +4280,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8720182381804)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHS"
 },
 {
 "n": "Salsa de tomate Zero sin azúcares añadidos Hacendado",
@@ -4125,7 +4314,8 @@
 "fib": 3.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001035265)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "Z"
 },
 {
 "n": "Salsa Miel y Mostaza Hacendado",
@@ -4136,7 +4326,8 @@
 "fib": 0.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001013218)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "O"
 },
 {
 "n": "Salsa Pesto con albahaca Hacendado",
@@ -4147,7 +4338,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001009051)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL"
 },
 {
 "n": "Salsa curry Tikka Masala Hacendado picante",
@@ -4158,7 +4350,9 @@
 "fib": 0.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001007750)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLO",
+"tr": "CGHKPS"
 },
 {
 "n": "Salsa de tomate con Albahaca Hacendado",
@@ -4180,7 +4374,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001001314)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Aceitunas negras sin hueso Hacendado",
@@ -4213,7 +4408,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000603203)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Alcaparras Hacendado",
@@ -4235,7 +4431,9 @@
 "fib": 10.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000340146)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "C"
 },
 {
 "n": "Almendra frita y salada Hacendado pelada",
@@ -4246,7 +4444,9 @@
 "fib": 11.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000340092)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "C"
 },
 {
 "n": "Anacardo frito salado Hacendado",
@@ -4257,7 +4457,9 @@
 "fib": 6.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000340276)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "C"
 },
 {
 "n": "Avellana tostada Hacendado 0% sal añadida",
@@ -4268,7 +4470,9 @@
 "fib": 9.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000340252)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "C"
 },
 {
 "n": "Cacahuete en polvo desgrasado +Proteínas 14 g 70% reducido en grasa",
@@ -4279,7 +4483,9 @@
 "fib": 13.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000137388)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "C",
+"tr": "F"
 },
 {
 "n": "Cacahuete tostado Hacendado 0% sal añadida pelado",
@@ -4290,7 +4496,9 @@
 "fib": 8.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000134516)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "C",
+"tr": "F"
 },
 {
 "n": "Cacahuete frito con sal Hacendado pelado",
@@ -4301,7 +4509,9 @@
 "fib": 8.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000348203)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "C",
+"tr": "F"
 },
 {
 "n": "Castañas cocidas y peladas Hacendado",
@@ -4312,7 +4522,8 @@
 "fib": 6.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001000515)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Ciruelas desecadas sin hueso Hacendado",
@@ -4334,7 +4545,8 @@
 "fib": 8.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000600158)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CF"
 },
 {
 "n": "Nuez Pecana natural Hacendado pelada",
@@ -4345,7 +4557,9 @@
 "fib": 10,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000349972)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "C"
 },
 {
 "n": "Nuez macadamia Hacendado tostada con sal",
@@ -4356,7 +4570,9 @@
 "fib": 6.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000348388)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "C"
 },
 {
 "n": "Pipas girasol tostadas Hacendado 0% sal añadida",
@@ -4378,7 +4594,9 @@
 "fib": 14,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001002014)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "S",
+"alg": "Z"
 },
 {
 "n": "Palomitas de maíz sabor mantequilla Hacendado para microondas",
@@ -4389,7 +4607,8 @@
 "fib": 15.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000342126)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Arroz redondo J Sendra Hacendado",
@@ -4411,7 +4630,9 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8011033012108)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Soja texturizada Luengo",
@@ -4422,7 +4643,8 @@
 "fib": 15,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410505320145)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Fideuá Hacendado",
@@ -4433,7 +4655,9 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000062536)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "HS"
 },
 {
 "n": "Macarrón rayado integral Hacendado",
@@ -4444,7 +4668,9 @@
 "fib": 10,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010194)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "HOS"
 },
 {
 "n": "Noodles Ramen Hacendado",
@@ -4455,7 +4681,8 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001020636)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pasta fresca ravioli rellena de ricotta y espinacas Hacendado",
@@ -4466,7 +4693,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000061430)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "FKPS"
 },
 {
 "n": "Pasta fusilli sin gluten Felicia",
@@ -4488,7 +4717,8 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410173072025)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Tortellini carne Pagani",
@@ -4499,7 +4729,9 @@
 "fib": 2.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8005180060204)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH",
+"tr": "LS"
 },
 {
 "n": "Alas de pollo congeladas",
@@ -4537,11 +4769,11 @@
 {
 "n": "Pincho Mexicano de pollo con varilla",
 "g": "p",
-"p": 16.7,
+"p": 18.7,
 "c": 1.2,
 "f": 2.7,
 "fib": 0,
-"src": "Mercadona: etiqueta (Open Food Facts, EAN 8436548784591)",
+"src": "Mercadona: etiqueta (Open Food Facts, EAN 8436548784591; 104 kcal, comprobado 23 dic)",
 "sw": false,
 "al": []
 },
@@ -4554,7 +4786,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001047091)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "U"
 },
 {
 "n": "Hamburguesa de cordero al romero",
@@ -4591,7 +4824,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8421610060437)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GU"
 },
 {
 "n": "Burger de pavo y espinacas",
@@ -4606,7 +4840,9 @@
 "ud": [
 120,
 "hamburguesa"
-]
+],
+"alg": "GS",
+"tr": "U"
 },
 {
 "n": "Burger de pollo gruesa",
@@ -4632,7 +4868,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436021411273)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Hamburguesa de lomo de vacuno",
@@ -4673,7 +4910,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436021417237)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "U"
 },
 {
 "n": "Steak Tartar de vacuno marinado",
@@ -4684,7 +4922,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436569263198)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHO"
 },
 {
 "n": "Barrita con proteínas sabor chocolate con leche Enervit Sport",
@@ -4695,11 +4934,16 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8007640964060)",
 "sw": false,
-"al": [],
+"al": [
+"barrita proteica",
+"barrita de proteinas"
+],
 "ud": [
 60,
 "barrita"
-]
+],
+"alg": "L",
+"tr": "CF"
 },
 {
 "n": "Barritas de cereales plátano y cacao Hacendado 0% azúcares añadidos",
@@ -4710,7 +4954,9 @@
 "fib": 20,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001049873)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "FHLO"
 },
 {
 "n": "Cereales avena Crunchy Hacendado",
@@ -4721,7 +4967,9 @@
 "fib": 11,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000156112)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "FLS"
 },
 {
 "n": "Cereales con salvado de trigo Fibra Sticks Hacendado",
@@ -4732,7 +4980,9 @@
 "fib": 33,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000602367)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "FS"
 },
 {
 "n": "Cereales copos de maíz Corn Flakes Hacendado 0% azúcares añadidos",
@@ -4743,7 +4993,8 @@
 "fib": 4.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000229663)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "FGLS"
 },
 {
 "n": "Cereales copos de trigo espelta integral Hacendado 0% azúcares añadidos",
@@ -4754,7 +5005,9 @@
 "fib": 8.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000095718)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "FLS"
 },
 {
 "n": "Cereales copos de trigo integral y arroz Hacendado 0% azúcares añadidos",
@@ -4765,7 +5018,9 @@
 "fib": 4.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000094889)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "FL"
 },
 {
 "n": "Cereales copos de trigo integral y arroz Special K Classic",
@@ -4776,7 +5031,9 @@
 "fib": 6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5059319026053)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "LS"
 },
 {
 "n": "Cereales crujientes avena tostada Hacendado con semillas y frutos secos",
@@ -4787,7 +5044,8 @@
 "fib": 12.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001041723)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GF"
 },
 {
 "n": "Muesli Crunchy Hacendado sin azúcares añadidos",
@@ -4798,7 +5056,9 @@
 "fib": 23,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010873)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "CFOSU"
 },
 {
 "n": "Muesli Crunchy Hacendado con legumbres",
@@ -4809,7 +5069,9 @@
 "fib": 20,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001057342)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "FLSU"
 },
 {
 "n": "Tortitas de maíz campestre Hacendado",
@@ -4820,7 +5082,8 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001039263)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "S"
 },
 {
 "n": "Tortitas de arroz con chocolate blanco sabor yogur Hacendado",
@@ -4831,7 +5094,9 @@
 "fib": 3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000141415)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS",
+"tr": "F"
 },
 {
 "n": "Tortitas de maíz con chocolate Hacendado",
@@ -4842,7 +5107,8 @@
 "fib": 3.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000140159)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS"
 },
 {
 "n": "Jamón cocido extra cortado a mano Noel",
@@ -4879,7 +5145,8 @@
 "ud": [
 125,
 "paquete"
-]
+],
+"tr": "FHLS"
 },
 {
 "n": "Lomo de cerdo cocido Hacendado finas lonchas",
@@ -4901,7 +5168,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000561152)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Muslito de pollo 97% La Carloteña asado al horno lonchas",
@@ -5129,7 +5397,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000227072)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HL"
 },
 {
 "n": "Queso lonchas cremoso light de vaca Hacendado",
@@ -5144,7 +5413,8 @@
 "ud": [
 25,
 "loncha"
-]
+],
+"alg": "L"
 },
 {
 "n": "Queso lonchas cremoso de vaca Hacendado",
@@ -5155,7 +5425,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000505453)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso lonchas fundido sándwich mezcla Hacendado",
@@ -5166,7 +5437,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000503718)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso lonchas sin lactosa de vaca Hacendado",
@@ -5177,7 +5449,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001031670)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso rallado especial fundir mezcla Hacendado",
@@ -5188,7 +5461,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000236227)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso rallado mozzarella pizza-Roma de vaca Hacendado",
@@ -5199,7 +5473,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000511102)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Mozzarella fresca light de vaca Hacendado",
@@ -5214,7 +5489,8 @@
 "ud": [
 125,
 "unidad"
-]
+],
+"alg": "L"
 },
 {
 "n": "Mozzarella fresca di bufala campana Hacendado",
@@ -5225,7 +5501,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000512017)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso cottage Valblu",
@@ -5236,7 +5513,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001053580)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso feta mezcla Hacendado en dados",
@@ -5247,7 +5525,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000511973)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso fresco light de vaca Hacendado",
@@ -5258,7 +5537,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000511928)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso fresco mascarpone de vaca Hacendado",
@@ -5269,7 +5549,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000510723)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso ricotta mezcla Hacendado",
@@ -5280,7 +5561,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000512284)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso provolone de vaca Hacendado",
@@ -5291,7 +5573,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000048486)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Queso camembert de vaca Marcillat",
@@ -5302,7 +5585,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 3228022000304)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Aguacate en dados Hacendado congelado",
@@ -5379,7 +5663,8 @@
 "fib": 7.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000707406)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Espinaca en porciones Hacendado ultracongelada",
@@ -5599,7 +5884,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 6944955502759)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "KMU",
+"tr": "P"
 },
 {
 "n": "Langostino cocido y pelado Hacendado ultracongelado",
@@ -5610,7 +5897,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000244772)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "KU"
 },
 {
 "n": "Mejillón de Chile entero cocido Hacendado ultracongelado",
@@ -5621,7 +5909,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8435035300320)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Palitos de surimi Hacendado ultracongelados",
@@ -5632,7 +5921,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410063089096)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HKMPS"
 },
 {
 "n": "Anillas de pota Argentina Hacendado congeladas",
@@ -5654,7 +5944,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001044137)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Lomos y centros de merluza del Cabo Hacendado ultracongelados",
@@ -5665,7 +5956,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8435035300566)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Lomos de salmón sin piel Hacendado congelado",
@@ -5676,7 +5968,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000245113)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Sepia faraónica troceada limpia Hacendado congelada",
@@ -5687,7 +5980,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436048071955)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Tiras de potón del Pacífico Hacendado congeladas",
@@ -5709,7 +6003,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000180315)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Filetes de caballa del sur en tomate Hacendado",
@@ -5724,7 +6019,8 @@
 "ud": [
 120,
 "lata"
-]
+],
+"alg": "P"
 },
 {
 "n": "Filetes de caballa del sur contenido reducido en sal Hacendado en aceite de oliva",
@@ -5739,7 +6035,8 @@
 "ud": [
 120,
 "lata"
-]
+],
+"alg": "P"
 },
 {
 "n": "Sardinillas reducidas en sal en aceite de oliva Hacendado",
@@ -5754,7 +6051,8 @@
 "ud": [
 90,
 "lata"
-]
+],
+"alg": "P"
 },
 {
 "n": "Almejones al natural Hacendado",
@@ -5769,7 +6067,9 @@
 "ud": [
 63,
 "lata"
-]
+],
+"alg": "M",
+"tr": "KP"
 },
 {
 "n": "Mejillones en salsa de vieira Hacendado pequeños",
@@ -5780,7 +6080,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000186225)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M",
+"tr": "KP"
 },
 {
 "n": "Espárragos blancos muy gruesos Hacendado enteros",
@@ -5824,7 +6126,8 @@
 "fib": 4.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000867667)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "F"
 },
 {
 "n": "Crema de pollo Hacendado con verduras",
@@ -5846,7 +6149,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000399014)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Caldo de pollo casero Gallina Blanca",
@@ -5857,7 +6161,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410300349051)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "AH"
 },
 {
 "n": "Caldo de verduras casero Gallina blanca",
@@ -5868,7 +6173,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410300349013)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "A"
 },
 {
 "n": "Sopa de pollo Hacendado con fideos finos",
@@ -5879,7 +6185,9 @@
 "fib": 0.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001028830)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "AG",
+"tr": "HLOS"
 },
 {
 "n": "Fritada pisto Hacendado",
@@ -5940,10 +6248,10 @@
 "n": "Limón",
 "g": "fr",
 "p": 1.1,
-"c": 9.3,
+"c": 6.5,
 "f": 0.3,
-"fib": 0,
-"src": "Mercadona: etiqueta (Open Food Facts, EAN 8414196132360)",
+"fib": 2.8,
+"src": "USDA SR 167746: Lemons, raw, without peel (HC 9,3 − fibra 2,8; 29 kcal, igual que la etiqueta de Mercadona). Antes HC con la fibra dentro",
 "sw": false,
 "al": []
 },
@@ -5978,7 +6286,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001035111)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "A"
 },
 {
 "n": "Floretas de brócoli para microondas lavadas",
@@ -6026,7 +6335,8 @@
 "ud": [
 200,
 "envase"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bebida de arroz sin azúcares añadidos Hacendado",
@@ -6048,7 +6358,9 @@
 "fib": 0.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000861689)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Bebida de soja con calcio y vitaminas sin azúcares añadidos Hacendado",
@@ -6059,7 +6371,8 @@
 "fib": 0.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001039232)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Bebida láctea semidesnatada con fibra Hacendado",
@@ -6081,7 +6394,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001017735)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Margarina Flora Original",
@@ -6103,7 +6417,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8719200232044)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Mojama de atún extra Hacendado lonchas",
@@ -6114,7 +6429,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001029653)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Filetes de sardina ahumada Hacendado en aceite de girasol",
@@ -6125,7 +6441,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000184368)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P",
+"tr": "KM"
 },
 {
 "n": "Harina de maíz blanco precocida Hacendado",
@@ -6162,7 +6480,8 @@
 "ud": [
 45,
 "panecillo"
-]
+],
+"tr": "G"
 },
 {
 "n": "Barra pan integral 100% rebanado",
@@ -6173,7 +6492,9 @@
 "fib": 8.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001058868)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "OS"
 },
 {
 "n": "Barra pan integral de espelta 100%",
@@ -6184,7 +6505,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001047701)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "6 Panes de centeno 51%",
@@ -6199,7 +6521,8 @@
 "ud": [
 77.5,
 "pan"
-]
+],
+"alg": "G"
 },
 {
 "n": "Barra pan de aceite de oliva rebanada",
@@ -6210,7 +6533,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000832313)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Hogaza 100% natural Hacendado",
@@ -6232,7 +6556,9 @@
 "fib": 8.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000093691)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GZ",
+"tr": "OS"
 },
 {
 "n": "Maxi pan de burger Hacendado",
@@ -6247,7 +6573,8 @@
 "ud": [
 75,
 "pan"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pan de burger Brioche Hacendado",
@@ -6262,7 +6589,9 @@
 "ud": [
 75,
 "pan"
-]
+],
+"alg": "GHL",
+"tr": "O"
 },
 {
 "n": "Pan de molde blanco rebanada gruesa Hacendado",
@@ -6273,11 +6602,17 @@
 "fib": 3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000823267)",
 "sw": false,
-"al": [],
+"al": [
+"bimbo",
+"pan bimbo",
+"pan de molde blanco"
+],
 "ud": [
 45,
 "rebanada"
-]
+],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Pan de molde integral con 20% avena 5% trigo sarraceno Hacendado",
@@ -6288,7 +6623,8 @@
 "fib": 6.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001059247)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pan de pita Mission",
@@ -6303,7 +6639,8 @@
 "ud": [
 60,
 "pan"
-]
+],
+"alg": "G"
 },
 {
 "n": "Maxi tortillas de trigo Hacendado",
@@ -6314,11 +6651,19 @@
 "fib": 4.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000808707)",
 "sw": false,
-"al": [],
+"al": [
+"wrap",
+"wraps",
+"fajitas",
+"tortillas mexicanas",
+"burrito"
+],
 "ud": [
 60,
 "tortilla"
-]
+],
+"alg": "G",
+"tr": "OS"
 },
 {
 "n": "Tortillas de avena 51% Hacendado",
@@ -6333,7 +6678,8 @@
 "ud": [
 60,
 "tortilla"
-]
+],
+"alg": "G"
 },
 {
 "n": "Piadina Hacendado",
@@ -6359,7 +6705,9 @@
 "ud": [
 55,
 "pan"
-]
+],
+"alg": "G",
+"tr": "OS"
 },
 {
 "n": "Crackers integrales de espelta Bachman",
@@ -6370,7 +6718,8 @@
 "fib": 14,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8710482532303)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Mini tostadas de trigo Hacendado extra finas",
@@ -6381,7 +6730,9 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5601560111905)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "L"
 },
 {
 "n": "Pan de fibra y sésamo Hacendado",
@@ -6392,7 +6743,9 @@
 "fib": 24.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8710445020878)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GZ",
+"tr": "FHLOS"
 },
 {
 "n": "Pan tostado 100% integral bajo en sal y en azúcares Hacendado",
@@ -6403,7 +6756,8 @@
 "fib": 10.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000837899)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Panecillo tostado 100% integral de trigo Hacendado",
@@ -6414,7 +6768,9 @@
 "fib": 10.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000134455)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GOS",
+"tr": "CL"
 },
 {
 "n": "Tostadas de arroz y maíz Hacendado",
@@ -6425,7 +6781,8 @@
 "fib": 1.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000828392)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Bífidus natural probióticos Hacendado 0% MG 0% azúcares añadidos",
@@ -6440,7 +6797,8 @@
 "ud": [
 125,
 "unidad"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bífidus natural cremoso edulcorado probióticos Hacendado 0% MG 0% azúcares añadidos",
@@ -6466,7 +6824,8 @@
 "ud": [
 125,
 "unidad"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bífidus natural probióticos Activia 0% MG 0% azúcares añadidos",
@@ -6481,7 +6840,8 @@
 "ud": [
 125,
 "unidad"
-]
+],
+"alg": "L"
 },
 {
 "n": "Postre de soja sabor natural con coco Alpro",
@@ -6492,7 +6852,9 @@
 "fib": 0.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5411188138051)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "F"
 },
 {
 "n": "Postre lácteo con fresa +Proteínas 10 g 0% MG",
@@ -6507,7 +6869,8 @@
 "ud": [
 120,
 "postre"
-]
+],
+"alg": "L"
 },
 {
 "n": "Postre lácteo con puré mango y maracuya +Proteínas 10 g 0% MG",
@@ -6522,7 +6885,8 @@
 "ud": [
 120,
 "postre"
-]
+],
+"alg": "L"
 },
 {
 "n": "Postre lácteo natural +Proteínas 12 g 0% MG",
@@ -6537,7 +6901,8 @@
 "ud": [
 120,
 "postre"
-]
+],
+"alg": "L"
 },
 {
 "n": "Postre lácteo sabor coco +Proteínas 10 g 0% MG",
@@ -6552,7 +6917,8 @@
 "ud": [
 120,
 "postre"
-]
+],
+"alg": "L"
 },
 {
 "n": "Postre lácteo cremoso natural edulcorado Hacendado 0% MG 0% azúcares añadidos",
@@ -6563,7 +6929,8 @@
 "fib": 1.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000208309)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Postre lácteo natural sin lactosa Hacendado 0% MG 0% azúcares añadidos",
@@ -6578,7 +6945,8 @@
 "ud": [
 125,
 "postre"
-]
+],
+"alg": "L"
 },
 {
 "n": "Yogur natural edulcorado Hacendado 0% MG 0% azúcares añadidos",
@@ -6589,7 +6957,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000202215)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur sabores Hacendado 0% MG 0% azúcares añadidos",
@@ -6604,7 +6973,8 @@
 "ud": [
 125,
 "yogur"
-]
+],
+"alg": "L"
 },
 {
 "n": "Batido lácteo sabor chocolate +Proteínas 30 g",
@@ -6619,7 +6989,8 @@
 "ud": [
 330,
 "envase"
-]
+],
+"alg": "L"
 },
 {
 "n": "Batido lácteo sabor vainilla +Proteínas 30 g",
@@ -6634,7 +7005,8 @@
 "ud": [
 330,
 "envase"
-]
+],
+"alg": "L"
 },
 {
 "n": "Batido lácteo sabor café +Proteínas 30 g",
@@ -6649,7 +7021,8 @@
 "ud": [
 330,
 "envase"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bebida láctea sabor fresa +Proteínas 20 g 0% MG",
@@ -6679,7 +7052,8 @@
 "ud": [
 280,
 "botella"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bebida láctea sabor tropical +Proteínas 20 g 0% MG",
@@ -6694,7 +7068,8 @@
 "ud": [
 280,
 "botella"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bebida láctea natural Actimel 0% MG 0% azúcares añadidos",
@@ -6709,7 +7084,8 @@
 "ud": [
 99,
 "unidad"
-]
+],
+"alg": "L"
 },
 {
 "n": "Yogur líquido frutos silvestres Hacendado 0% MG 0% azúcares añadidos",
@@ -6720,7 +7096,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000156617)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Kéfir natural Hacendado sabor suave",
@@ -6731,7 +7108,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436547770137)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur sabor limón Hacendado",
@@ -6742,7 +7120,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001048388)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Yogur sabor fresa Danone",
@@ -6757,7 +7136,8 @@
 "ud": [
 120,
 "yogur"
-]
+],
+"alg": "L"
 },
 {
 "n": "Aperitivo de patata con sabor a nata agria y cebolla",
@@ -6768,7 +7148,8 @@
 "fib": 3.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001023163)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Aperitivo de patata sabor barbacoa Hacendado",
@@ -6779,7 +7160,8 @@
 "fib": 3.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001044120)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "L"
 },
 {
 "n": "Aperitivo de patata sabor crema agria y cebolla Pringles",
@@ -6790,7 +7172,8 @@
 "fib": 3.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5053990101597)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Aperitivo de patata sabor original Pringles",
@@ -6801,7 +7184,8 @@
 "fib": 4.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5053990101573)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS"
 },
 {
 "n": "Aros de maíz Hacendado",
@@ -6812,7 +7196,8 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000157577)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "L"
 },
 {
 "n": "Combinado de aperitivos Hacendado",
@@ -6823,7 +7208,8 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001049828)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Conos sabor bacón y queso Hacendado",
@@ -6834,7 +7220,8 @@
 "fib": 2.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001049743)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Cortezas de cerdo fritas sabor barbacoa Hacendado",
@@ -6845,7 +7232,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001029523)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GKLOS"
 },
 {
 "n": "Cuquis Hacendado",
@@ -6856,7 +7244,8 @@
 "fib": 1.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000335814)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "L"
 },
 {
 "n": "Cuquitos sabor queso Hacendado",
@@ -6867,7 +7256,8 @@
 "fib": 3.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000336422)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Galletas saladas con semillas y orégano Hacendado",
@@ -6878,7 +7268,8 @@
 "fib": 9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001043376)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GU"
 },
 {
 "n": "Galletitas saladas Hacendado",
@@ -6889,7 +7280,9 @@
 "fib": 4.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001022722)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "O"
 },
 {
 "n": "Garfitos de maíz sabor queso Hacendado",
@@ -6900,7 +7293,9 @@
 "fib": 1.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000138897)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "S"
 },
 {
 "n": "Nachos Hacendado",
@@ -6911,7 +7306,8 @@
 "fib": 6.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000336408)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "LS"
 },
 {
 "n": "Nachos Padrísimos Hacendado sabor guacamole",
@@ -6933,7 +7329,8 @@
 "fib": 5.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000336415)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Palomitas caramelo Hacendado",
@@ -6944,7 +7341,9 @@
 "fib": 3.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000348111)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "CFGL"
 },
 {
 "n": "Patatas fritas 0% sal añadida en aceite de oliva virgen Hacendado",
@@ -6966,7 +7365,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001001550)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "L"
 },
 {
 "n": "Patatas fritas extra crujientes Hacendado",
@@ -6988,7 +7388,8 @@
 "fib": 4.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000155894)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "L"
 },
 {
 "n": "Patatas fritas onduladas sabor campestre Hacendado",
@@ -7021,7 +7422,8 @@
 "fib": 3.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001034114)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Patatas fritas sabor chili y lima Hacendado",
@@ -7076,7 +7478,9 @@
 "fib": 2.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001027109)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "S"
 },
 {
 "n": "Snack de lentejas horneado Lentils Hacendado",
@@ -7087,7 +7491,8 @@
 "fib": 4.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001049729)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "LS"
 },
 {
 "n": "Snack de maíz Crunchy sabor agridulce picante Hacendado",
@@ -7109,7 +7514,8 @@
 "fib": 6.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000603234)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "LS"
 },
 {
 "n": "Snack de maíz Stars sabor mantequilla Hacendado",
@@ -7124,7 +7530,8 @@
 "ud": [
 80,
 "paquete"
-]
+],
+"alg": "L"
 },
 {
 "n": "Snack frito Binkies sabor queso Hacendado",
@@ -7139,7 +7546,9 @@
 "ud": [
 80,
 "paquete"
-]
+],
+"alg": "L",
+"tr": "S"
 },
 {
 "n": "Sticks de patata Hacendado",
@@ -7150,7 +7559,8 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000225689)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Sticks vegetales Hacendado",
@@ -7161,7 +7571,8 @@
 "fib": 1.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001014512)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "GL"
 },
 {
 "n": "Súper Cuquis",
@@ -7172,7 +7583,8 @@
 "fib": 3.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001023743)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "S"
 },
 {
 "n": "Tiras de maíz frito sabor barbacoa Hacendado",
@@ -7216,7 +7628,9 @@
 "fib": 2.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000336330)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "LS"
 },
 {
 "n": "Azúcar blanco Hacendado",
@@ -7330,7 +7744,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8411500114432)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Caramelos miel sabor limón Pifarré",
@@ -7363,7 +7778,8 @@
 "fib": 16,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000125866)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "CFLS"
 },
 {
 "n": "Barritas Peanuts Hacendado bañadas de chocolate con leche y rellenas con caramelo, cacahuetes tostados y crema azucarada",
@@ -7378,7 +7794,8 @@
 "ud": [
 36,
 "barrita"
-]
+],
+"alg": "CGHLS"
 },
 {
 "n": "Barritas crujientes Crunchy Milk Hacendado con relleno de cereales y chocolate con leche",
@@ -7393,7 +7810,9 @@
 "ud": [
 11.5,
 "barrita"
-]
+],
+"alg": "GLS",
+"tr": "FO"
 },
 {
 "n": "Barritas crujientes Hacendado recubiertas de chocolate con leche",
@@ -7404,7 +7823,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001050398)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Barritas de barquillo Cheesecake Caramel Hacendado con cobertura blanca y relleno sabor cheesecake",
@@ -7419,7 +7839,8 @@
 "ud": [
 23,
 "barrita"
-]
+],
+"alg": "GS"
 },
 {
 "n": "Barritas de barquillo Hacendado con relleno de avellana cubiertas de chocolate con leche",
@@ -7434,7 +7855,8 @@
 "ud": [
 20.5,
 "barrita"
-]
+],
+"alg": "FGLS"
 },
 {
 "n": "Barritas de barquillo Huesitos bañadas de chocolate con leche",
@@ -7449,7 +7871,9 @@
 "ud": [
 20,
 "barrita"
-]
+],
+"alg": "FGLS",
+"tr": "O"
 },
 {
 "n": "Barritas de barquillo Kit-Kat bañadas de chocolate con leche",
@@ -7460,7 +7884,8 @@
 "fib": 2.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8445291354548)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Barritas de barquillo Meivel rellenas de turrón Viena y cacahuete",
@@ -7471,7 +7896,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410891010309)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GFC"
 },
 {
 "n": "Barritas de barquillo Tokke original",
@@ -7486,7 +7912,8 @@
 "ud": [
 23.5,
 "barrita"
-]
+],
+"alg": "FGLS"
 },
 {
 "n": "Barritas de chocolate con leche Hacendado rellenas de leche",
@@ -7497,7 +7924,8 @@
 "fib": 0.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001057168)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS"
 },
 {
 "n": "Barritas de galleta y caramelo Hacendado bañadas de chocolate con leche",
@@ -7508,7 +7936,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001048005)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Bolitas de coco Hacendado",
@@ -7519,7 +7948,8 @@
 "fib": 6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001038365)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "LS"
 },
 {
 "n": "Bombones Ferrero Rocher",
@@ -7534,7 +7964,8 @@
 "ud": [
 12.5,
 "bombón"
-]
+],
+"alg": "FGLS"
 },
 {
 "n": "Bombones cereza al licor Hacendado con chocolate",
@@ -7545,7 +7976,9 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001011900)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS",
+"tr": "FH"
 },
 {
 "n": "Bombones de chocolate con leche Lindor Lindt",
@@ -7556,7 +7989,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8003340073545)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Bombones de coco Cocolizze Hacendado",
@@ -7567,7 +8002,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001024665)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLOS"
 },
 {
 "n": "Bombones de pistacho Hacendado",
@@ -7582,7 +8018,9 @@
 "ud": [
 13.5,
 "bombón"
-]
+],
+"alg": "FGLS",
+"tr": "O"
 },
 {
 "n": "Bombones delicias de avellana Delizze Hacendado",
@@ -7593,7 +8031,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000124296)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLS"
 },
 {
 "n": "Cacahuetes Chocoiris Hacendado bañados de chocolate con leche coloreados",
@@ -7604,7 +8043,9 @@
 "fib": 3.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000120205)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CLS",
+"tr": "F"
 },
 {
 "n": "Cacahuetes Hacendado chocolate con leche",
@@ -7615,7 +8056,9 @@
 "fib": 4.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000123473)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CLS",
+"tr": "F"
 },
 {
 "n": "Cacahuetes Hacendado chocolate negro",
@@ -7626,7 +8069,8 @@
 "fib": 7.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000123480)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CFLS"
 },
 {
 "n": "Calendario de Adviento Navidad Hacendado con chocolatinas de chocolate con leche",
@@ -7637,7 +8081,8 @@
 "fib": 2.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001037146)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Chocolate blanco Fussion Hacendado relleno de crema de galleta y cacao",
@@ -7648,7 +8093,8 @@
 "fib": 0.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001026263)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Chocolate blanco Hacendado",
@@ -7659,7 +8105,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000124760)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "FS"
 },
 {
 "n": "Chocolate blanco fundir Hacendado",
@@ -7670,7 +8118,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000125439)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "FS"
 },
 {
 "n": "Chocolate con leche Fussion Hacendado relleno cremoso y conos sabor bacón y queso",
@@ -7681,7 +8131,8 @@
 "fib": 1.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001060380)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Chocolate con leche Fussion Hacendado relleno de galleta caramelizada",
@@ -7692,7 +8143,8 @@
 "fib": 1.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001055874)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Chocolate con leche Hacendado almendras enteras",
@@ -7703,7 +8155,8 @@
 "fib": 8.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001037078)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Chocolate con leche Hacendado avellanas troceadas",
@@ -7714,7 +8167,8 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001041488)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LF"
 },
 {
 "n": "Chocolate con leche Milka",
@@ -7725,7 +8179,9 @@
 "fib": 1.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 7622201024277)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS",
+"tr": "G"
 },
 {
 "n": "Chocolate con leche Milka galleta",
@@ -7736,7 +8192,9 @@
 "fib": 2.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 9012200872739)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLS",
+"tr": "H"
 },
 {
 "n": "Chocolate con leche Valor almendras enteras",
@@ -7747,7 +8205,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410109000078)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS"
 },
 {
 "n": "Chocolate con leche classic Hacendado extrafino",
@@ -7758,7 +8217,8 @@
 "fib": 1.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001041471)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Chocolate con leche extrafino Nestlé",
@@ -7769,7 +8229,9 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 7613035268388)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "F"
 },
 {
 "n": "Chocolate con leche fundir Hacendado",
@@ -7780,7 +8242,9 @@
 "fib": 3.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000125330)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "FS"
 },
 {
 "n": "Chocolate extrafino con leche Hacendado 0% azúcares añadidos",
@@ -7795,7 +8259,8 @@
 "ud": [
 10,
 "onza"
-]
+],
+"alg": "L"
 },
 {
 "n": "Chocolate extrafino con leche Hacendado almendras enteras",
@@ -7806,7 +8271,8 @@
 "fib": 3.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000120373)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS"
 },
 {
 "n": "Chocolate negro 55% cacao Hacendado",
@@ -7821,7 +8287,9 @@
 "ud": [
 12.5,
 "onza"
-]
+],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Chocolate negro 55% cacao Hacendado con almendras",
@@ -7836,7 +8304,9 @@
 "ud": [
 12.5,
 "onza"
-]
+],
+"alg": "FS",
+"tr": "L"
 },
 {
 "n": "Chocolate negro 70% cacao fundir Hacendado 0% azúcares añadidos",
@@ -7847,7 +8317,9 @@
 "fib": 9.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000125309)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Chocolate negro 72% cacao Hacendado con trozos de naranja",
@@ -7858,7 +8330,9 @@
 "fib": 10,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000227034)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Chocolate negro 72% de cacao Hacendado",
@@ -7873,7 +8347,9 @@
 "ud": [
 10,
 "onza"
-]
+],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Chocolate negro 72% de cacao Hacendado con almendras enteras",
@@ -7884,7 +8360,9 @@
 "fib": 13,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000290625)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FS",
+"tr": "L"
 },
 {
 "n": "Chocolate negro 85% cacao Hacendado",
@@ -7895,7 +8373,9 @@
 "fib": 14,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000607225)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS",
+"tr": "F"
 },
 {
 "n": "Chocolate negro 85% cacao extrafino y edulcorante Hacendado 0% azúcares añadidos",
@@ -7910,7 +8390,9 @@
 "ud": [
 10,
 "onza"
-]
+],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Chocolate negro fundir Hacendado",
@@ -7921,7 +8403,8 @@
 "fib": 9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000125316)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "FLS"
 },
 {
 "n": "Chocolate puro Valor",
@@ -7932,7 +8415,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410109000023)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Chocolatinas de chocolate negro Royal Mints 49% rellenas de crema sabor a menta",
@@ -7954,7 +8439,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001045004)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Crema al cacao con avellanas Nocilla original",
@@ -7965,7 +8451,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410014519900)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Crema al cacao con avellanas Nutella",
@@ -7976,7 +8463,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 80177173)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FHLS"
 },
 {
 "n": "Crema al cacao y leche con avellanas Nocilla",
@@ -7987,7 +8475,8 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410014519917)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LF"
 },
 {
 "n": "Crema de avellanas y cacao Hacendado",
@@ -7998,7 +8487,8 @@
 "fib": 3.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001025693)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FS"
 },
 {
 "n": "Crema de cacahuete 100% Hacendado",
@@ -8009,7 +8499,8 @@
 "fib": 8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000168832)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "C"
 },
 {
 "n": "Crema de galleta caramelizada Lotus Biscoff",
@@ -8020,7 +8511,8 @@
 "fib": 0.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5410126116953)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS"
 },
 {
 "n": "Disquitos Pintarolas de chocolate con leche coloreados",
@@ -8031,7 +8523,9 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 5601055317225)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS",
+"tr": "C"
 },
 {
 "n": "Dulce de leche Chimbote",
@@ -8042,7 +8536,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 3383670000615)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Fideos de chocolate Hacendado",
@@ -8053,7 +8548,9 @@
 "fib": 7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000322272)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "L"
 },
 {
 "n": "Gotas de chocolate negro para fundir Hacendado",
@@ -8064,7 +8561,8 @@
 "fib": 7.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000125446)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "FLS"
 },
 {
 "n": "Huevo sorpresa de chocolate Hacendado",
@@ -8079,7 +8577,9 @@
 "ud": [
 50,
 "unidad"
-]
+],
+"alg": "LS",
+"tr": "CF"
 },
 {
 "n": "Huevos sorpresa de chocolate Hacendado dibujo",
@@ -8094,7 +8594,9 @@
 "ud": [
 20,
 "unidad"
-]
+],
+"alg": "LS",
+"tr": "CF"
 },
 {
 "n": "Mini bombones de chocolate con leche Peanut Cups Hacendado relleno de crema y pedazos de cacahuete",
@@ -8105,7 +8607,8 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001034893)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LCS"
 },
 {
 "n": "Mix mini barritas de chocolate Hacendado",
@@ -8116,7 +8619,9 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001043185)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CGHLS",
+"tr": "F"
 },
 {
 "n": "Naranja confitada Choco Orange bañada con chocolate negro Hacendado",
@@ -8127,7 +8632,8 @@
 "fib": 3.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001012600)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "FLSU"
 },
 {
 "n": "Piruleta de chocolate Navidad Hacendado",
@@ -8138,7 +8644,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8421699223457)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS",
+"tr": "F"
 },
 {
 "n": "Pistachos bañados de chocolate con leche Hacendado",
@@ -8149,7 +8657,8 @@
 "fib": 3.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001045233)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LF"
 },
 {
 "n": "Porciones de Chocolate negro 85% cacao extrafino Hacendado",
@@ -8164,7 +8673,9 @@
 "ud": [
 8,
 "onza"
-]
+],
+"alg": "S",
+"tr": "FL"
 },
 {
 "n": "Porciones de chocolate con leche classic Hacendado extrafino",
@@ -8179,7 +8690,8 @@
 "ud": [
 8,
 "onza"
-]
+],
+"alg": "L"
 },
 {
 "n": "Porciones de chocolate negro 72% cacao extrafino Hacendado",
@@ -8194,7 +8706,8 @@
 "ud": [
 8,
 "onza"
-]
+],
+"alg": "S"
 },
 {
 "n": "Surtido bombones Caja Roja Nestlé",
@@ -8205,7 +8718,9 @@
 "fib": 2.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8445291083974)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGL",
+"tr": "OS"
 },
 {
 "n": "Surtido bombones Senzza de chocolate",
@@ -8227,7 +8742,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410109120868)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS"
 },
 {
 "n": "Surtido bombones Senzza de chocolate negro 70%",
@@ -8238,7 +8754,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410109114157)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS"
 },
 {
 "n": "Surtido bombones de chocolate Belga Hacendado",
@@ -8260,7 +8777,8 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000363077)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Golosinas Boca Fruit Hacendado",
@@ -8581,13 +9099,14 @@
 {
 "n": "Surtido de mini turrones Hacendado",
 "g": "x",
-"p": 8.1,
-"c": 60,
-"f": 25,
-"fib": 28,
-"src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000220998)",
+"p": 17,
+"c": 35,
+"f": 36,
+"fib": 6.4,
+"src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000220998; 545 kcal, comprobado 23 dic)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Torta imperial Hacendado",
@@ -8609,7 +9128,9 @@
 "fib": 5.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410152000070)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FH",
+"tr": "C"
 },
 {
 "n": "Turrón blando de almendras Hacendado",
@@ -8620,7 +9141,9 @@
 "fib": 5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000360144)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FH",
+"tr": "C"
 },
 {
 "n": "Turrón blando de almendras Hacendado 0% azúcares añadidos",
@@ -8631,7 +9154,9 @@
 "fib": 6.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000158475)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FH",
+"tr": "C"
 },
 {
 "n": "Turrón chocolate blanco Cookies & Cream Hacendado relleno de crema de galletas y cacao",
@@ -8642,7 +9167,9 @@
 "fib": 1.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001055935)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "CFHO"
 },
 {
 "n": "Turrón de cheesecake Hacendado",
@@ -8653,7 +9180,9 @@
 "fib": 0.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001012297)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "FHO"
 },
 {
 "n": "Turrón de chocolate Cream Avellana Hacendado con galleta crujiente",
@@ -8664,7 +9193,9 @@
 "fib": 5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000159014)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLS",
+"tr": "H"
 },
 {
 "n": "Turrón de chocolate Suchard",
@@ -8675,7 +9206,9 @@
 "fib": 3.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 7622202039133)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS",
+"tr": "G"
 },
 {
 "n": "Turrón de chocolate blanco crujiente Hacendado",
@@ -8686,7 +9219,9 @@
 "fib": 0.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000361271)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L",
+"tr": "CFS"
 },
 {
 "n": "Turrón de chocolate con almendras Hacendado",
@@ -8697,7 +9232,9 @@
 "fib": 4.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000363138)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL",
+"tr": "CS"
 },
 {
 "n": "Turrón de chocolate con leche y cacahuete Hacendado con miel y caramelo troceado",
@@ -8708,7 +9245,9 @@
 "fib": 2.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001023965)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CFL",
+"tr": "S"
 },
 {
 "n": "Turrón de chocolate crujiente Hacendado",
@@ -8719,7 +9258,8 @@
 "fib": 3.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000678751)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL"
 },
 {
 "n": "Turrón de chocolate negro con crema de yogur y frutos silvestres Hacendado",
@@ -8730,7 +9270,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001024016)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LF"
 },
 {
 "n": "Turrón de chocolate negro crujiente Hacendado",
@@ -8741,18 +9282,21 @@
 "fib": 6.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001036460)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "CLS"
 },
 {
 "n": "Turrón de fruta Hacendado",
 "g": "x",
-"p": 6.3,
-"c": 60,
+"p": 7,
+"c": 46,
 "f": 18,
-"fib": 1.9,
-"src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000363343)",
+"fib": 3,
+"src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000363343; 382 kcal, comprobado 23 dic)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FHLU"
 },
 {
 "n": "Turrón de guirlache Hacendado",
@@ -8763,7 +9307,9 @@
 "fib": 4.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000360298)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "CH"
 },
 {
 "n": "Turrón de pistacho Hacendado",
@@ -8774,7 +9320,9 @@
 "fib": 2.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000361431)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL",
+"tr": "HS"
 },
 {
 "n": "Turrón de yema tostada Hacendado",
@@ -8785,7 +9333,8 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000363336)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FHL"
 },
 {
 "n": "Turrón duro de almendras Hacendado",
@@ -8796,7 +9345,9 @@
 "fib": 6.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000360175)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FH",
+"tr": "C"
 },
 {
 "n": "Turrón duro de almendras Hacendado 0% azúcares añadidos",
@@ -8807,7 +9358,8 @@
 "fib": 18,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001011450)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CFH"
 },
 {
 "n": "Barquillos con crema de avellanas Hacendado",
@@ -8818,7 +9370,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000142412)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLS",
+"tr": "CHO"
 },
 {
 "n": "Barquillos rellenos con crema de cacao Hacendado",
@@ -8829,7 +9383,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000142399)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "FHO"
 },
 {
 "n": "Barquillos rellenos de crema turrón Hacendado",
@@ -8840,7 +9396,9 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000362032)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGHLS",
+"tr": "C"
 },
 {
 "n": "Barquillos rellenos de nata Hacendado 0% azúcares añadidos",
@@ -8851,7 +9409,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410376047264)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Barquillos rellenos sabor nata Hacendado",
@@ -8862,7 +9422,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410376046229)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Barritas de galleta bañadas en chocolate con leche Chips Ahoy",
@@ -8877,7 +9439,8 @@
 "ud": [
 28,
 "barrita"
-]
+],
+"alg": "GHLS"
 },
 {
 "n": "Bollitos glaseados Hacendado",
@@ -8888,7 +9451,9 @@
 "fib": 1.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000145024)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Galletas Choco Bom Gullón con chips de chocolate recubiertas de chocolate blanco",
@@ -8899,7 +9464,9 @@
 "fib": 4.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410376012699)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "O"
 },
 {
 "n": "Galletas Choco leche con chocolatina Hacendado",
@@ -8910,7 +9477,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000146410)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Galletas Choco negro con chocolatina Hacendado",
@@ -8921,7 +9489,9 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000146397)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Galletas Chocominis sabor chocolate Hacendado",
@@ -8932,7 +9502,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000141590)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "S"
 },
 {
 "n": "Galletas Classic Choc Hacendado",
@@ -8943,7 +9515,8 @@
 "fib": 3.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001052576)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Galletas Cookies Hacendado",
@@ -8958,7 +9531,9 @@
 "ud": [
 18.75,
 "galleta"
-]
+],
+"alg": "GLS",
+"tr": "FH"
 },
 {
 "n": "Galletas Crunchy Choc Hacendado",
@@ -8969,7 +9544,9 @@
 "fib": 3.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000230645)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "FHLO"
 },
 {
 "n": "Galletas Digestive 0% azúcares añadidos Hacendado",
@@ -8984,7 +9561,8 @@
 "ud": [
 15,
 "galleta"
-]
+],
+"alg": "GHLOS"
 },
 {
 "n": "Galletas Digestive Hacendado",
@@ -8999,7 +9577,9 @@
 "ud": [
 14.3,
 "galleta"
-]
+],
+"alg": "G",
+"tr": "LS"
 },
 {
 "n": "Galletas Digestive avena chocolate con leche Hacendado",
@@ -9010,7 +9590,9 @@
 "fib": 6.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001013201)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "FO"
 },
 {
 "n": "Galletas Digestive chocolate con leche Hacendado",
@@ -9021,7 +9603,9 @@
 "fib": 3.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410376047042)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Galletas Digestive manzana & avena Hacendado",
@@ -9036,7 +9620,8 @@
 "ud": [
 48,
 "paquete"
-]
+],
+"alg": "GS"
 },
 {
 "n": "Galletas Divertidas chocolate con leche Hacendado",
@@ -9047,7 +9632,9 @@
 "fib": 2.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001013195)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "HS"
 },
 {
 "n": "Galletas Divertidas con cereales Hacendado",
@@ -9058,7 +9645,9 @@
 "fib": 2.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000226884)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "HOS"
 },
 {
 "n": "Galletas María Hacendado",
@@ -9069,7 +9658,8 @@
 "fib": 4.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000141026)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Galletas María Integral Hacendado",
@@ -9084,7 +9674,9 @@
 "ud": [
 6,
 "galleta"
-]
+],
+"alg": "GLU",
+"tr": "OS"
 },
 {
 "n": "Galletas María dorada Hacendado",
@@ -9099,7 +9691,9 @@
 "ud": [
 5.6,
 "galleta"
-]
+],
+"alg": "GLSU",
+"tr": "FH"
 },
 {
 "n": "Galletas María dorada Hacendado 0% azúcares añadidos",
@@ -9114,7 +9708,9 @@
 "ud": [
 5.6,
 "galleta"
-]
+],
+"alg": "GLU",
+"tr": "HS"
 },
 {
 "n": "Galletas María sin gluten y sin lactosa Hacendado",
@@ -9136,7 +9732,9 @@
 "fib": 3.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000141972)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "S"
 },
 {
 "n": "Galletas Roditas bañadas con chocolate blanco Hacendado",
@@ -9147,7 +9745,9 @@
 "fib": 1.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000138118)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "FO"
 },
 {
 "n": "Galletas avena Hacendado",
@@ -9162,7 +9762,9 @@
 "ud": [
 15.2,
 "galleta"
-]
+],
+"alg": "G",
+"tr": "LOS"
 },
 {
 "n": "Galletas avena y semillas Hacendado",
@@ -9177,7 +9779,9 @@
 "ud": [
 40,
 "paquete"
-]
+],
+"alg": "GLS",
+"tr": "FHO"
 },
 {
 "n": "Galletas canela Hacendado",
@@ -9188,7 +9792,8 @@
 "fib": 2.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000144300)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLSU"
 },
 {
 "n": "Galletas caramelizadas Lotus Biscoff",
@@ -9203,7 +9808,8 @@
 "ud": [
 7.75,
 "galleta"
-]
+],
+"alg": "GS"
 },
 {
 "n": "Galletas con avena sabor Choco Orange con relleno de crema de chocolate Hacendado",
@@ -9218,7 +9824,8 @@
 "ud": [
 42,
 "paquete"
-]
+],
+"alg": "G"
 },
 {
 "n": "Galletas con chocolate y crema de leche Hacendado",
@@ -9229,7 +9836,8 @@
 "fib": 2.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 4001518009000)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Galletas cookies sin gluten y sin lactosa Hacendado",
@@ -9244,7 +9852,8 @@
 "ud": [
 18.67,
 "galleta"
-]
+],
+"alg": "H"
 },
 {
 "n": "Galletas de cacao Caocream Hacendado rellenas de crema",
@@ -9259,7 +9868,9 @@
 "ud": [
 44,
 "paquete"
-]
+],
+"alg": "GS",
+"tr": "L"
 },
 {
 "n": "Galletas de cacao Caocream bañadas de chocolate blanco Hacendado rellenas de crema",
@@ -9270,7 +9881,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410376049848)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS"
 },
 {
 "n": "Galletas de espelta Hacendado 0% azúcares añadidos",
@@ -9281,7 +9893,9 @@
 "fib": 8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000142429)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "FO"
 },
 {
 "n": "Galletas de mantequilla Hacendado Belgas",
@@ -9296,7 +9910,9 @@
 "ud": [
 30,
 "bolsa"
-]
+],
+"alg": "GHL",
+"tr": "FS"
 },
 {
 "n": "Galletas rebuenas Hacendado rellenas de chocolate blanco",
@@ -9311,7 +9927,9 @@
 "ud": [
 25,
 "galleta"
-]
+],
+"alg": "GLSU",
+"tr": "O"
 },
 {
 "n": "Galletas rebuenas Hacendado rellenas sabor chocolate",
@@ -9322,7 +9940,8 @@
 "fib": 5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000141576)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLU"
 },
 {
 "n": "Galletas rellenas de chocolate Hacendado 0% azúcares añadidos",
@@ -9333,7 +9952,9 @@
 "fib": 3.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001049439)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLU",
+"tr": "FOS"
 },
 {
 "n": "Galletas tostadas Animadas Hacendado",
@@ -9344,7 +9965,9 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001034268)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "OS"
 },
 {
 "n": "Galletas tostadas Hacendado",
@@ -9355,7 +9978,8 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000143242)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Galletas tostadas Tosta Rica",
@@ -9366,7 +9990,8 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410014413611)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Galletas tradicionales Hacendado",
@@ -9377,7 +10002,9 @@
 "fib": 2.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410376047981)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Mini galletas Cookies Hacendado",
@@ -9392,7 +10019,8 @@
 "ud": [
 40,
 "paquete"
-]
+],
+"alg": "GLS"
 },
 {
 "n": "Mini galletas caritas Hacendado con crema de cacao",
@@ -9403,7 +10031,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000140852)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLS"
 },
 {
 "n": "Mini galletas de cacao Caocream Hacendado rellenas de crema",
@@ -9414,7 +10043,8 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001041525)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Obleas para helado Hacendado",
@@ -9425,7 +10055,8 @@
 "fib": 3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000159533)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pastas de aceite Hacendado",
@@ -9436,7 +10067,8 @@
 "fib": 2.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001019869)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FG"
 },
 {
 "n": "Rosquillas de chocolate con leche y coco Hacendado",
@@ -9447,7 +10079,9 @@
 "fib": 3.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000136565)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "F"
 },
 {
 "n": "Rosquillas de mantequilla Hacendado",
@@ -9458,7 +10092,8 @@
 "fib": 11,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001059056)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Surtido de galletas y barquillos Hacendado",
@@ -9469,7 +10104,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 4002652000670)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHLS",
+"tr": "CFT"
 },
 {
 "n": "Surtido de pastas artesanas Hacendado",
@@ -9480,7 +10117,9 @@
 "fib": 1.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000145871)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHLSU",
+"tr": "F"
 },
 {
 "n": "Tartaletas con relleno de fresa Hacendado",
@@ -9491,7 +10130,9 @@
 "fib": 1.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000141736)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "FL"
 },
 {
 "n": "Barra de helado sabor vainilla, chocolate y nata Hacendado",
@@ -9502,7 +10143,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000642141)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS"
 },
 {
 "n": "Castañas heladas de nata Hacendado",
@@ -9513,7 +10155,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000641458)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Granizado agua de cebada Hacendado",
@@ -9524,7 +10167,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000640277)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Granizado de café Hacendado",
@@ -9584,7 +10228,9 @@
 "ud": [
 35,
 "unidad"
-]
+],
+"alg": "GL",
+"tr": "FHOS"
 },
 {
 "n": "Helado Mochi coco Hacendado",
@@ -9599,7 +10245,9 @@
 "ud": [
 35,
 "unidad"
-]
+],
+"alg": "LU",
+"tr": "FGHS"
 },
 {
 "n": "Helado Mochi mango Hacendado",
@@ -9614,7 +10262,9 @@
 "ud": [
 35,
 "unidad"
-]
+],
+"alg": "LU",
+"tr": "FGHS"
 },
 {
 "n": "Helado bombón almendrado Hacendado sabor vainilla",
@@ -9625,7 +10275,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000640000)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Helado bombón negro sabor nata Hacendado",
@@ -9636,7 +10287,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000642486)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Helado capuccino Hacendado con sirope de café",
@@ -9647,7 +10299,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010255)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Helado choco cookies Hacendado con sirope y galletas de chocolate",
@@ -9658,7 +10311,8 @@
 "fib": 2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000644244)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Helado cookie dough Hacendado vainilla con trozos de galleta y salsa de caramelo",
@@ -9669,7 +10323,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001020865)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHLS",
+"tr": "CFO"
 },
 {
 "n": "Helado crocan choc vainilla Hacendado con lengua sabor chocolate",
@@ -9680,7 +10336,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000642301)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL",
+"tr": "S"
 },
 {
 "n": "Helado cucurucho sabor choco nata Hacendado",
@@ -9691,7 +10349,8 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000642516)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "CFGHLOST"
 },
 {
 "n": "Helado cucurucho sabor vainilla Hacendado",
@@ -9702,7 +10361,8 @@
 "fib": 1.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000862365)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Helado de cheesecake Hacendado con salsa de fresa",
@@ -9713,7 +10373,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000644367)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGHL"
 },
 {
 "n": "Helado de chocolate Hacendado con trocitos sabor chocolate",
@@ -9724,7 +10385,9 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000644008)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HLS",
+"tr": "F"
 },
 {
 "n": "Helado de turrón Hacendado",
@@ -9735,7 +10398,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000644459)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FHL"
 },
 {
 "n": "Helado duo brownie Hacendado sabor vainilla con trozos de bizcocho",
@@ -9746,7 +10410,8 @@
 "fib": 1.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 4007993036524)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLH"
 },
 {
 "n": "Helado hielo sorbete con horchata Hacendado",
@@ -9768,7 +10433,9 @@
 "fib": 1.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001019241)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLHCS",
+"tr": "F"
 },
 {
 "n": "Helado sabor huevo de chocolate Hacendado",
@@ -9779,7 +10446,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010224)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS",
+"tr": "CH"
 },
 {
 "n": "Helado sabor vainilla praliné con nueces pecán Hacendado y sirope de caramelo",
@@ -9790,7 +10459,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010248)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL"
 },
 {
 "n": "Helado salted caramel Hacendado con salsa de caramelo salado",
@@ -9801,7 +10471,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000229960)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HL",
+"tr": "FGS"
 },
 {
 "n": "Helado sorbete con limón Hacendado",
@@ -9812,7 +10484,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000645098)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Helado stracciatella Hacendado con sirope de chocolate",
@@ -9823,7 +10496,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010170)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FLS"
 },
 {
 "n": "Helado sándwich sabor nata Hacendado",
@@ -9838,7 +10512,9 @@
 "ud": [
 53,
 "helado"
-]
+],
+"alg": "GLU",
+"tr": "OS"
 },
 {
 "n": "Helado sándwich sabor nata Hacendado sin azúcares añadidos",
@@ -9853,7 +10529,9 @@
 "ud": [
 56,
 "unidad"
-]
+],
+"alg": "GLU",
+"tr": "OS"
 },
 {
 "n": "Medios cocos helados Hacendado",
@@ -9864,7 +10542,8 @@
 "fib": 0.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000641663)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Mini helado bombón almendrado Hacendado sabor vainilla",
@@ -9879,7 +10558,8 @@
 "ud": [
 44,
 "unidad"
-]
+],
+"alg": "F"
 },
 {
 "n": "Mini helado bombón sabor nocciola Hacendado",
@@ -9894,7 +10574,8 @@
 "ud": [
 50,
 "unidad"
-]
+],
+"alg": "FLS"
 },
 {
 "n": "Mini helado bombón surtido Hacendado",
@@ -9905,7 +10586,8 @@
 "fib": 0.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001009259)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Mini helado bombón surtido Hacendado sin azúcares añadidos",
@@ -9920,7 +10602,8 @@
 "ud": [
 41,
 "unidad"
-]
+],
+"alg": "FLS"
 },
 {
 "n": "Mini helado bombón vegetal pistacho Hacendado a base de anacardos",
@@ -9931,7 +10614,8 @@
 "fib": 3.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8006040610072)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FS"
 },
 {
 "n": "Mini helado bombón vegetal triple chocolate Hacendado a base de anacardos",
@@ -9942,7 +10626,8 @@
 "fib": 3.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8006040610089)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FS"
 },
 {
 "n": "Mini helado cucurucho sabor nata Hacendado",
@@ -9957,7 +10642,8 @@
 "ud": [
 22,
 "unidad"
-]
+],
+"alg": "FGLS"
 },
 {
 "n": "Mini helado sándwich sabor nata Hacendado",
@@ -9968,7 +10654,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000644503)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGLS"
 },
 {
 "n": "Mini helado sándwich sabor vainilla y cookie Hacendado",
@@ -9983,7 +10670,8 @@
 "ud": [
 63,
 "unidad"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Mini helados hielo sorbetes Hacendado",
@@ -9994,7 +10682,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000640871)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Super helado sándwich sabor nata Hacendado",
@@ -10009,7 +10698,8 @@
 "ud": [
 103,
 "unidad"
-]
+],
+"alg": "FGLS"
 },
 {
 "n": "Tarta helada sabor nata y chocolate Hacendado",
@@ -10020,7 +10710,9 @@
 "fib": 0.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000707116)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS",
+"tr": "F"
 },
 {
 "n": "Baguette ajo y finas hierbas Hacendado ultracongeladas",
@@ -10031,7 +10723,8 @@
 "fib": 2.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001055850)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Baguette jamón y queso Hacendado ultracongelada",
@@ -10042,7 +10735,8 @@
 "fib": 1.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001053566)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Bases de pizza sin gluten sin lactosa Hacendado ultracongeladas",
@@ -10068,7 +10762,9 @@
 "ud": [
 30,
 "unidad"
-]
+],
+"alg": "GL",
+"tr": "AHOPST"
 },
 {
 "n": "Pizza 4 quesos sin gluten y sin lactosa Hacendado ultracongelada",
@@ -10087,7 +10783,9 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL",
+"tr": "O"
 },
 {
 "n": "Pizza Americana Hacendado ultracongelada",
@@ -10106,7 +10804,8 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza Kebab con pollo asado Hacendado ultracongelada",
@@ -10125,7 +10824,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza Pepperoni barbacoa Hacendado ultracongelada",
@@ -10144,7 +10844,8 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizza Truffata con queso, champiñones y trufa Hacendado ultracongelada",
@@ -10163,7 +10864,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza atún Hacendado ultracongelada",
@@ -10182,7 +10884,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GLP"
 },
 {
 "n": "Pizza masa fina 4 quesos Hacendado ultracongelada",
@@ -10201,7 +10904,9 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL",
+"tr": "OS"
 },
 {
 "n": "Pizza masa fina Barbacoa Hacendado ultracongelada",
@@ -10220,7 +10925,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza masa fina jamón Hacendado ultracongelada",
@@ -10239,7 +10945,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizzas tomate y queso Hacendado ultracongeladas",
@@ -10258,7 +10965,8 @@
 "pz": [
 4,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Albóndigas de bacalao Camós congeladas",
@@ -10269,7 +10977,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8414045004015)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HP"
 },
 {
 "n": "Anillas de pota a la romana Hacendado ultracongeladas",
@@ -10280,7 +10989,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631633)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHM",
+"tr": "KLP"
 },
 {
 "n": "Aritos de surimi a la romana Hacendado ultracongelados",
@@ -10291,7 +11002,9 @@
 "fib": 1.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410063089126)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "MP",
+"tr": "K"
 },
 {
 "n": "Bocaditos de queso mozzarella, tomate y orégano Pizza Bites Hacendado ultracongelados",
@@ -10302,7 +11015,8 @@
 "fib": 1.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001055447)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Bocaditos de queso y chile Hot Cheese Hacendado ultracongelados",
@@ -10317,7 +11031,8 @@
 "ud": [
 16.75,
 "bocadito"
-]
+],
+"alg": "GLS"
 },
 {
 "n": "Croquetas caprichos de camembert Hacendado ultracongelados",
@@ -10332,7 +11047,8 @@
 "ud": [
 30,
 "croqueta"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Croquetas caprichos de jamón Hacendado ultracongeladas",
@@ -10347,7 +11063,9 @@
 "ud": [
 30,
 "croqueta"
-]
+],
+"alg": "GLS",
+"tr": "AHKP"
 },
 {
 "n": "Croquetas de jamón Hacendado ultracongeladas",
@@ -10358,7 +11076,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8427260048252)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Croquetas de merluza Hacendado ultracongelados",
@@ -10369,7 +11088,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8411530643322)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLP"
 },
 {
 "n": "Empanadillas de atún Hacendado ultracongeladas",
@@ -10380,7 +11100,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000634078)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHP"
 },
 {
 "n": "Figuritas de merluza empanadas Hacendado ultracongeladas",
@@ -10391,7 +11112,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631596)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHKLP"
 },
 {
 "n": "Filetes de boquerón en tempura Hacendado ultracongelado",
@@ -10402,7 +11124,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631145)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHKMP"
 },
 {
 "n": "Filetes de merluza al huevo Hacendado ultracongelados",
@@ -10413,7 +11136,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631015)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHP"
 },
 {
 "n": "Fingers de merluza Hacendado ultracongelados",
@@ -10424,7 +11148,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001055881)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GP"
 },
 {
 "n": "Fingers de queso Hacendado ultracongelados",
@@ -10435,7 +11160,9 @@
 "fib": 1.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000637390)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "O"
 },
 {
 "n": "Langostino caballitos rebozados Hacendado ultracongelados",
@@ -10446,7 +11173,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631442)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GKU",
+"tr": "OS"
 },
 {
 "n": "Merluza empanada pan fino Hacendado ultracongelada",
@@ -10461,7 +11190,9 @@
 "ud": [
 85,
 "filete"
-]
+],
+"alg": "GKMP",
+"tr": "HL"
 },
 {
 "n": "Muslitos de surimi Hacendado ultracongelados",
@@ -10472,7 +11203,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410063089621)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Palitos de merluza a la romana Hacendado ultracongelados",
@@ -10483,7 +11215,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631510)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GKLMP",
+"tr": "H"
 },
 {
 "n": "Rabas empanadas Hacendado ultracongeladas",
@@ -10494,7 +11228,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000631619)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GM",
+"tr": "HKLOPS"
 },
 {
 "n": "Relleno para kebab con carne de pollo asado Hacendado ultracongelado",
@@ -10505,7 +11241,9 @@
 "fib": 1.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000137784)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S",
+"tr": "AGO"
 },
 {
 "n": "San Jacobos empanados de york y queso Hacendado ultracongelados",
@@ -10520,7 +11258,9 @@
 "ud": [
 87.5,
 "san jacobo"
-]
+],
+"alg": "GLS",
+"tr": "O"
 },
 {
 "n": "Tequeños de queso Hacendado ultracongelados",
@@ -10531,7 +11271,9 @@
 "fib": 1.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000134134)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "OS"
 },
 {
 "n": "Torpedos de langostino Hacendado ultracongelados",
@@ -10542,7 +11284,8 @@
 "fib": 22,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000633736)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "K"
 },
 {
 "n": "Churros Hacendado ultracongelados",
@@ -10553,7 +11296,9 @@
 "fib": 1.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000155450)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "OS"
 },
 {
 "n": "Crepes Hacendado ultracongelados",
@@ -10568,7 +11313,8 @@
 "ud": [
 50,
 "crepe"
-]
+],
+"alg": "G"
 },
 {
 "n": "Mousse de queso Hacendado congelado",
@@ -10579,7 +11325,9 @@
 "fib": 0.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000876010)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "LS",
+"tr": "F"
 },
 {
 "n": "Porras Hacendado congeladas",
@@ -10590,7 +11338,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000151377)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "CFHS"
 },
 {
 "n": "Tarta Cookies & Cream Hacendado congelada",
@@ -10610,7 +11360,9 @@
 10,
 "porción",
 1
-]
+],
+"alg": "GHLS",
+"tr": "FOU"
 },
 {
 "n": "Tarta Ferrer bombón crujiente Hacendado congelada",
@@ -10630,7 +11382,8 @@
 10,
 "porción",
 1
-]
+],
+"alg": "FGHLS"
 },
 {
 "n": "Tarta San Marcos Hacendado congelada",
@@ -10641,7 +11394,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000875983)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGHLOS"
 },
 {
 "n": "Tarta de la abuela Hacendado congelada",
@@ -10652,7 +11406,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001036958)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Tarta de queso Hacendado congelada",
@@ -10663,7 +11418,9 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000096418)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLH",
+"tr": "FSU"
 },
 {
 "n": "Tarta red velvet Hacendado congelada",
@@ -10674,7 +11431,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000876072)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "G"
 },
 {
 "n": "Tarta selva negra Hacendado congelada",
@@ -10685,7 +11443,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000876027)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Tarta tres chocolates Hacendado congelada",
@@ -10705,7 +11464,8 @@
 10,
 "porción",
 1
-]
+],
+"alg": "G"
 },
 {
 "n": "Tarta tres leches con dulce de leche Hacendado congelada",
@@ -10716,7 +11476,8 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001059568)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Trenza hojaldre de mantequilla Hacendado congelada",
@@ -10727,7 +11488,8 @@
 "fib": 1.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436554241439)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "12 Artesanitos surtidos",
@@ -10760,7 +11522,8 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001038211)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Bizcocho con azúcar moreno y nueces",
@@ -10771,7 +11534,8 @@
 "fib": 0.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001026447)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHF"
 },
 {
 "n": "Bizcocho de cacao",
@@ -10782,7 +11546,9 @@
 "fib": 0.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001030697)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHLS",
+"tr": "FOU"
 },
 {
 "n": "Bizcocho de manzana",
@@ -10793,7 +11559,8 @@
 "fib": 1.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001047640)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH"
 },
 {
 "n": "Bizcocho de yogur Hacendado",
@@ -10804,7 +11571,9 @@
 "fib": 1.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000839954)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "FOSU"
 },
 {
 "n": "Empanada de atún",
@@ -10815,7 +11584,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 2105900842847)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GP"
 },
 {
 "n": "Empanada de carne",
@@ -10835,7 +11605,8 @@
 8,
 "porción",
 1
-]
+],
+"alg": "G"
 },
 {
 "n": "Almendras rellenas de turrón Hacendado",
@@ -10846,7 +11617,8 @@
 "fib": 4.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000364210)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGHS"
 },
 {
 "n": "Bizcocho Hacendado",
@@ -10857,7 +11629,8 @@
 "fib": 2.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001037863)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH"
 },
 {
 "n": "Bizcochos Hacendado",
@@ -10868,7 +11641,9 @@
 "fib": 1.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000820990)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH",
+"tr": "FLS"
 },
 {
 "n": "Bizcochos de huevo Hacendado",
@@ -10879,7 +11654,8 @@
 "fib": 1.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000233721)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH"
 },
 {
 "n": "Bocaditos bañados al cacao Hacendado",
@@ -10890,7 +11666,9 @@
 "fib": 2.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000820983)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "FO"
 },
 {
 "n": "Bollo con pepitas de chocolate Hacendado Choco Buns",
@@ -10905,7 +11683,9 @@
 "ud": [
 41.67,
 "unidad"
-]
+],
+"alg": "GHLS",
+"tr": "F"
 },
 {
 "n": "Crepes rellenos de chocolate Hacendado",
@@ -10920,7 +11700,8 @@
 "ud": [
 32,
 "crepe"
-]
+],
+"alg": "FGHLS"
 },
 {
 "n": "Croissant Hacendado",
@@ -10935,7 +11716,9 @@
 "ud": [
 36,
 "unidad"
-]
+],
+"alg": "GH",
+"tr": "FLOS"
 },
 {
 "n": "Croissant relleno de crema al cacao Hacendado",
@@ -10950,7 +11733,9 @@
 "ud": [
 41.7,
 "unidad"
-]
+],
+"alg": "FGLS",
+"tr": "O"
 },
 {
 "n": "Ensaimadas Hacendado",
@@ -10961,7 +11746,9 @@
 "fib": 2.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000820907)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH",
+"tr": "FLS"
 },
 {
 "n": "Fartons tradicionales Polo",
@@ -10976,7 +11763,9 @@
 "ud": [
 20,
 "unidad"
-]
+],
+"alg": "GH",
+"tr": "CFLOS"
 },
 {
 "n": "Figuritas de mazapán Hacendado",
@@ -10987,7 +11776,8 @@
 "fib": 3.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000158604)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Gofres clásicos Hacendado",
@@ -11002,7 +11792,8 @@
 "ud": [
 110,
 "gofre"
-]
+],
+"alg": "G"
 },
 {
 "n": "Gofres con chocolate Hacendado",
@@ -11013,7 +11804,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001016868)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGHLS"
 },
 {
 "n": "Huesos de santo Hacendado",
@@ -11043,7 +11835,9 @@
 "ud": [
 34.4,
 "magdalena"
-]
+],
+"alg": "GH",
+"tr": "FLOS"
 },
 {
 "n": "Magdalenas integrales 0% azúcares añadidos Hacendado",
@@ -11058,7 +11852,9 @@
 "ud": [
 35,
 "magdalena"
-]
+],
+"alg": "GHO",
+"tr": "FLS"
 },
 {
 "n": "Magdalenas sin gluten Hacendado",
@@ -11073,7 +11869,8 @@
 "ud": [
 35,
 "magdalena"
-]
+],
+"alg": "HS"
 },
 {
 "n": "Mantecadas Hacendado",
@@ -11084,7 +11881,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000163172)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GH",
+"tr": "FO"
 },
 {
 "n": "Mazapán de Soto Hacendado",
@@ -11095,7 +11894,8 @@
 "fib": 5.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000158611)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F"
 },
 {
 "n": "Mini magdalenas con pepitas de chocolate con leche Hacendado",
@@ -11110,7 +11910,9 @@
 "ud": [
 17,
 "magdalena"
-]
+],
+"alg": "GHLS",
+"tr": "O"
 },
 {
 "n": "Napolitanas con relleno de cacao Hacendado",
@@ -11125,7 +11927,9 @@
 "ud": [
 46.3,
 "unidad"
-]
+],
+"alg": "FGHLS",
+"tr": "O"
 },
 {
 "n": "Napolitanas con relleno sabor crema Hacendado",
@@ -11140,7 +11944,8 @@
 "ud": [
 46.3,
 "unidad"
-]
+],
+"alg": "G"
 },
 {
 "n": "Palmeritas Hacendado",
@@ -11155,7 +11960,9 @@
 "ud": [
 11.25,
 "unidad"
-]
+],
+"alg": "G",
+"tr": "FHLS"
 },
 {
 "n": "Pan de Cádiz Hacendado",
@@ -11166,7 +11973,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000360137)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHF"
 },
 {
 "n": "Pan de leche Hacendado",
@@ -11181,7 +11989,9 @@
 "ud": [
 40,
 "unidad"
-]
+],
+"alg": "GHL",
+"tr": "FOS"
 },
 {
 "n": "Pandoro Balocco",
@@ -11192,7 +12002,9 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8001100058979)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "CFOS"
 },
 {
 "n": "Panettone con pasas y naranja Hacendado",
@@ -11214,7 +12026,9 @@
 "fib": 1.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001013447)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHLS",
+"tr": "FO"
 },
 {
 "n": "Rosegones pasta de almendras Hacendado",
@@ -11225,7 +12039,9 @@
 "fib": 3.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000829009)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FGH",
+"tr": "S"
 },
 {
 "n": "Sobaos Hacendado",
@@ -11236,7 +12052,8 @@
 "fib": 2.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001018848)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "G"
 },
 {
 "n": "Tortas de aceite Inés Rosales",
@@ -11251,7 +12068,8 @@
 "ud": [
 30,
 "torta"
-]
+],
+"alg": "G"
 },
 {
 "n": "Valencianas Hacendado",
@@ -11266,7 +12084,9 @@
 "ud": [
 29,
 "unidad"
-]
+],
+"alg": "FGHL",
+"tr": "S"
 },
 {
 "n": "Grissini palitos de pan Hacendado",
@@ -11277,7 +12097,9 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8001405089876)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Palitos con frutos secos Hacendado",
@@ -11288,7 +12110,9 @@
 "fib": 4.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000133724)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GFC",
+"tr": "LOS"
 },
 {
 "n": "Palitos de pan 100% trigo espelta integral Anitin",
@@ -11299,7 +12123,9 @@
 "fib": 7.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8423102210351)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "CLO"
 },
 {
 "n": "Palitos de pan con aceitunas Hacendado",
@@ -11310,7 +12136,8 @@
 "fib": 4.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001024535)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Palitos de pan con cacahuete Anitin",
@@ -11321,7 +12148,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8423102210160)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GC"
 },
 {
 "n": "Palitos de pan con chocolate Anitin",
@@ -11332,7 +12160,8 @@
 "fib": 2.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8423102210085)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GLS"
 },
 {
 "n": "Palitos de pan con pipas Anitin",
@@ -11352,7 +12181,8 @@
 "ud": [
 83,
 "paquete"
-]
+],
+"alg": "GS"
 },
 {
 "n": "Palitos de pan con queso Anitin",
@@ -11363,7 +12193,9 @@
 "fib": 3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8423102210207)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL",
+"tr": "COS"
 },
 {
 "n": "Panes especiales con tomate y orégano Hacendado",
@@ -11384,7 +12216,9 @@
 "ud": [
 10,
 "tosta"
-]
+],
+"alg": "G",
+"tr": "CLOS"
 },
 {
 "n": "Panes especiales pipas calabaza Hacendado",
@@ -11395,7 +12229,8 @@
 "fib": 3.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000868350)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Panes especiales sabor fuet Hacendado",
@@ -11406,7 +12241,8 @@
 "fib": 2.9,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001028731)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Panes especiales sabor pizza con queso Hacendado",
@@ -11421,7 +12257,9 @@
 "ud": [
 80,
 "paquete"
-]
+],
+"alg": "GL",
+"tr": "CS"
 },
 {
 "n": "Picatostes fritos Hacendado",
@@ -11443,7 +12281,8 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000827883)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Picos 100% integral de trigo Hacendado",
@@ -11454,7 +12293,9 @@
 "fib": 11,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000862150)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GO",
+"tr": "CS"
 },
 {
 "n": "Picos Hacendado",
@@ -11465,7 +12306,8 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000822796)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Picos camperos Hacendado",
@@ -11476,7 +12318,8 @@
 "fib": 3.6,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000679536)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Picos saladitos Hacendado",
@@ -11487,7 +12330,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000136312)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "CLS"
 },
 {
 "n": "Picos sin gluten Hacendado",
@@ -11498,7 +12343,8 @@
 "fib": 2.3,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000134509)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "FHS"
 },
 {
 "n": "Piquitos con salvado San Roque",
@@ -11509,7 +12355,8 @@
 "fib": 0.1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8437006994002)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Regañá Hacendado",
@@ -11520,7 +12367,9 @@
 "fib": 3.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000823656)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "F"
 },
 {
 "n": "Regañá artesana Hacendado",
@@ -11531,7 +12380,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000868329)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Rosquilletas de horno Anitin",
@@ -11553,7 +12404,9 @@
 "fib": 4.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8423102210115)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "CS"
 },
 {
 "n": "Rosquilletas tradicionales Hacendado",
@@ -11575,7 +12428,8 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001034930)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Ensalada de marisco Listo para Comer",
@@ -11590,18 +12444,20 @@
 "ud": [
 300,
 "envase"
-]
+],
+"alg": "KM"
 },
 {
 "n": "Poke salmón",
 "g": "x",
-"p": 5,
-"c": 21,
-"f": 4,
+"p": 3.5,
+"c": 27,
+"f": 3.9,
 "fib": 0,
-"src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001001888)",
+"src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001001888; 158 kcal, comprobado 23 dic)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Surtido sushi Bento mix",
@@ -11612,7 +12468,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001002748)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "ACHKLMOPSU"
 },
 {
 "n": "Surtido sushi Bento pequeño",
@@ -11643,7 +12500,8 @@
 12,
 "porción",
 1
-]
+],
+"alg": "H"
 },
 {
 "n": "Tortilla de patata con cebolla Listo para Comer",
@@ -11663,7 +12521,8 @@
 12,
 "porción",
 1
-]
+],
+"alg": "H"
 },
 {
 "n": "Ñoquis pesto rojo Listo para Comer",
@@ -11678,7 +12537,8 @@
 "ud": [
 400,
 "envase"
-]
+],
+"alg": "F"
 },
 {
 "n": "Pasta fresca gnocchi Hacendado",
@@ -11699,7 +12559,9 @@
 "ud": [
 500,
 "paquete"
-]
+],
+"alg": "G",
+"tr": "S"
 },
 {
 "n": "Focaccia con tomates cherry Hacendado",
@@ -11710,7 +12572,9 @@
 "fib": 1.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001031106)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "FHLOPS"
 },
 {
 "n": "Masa fresca pizza Hacendado",
@@ -11721,7 +12585,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001036163)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "LOS"
 },
 {
 "n": "Masa fresca pizza de cereales y semillas Hacendado",
@@ -11732,7 +12598,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000634771)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "L"
 },
 {
 "n": "Masa pizza fresca familiar Hacendado",
@@ -11743,7 +12611,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001012655)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pizza 4 quesos Hacendado",
@@ -11762,7 +12631,9 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL",
+"tr": "H"
 },
 {
 "n": "Pizza 4 quesos familiar Hacendado",
@@ -11781,7 +12652,9 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "GL",
+"tr": "H"
 },
 {
 "n": "Pizza Formaggi Hacendado 4 quesos",
@@ -11800,7 +12673,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza Frankfurt Hacendado",
@@ -11819,7 +12693,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizza Prosciutto Hacendado jamón y queso",
@@ -11838,7 +12713,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza Tex-mex Hacendado con pollo asado marinado",
@@ -11857,7 +12733,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizza atún y bacón Hacendado",
@@ -11876,7 +12753,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GLP"
 },
 {
 "n": "Pizza barbacoa Hacendado",
@@ -11895,7 +12773,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza barbacoa familiar Hacendado",
@@ -11914,7 +12793,8 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizza carbonara Hacendado",
@@ -11933,7 +12813,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GLH"
 },
 {
 "n": "Pizza carbonara familiar Hacendado",
@@ -11952,7 +12833,8 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "GLH"
 },
 {
 "n": "Pizza carnívora Hacendado",
@@ -11971,7 +12853,8 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizza jamón y queso Hacendado",
@@ -11990,7 +12873,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza jamón y queso familiar Hacendado",
@@ -12009,7 +12893,8 @@
 "pz": [
 8,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza jamón y queso sin gluten y sin lactosa Hacendado",
@@ -12028,7 +12913,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "O"
 },
 {
 "n": "Pizza pepperoni Hacendado",
@@ -12047,7 +12933,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza pollo Hacendado",
@@ -12066,7 +12953,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza pollo y bacón Hacendado",
@@ -12085,7 +12973,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Pizza romana Hacendado con champiñones salteados",
@@ -12104,7 +12993,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "G"
 },
 {
 "n": "Pizza serrana Hacendado",
@@ -12123,7 +13013,8 @@
 "pz": [
 6,
 "porción"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Rosca jamón serrano y queso emmental Hacendado",
@@ -12134,7 +13025,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010668)",
 "sw": false,
-"al": []
+"al": [],
+"tr": "OS",
+"alg": "L"
 },
 {
 "n": "Rosca lomo, bacón y queso emmental Hacendado",
@@ -12145,7 +13038,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001010675)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Albóndigas en salsa Hacendado",
@@ -12160,7 +13054,8 @@
 "ud": [
 420,
 "bote"
-]
+],
+"alg": "HS"
 },
 {
 "n": "Albóndigas guisadas Hacendado",
@@ -12175,7 +13070,8 @@
 "ud": [
 275,
 "envase"
-]
+],
+"alg": "GHL"
 },
 {
 "n": "Alubias a la jardinera Hacendado",
@@ -12216,7 +13112,9 @@
 "ud": [
 280,
 "bandeja"
-]
+],
+"alg": "GKMP",
+"tr": "LU"
 },
 {
 "n": "Arroz de secreto ibérico con setas Hacendado",
@@ -12231,7 +13129,8 @@
 "ud": [
 280,
 "bandeja"
-]
+],
+"tr": "FGHKMOPSU"
 },
 {
 "n": "Arroz de verduras Hacendado",
@@ -12246,7 +13145,8 @@
 "ud": [
 280,
 "bandeja"
-]
+],
+"tr": "L"
 },
 {
 "n": "Burgers vegetales Hacendado con calabaza",
@@ -12261,7 +13161,9 @@
 "ud": [
 80,
 "hamburguesa"
-]
+],
+"alg": "GS",
+"tr": "AOT"
 },
 {
 "n": "Callos a la madrileña Hacendado",
@@ -12283,7 +13185,8 @@
 "fib": 1,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001050008)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Carne de cerdo Pulled Pork Hacendado sabor barbacoa",
@@ -12298,7 +13201,8 @@
 "ud": [
 200,
 "bandeja"
-]
+],
+"tr": "L"
 },
 {
 "n": "Cocido Hacendado",
@@ -12328,7 +13232,9 @@
 "ud": [
 90,
 "unidad"
-]
+],
+"alg": "GS",
+"tr": "AHO"
 },
 {
 "n": "Fabada Hacendado",
@@ -12358,7 +13264,9 @@
 "ud": [
 65,
 "paquete"
-]
+],
+"alg": "AGS",
+"tr": "KLO"
 },
 {
 "n": "Flautas de bacón y queso",
@@ -12369,7 +13277,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8411396000772)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Flautas de pollo y queso",
@@ -12380,7 +13289,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8411396000734)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GL"
 },
 {
 "n": "Garbanzos a la jardinera Hacendado",
@@ -12421,7 +13331,8 @@
 "ud": [
 350,
 "bandeja"
-]
+],
+"alg": "GHL"
 },
 {
 "n": "Lasaña boloñesa familiar Hacendado",
@@ -12441,7 +13352,8 @@
 2,
 "ración",
 1
-]
+],
+"alg": "GHL"
 },
 {
 "n": "Lasaña de espinacas y requesón Hacendado",
@@ -12456,7 +13368,8 @@
 "ud": [
 350,
 "bandeja"
-]
+],
+"alg": "FGHL"
 },
 {
 "n": "Lasaña de pollo Hacendado",
@@ -12471,7 +13384,9 @@
 "ud": [
 350,
 "bandeja"
-]
+],
+"alg": "HL",
+"tr": "G"
 },
 {
 "n": "Lentejas a la jardinera Hacendado",
@@ -12516,7 +13431,8 @@
 "ud": [
 280,
 "bandeja"
-]
+],
+"alg": "GHLO"
 },
 {
 "n": "Migas Hacendado",
@@ -12527,7 +13443,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000232892)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS"
 },
 {
 "n": "Mini burgers vegetales Hacendado con espinacas y zanahoria",
@@ -12542,7 +13459,9 @@
 "ud": [
 50,
 "hamburguesa"
-]
+],
+"alg": "G",
+"tr": "AO"
 },
 {
 "n": "Pasta tiburón Mac & Cheese Hacendado con salsa de queso",
@@ -12557,7 +13476,9 @@
 "ud": [
 190,
 "paquete"
-]
+],
+"alg": "GL",
+"tr": "AHKMOS"
 },
 {
 "n": "Patatas bravas con allioli y salsa picante Hacendado",
@@ -12568,7 +13489,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001028793)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Patatas fritas con carne kebab y salsa Hacendado",
@@ -12609,18 +13531,20 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8437002390037)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Seitán Soria Natural lonchas",
 "g": "x",
-"p": 20,
-"c": 14,
-"f": 1.2,
+"p": 19,
+"c": 7.9,
+"f": 1.6,
 "fib": 2.7,
-"src": "Mercadona: etiqueta (Open Food Facts, EAN 8422947520502)",
+"src": "Mercadona: etiqueta (Open Food Facts, EAN 8422947520502; 125 kcal, comprobado 23 dic)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS"
 },
 {
 "n": "Spaghetti carbonara Hacendado",
@@ -12635,7 +13559,9 @@
 "ud": [
 280,
 "bandeja"
-]
+],
+"alg": "GL",
+"tr": "H"
 },
 {
 "n": "Sándwiches jamón y queso Hacendado",
@@ -12650,7 +13576,8 @@
 "ud": [
 120,
 "unidad"
-]
+],
+"alg": "GL"
 },
 {
 "n": "Tortilla de patata Hacendado",
@@ -12670,7 +13597,8 @@
 6,
 "porción",
 1
-]
+],
+"alg": "H"
 },
 {
 "n": "Tortilla de patata con chorizo Hacendado",
@@ -12690,7 +13618,8 @@
 6,
 "porción",
 1
-]
+],
+"alg": "H"
 },
 {
 "n": "Tortilla de patata y cebolla Hacendado",
@@ -12710,7 +13639,8 @@
 6,
 "porción",
 1
-]
+],
+"alg": "H"
 },
 {
 "n": "Ensalada de pasta al estilo Italiana Hacendado",
@@ -12725,7 +13655,9 @@
 "ud": [
 200,
 "tarrina"
-]
+],
+"alg": "FGL",
+"tr": "KOPU"
 },
 {
 "n": "Ensaladilla Delicias del mar Hacendado",
@@ -12736,7 +13668,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807823)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Ensaladilla al estilo Portuguesa Hacendado",
@@ -12747,7 +13680,8 @@
 "fib": 2.5,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8435605401839)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H"
 },
 {
 "n": "Ensaladilla americana Hacendado",
@@ -12758,7 +13692,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807816)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HO",
+"tr": "FKLPSU"
 },
 {
 "n": "Ensaladilla rusa Hacendado",
@@ -12769,7 +13705,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807953)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HPS"
 },
 {
 "n": "Hummus de garbanzos Hacendado con pimiento del piquillo asado",
@@ -12780,7 +13717,8 @@
 "fib": 7.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8432089101422)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "Z"
 },
 {
 "n": "Hummus de garbanzos Hacendado receta clásica",
@@ -12791,7 +13729,8 @@
 "fib": 8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8432089108018)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "Z"
 },
 {
 "n": "Hummus de garbanzos Tropical Hacendado con mango y curry",
@@ -12802,7 +13741,8 @@
 "fib": 2.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001061196)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "Z"
 },
 {
 "n": "Mini sándwich de pavo y huevo revuelto Mini & Go Hacendado",
@@ -12817,7 +13757,8 @@
 "ud": [
 70,
 "unidad"
-]
+],
+"alg": "GHS"
 },
 {
 "n": "Pastel de atún Hacendado",
@@ -12828,7 +13769,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000047984)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "P"
 },
 {
 "n": "Patatas con allioli Hacendado",
@@ -12839,7 +13781,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000677983)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "H",
+"tr": "P"
 },
 {
 "n": "Sándwich atún y huevo Hacendado",
@@ -12854,7 +13798,9 @@
 "ud": [
 185,
 "unidad"
-]
+],
+"alg": "GHPS",
+"tr": "FKLOU"
 },
 {
 "n": "Sándwich pollo y queso Hacendado",
@@ -12869,7 +13815,9 @@
 "ud": [
 185,
 "unidad"
-]
+],
+"alg": "GHLS",
+"tr": "FKOPU"
 },
 {
 "n": "Tabulé oriental Hacendado",
@@ -12880,7 +13828,9 @@
 "fib": 1.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807946)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GK",
+"tr": "CFHLOPSU"
 },
 {
 "n": "Tofu firme Hacendado",
@@ -12891,7 +13841,8 @@
 "fib": 0.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410789140118)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "S"
 },
 {
 "n": "Tsatsiki Hacendado",
@@ -12902,7 +13853,8 @@
 "fib": 1.4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000809803)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Flan de café Hacendado",
@@ -12913,7 +13865,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000676337)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HL",
+"tr": "FS"
 },
 {
 "n": "Flan de huevo +Proteínas 10 g 0% MG 0% azúcares añadidos",
@@ -12924,7 +13878,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000676351)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "HL",
+"tr": "F"
 },
 {
 "n": "Flan de huevo sin azúcares añadidos Hacendado",
@@ -12935,7 +13891,8 @@
 "fib": 1.8,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000682659)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FHLS"
 },
 {
 "n": "Flan de vainilla con caramelo Hacendado",
@@ -12946,7 +13903,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000681065)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
@@ -12961,7 +13919,8 @@
 "ud": [
 120,
 "natilla"
-]
+],
+"alg": "L"
 },
 {
 "n": "Natillas de chocolate con leche Hacendado",
@@ -12976,7 +13935,8 @@
 "ud": [
 125,
 "natilla"
-]
+],
+"alg": "LS"
 },
 {
 "n": "Natillas sabor vainilla +Proteínas 12 g",
@@ -12991,7 +13951,8 @@
 "ud": [
 120,
 "natilla"
-]
+],
+"alg": "L"
 },
 {
 "n": "Natillas sabor vainilla Hacendado",
@@ -13006,7 +13967,8 @@
 "ud": [
 125,
 "natilla"
-]
+],
+"alg": "L"
 },
 {
 "n": "Kaiku Caffè Latte Proteína Mr Big (vaso 370 ml)",
@@ -13026,7 +13988,8 @@
 "ud": [
 370,
 "vaso"
-]
+],
+"alg": "L"
 },
 {
 "n": "Pan tostado de ajo y perejil Hacendado",
@@ -13046,7 +14009,8 @@
 "ud": [
 9,
 "tosta"
-]
+],
+"alg": "G"
 },
 {
 "n": "Yuppie Choco barquillo con cobertura de cacao",
@@ -13065,7 +14029,8 @@
 "ud": [
 15,
 "barquillo"
-]
+],
+"alg": "G"
 },
 {
 "n": "Milka Choco & Cake (bizcocho relleno de chocolate)",
@@ -13086,7 +14051,8 @@
 "ud": [
 35,
 "bizcocho"
-]
+],
+"alg": "GH"
 },
 {
 "n": "Lay's Campesinas (patatas fritas)",
@@ -13176,6 +14142,212 @@
 "ud": [
 250,
 "vaso"
+]
+},
+{
+"n": "Refresco de cola",
+"g": "x",
+"p": 0,
+"c": 10.4,
+"f": 0,
+"fib": 0,
+"src": "Mercadona: etiqueta Refresco cola Hacendado (Open Food Facts, EAN 8480000290328; 42 kcal por 100 ml; lata 330 ml)",
+"sw": false,
+"al": [
+"coca cola",
+"cocacola",
+"coca-cola",
+"pepsi",
+"refresco",
+"cola",
+"refresco de cola hacendado"
+],
+"ud": [
+330,
+"lata"
+]
+},
+{
+"n": "Refresco de cola zero",
+"g": "x",
+"p": 0,
+"c": 0,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta Coca-Cola Zero (Open Food Facts, EAN 5000112594218; 0 kcal por 100 ml)",
+"sw": false,
+"al": [
+"coca cola zero",
+"cocacola zero",
+"coca-cola zero",
+"coca cola light",
+"pepsi max",
+"refresco zero",
+"cola zero",
+"cola light"
+],
+"ud": [
+330,
+"lata"
+]
+},
+{
+"n": "Cerveza",
+"g": "x",
+"p": 0.5,
+"c": 10.4,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 168746: Beer, regular (HC 3,55 g + alcohol 3,9 g; 43 kcal por 100 ml). Las kcal del alcohol (7 por g) van sumadas en los hidratos para que el total cuadre",
+"sw": false,
+"al": [
+"cerveza",
+"cerveza con alcohol",
+"caña",
+"cana",
+"tercio",
+"birra",
+"lager",
+"mahou",
+"estrella",
+"cruzcampo",
+"steinburg"
+],
+"ud": [
+330,
+"tercio"
+],
+"alg": "G"
+},
+{
+"n": "Vino tinto",
+"g": "x",
+"p": 0.1,
+"c": 21.2,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 173190: Wine, table, red (HC 2,6 g + alcohol 10,6 g; 85 kcal por 100 ml). Las kcal del alcohol van sumadas en los hidratos para que el total cuadre",
+"sw": false,
+"al": [
+"vino",
+"copa de vino",
+"tinto",
+"vino rosado"
+],
+"ud": [
+150,
+"copa"
+],
+"alg": "U"
+},
+{
+"n": "Vino blanco",
+"g": "x",
+"p": 0.1,
+"c": 20.6,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 174837: Wine, table, white (HC 2,6 g + alcohol 10,3 g; 82 kcal por 100 ml). Las kcal del alcohol van sumadas en los hidratos para que el total cuadre",
+"sw": false,
+"al": [
+"vino",
+"copa de vino",
+"blanco",
+"cava"
+],
+"ud": [
+150,
+"copa"
+],
+"alg": "U"
+},
+{
+"n": "Café solo",
+"g": "x",
+"p": 0.1,
+"c": 0,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14209: Coffee, brewed (1 kcal por 100 ml)",
+"sw": false,
+"al": [
+"cafe",
+"cafe solo",
+"expreso",
+"espresso",
+"americano",
+"cafe americano",
+"cortado sin leche"
+],
+"ud": [
+50,
+"café"
+]
+},
+{
+"n": "Polvorón",
+"g": "x",
+"p": 6.4,
+"c": 60.7,
+"f": 26.9,
+"fib": 3.1,
+"src": "Etiqueta Polvorón tradicional La Estepeña (Open Food Facts, EAN 8410282201057; 517 kcal; caja 650 g ≈ 18 unidades)",
+"sw": false,
+"al": [
+"polvorones",
+"polvoron de almendra",
+"dulces de navidad"
+],
+"ud": [
+36,
+"polvorón"
+],
+"alg": "FGS"
+},
+{
+"n": "Mantecado",
+"g": "x",
+"p": 4.9,
+"c": 68.6,
+"f": 24,
+"fib": 0,
+"src": "Etiqueta Mantecados bonÀrea (Open Food Facts, EAN 8413585016786; 510 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"mantecados",
+"dulces de navidad"
+],
+"alg": "G"
+},
+{
+"n": "Roscón de Reyes",
+"g": "x",
+"p": 9.2,
+"c": 54,
+"f": 11,
+"fib": 3.1,
+"src": "Etiqueta Roscón de Reyes Carrefour 750 g (Open Food Facts, EAN 5604621395252; 358 kcal; sin relleno)",
+"sw": false,
+"al": [
+"roscon",
+"roscon de reyes",
+"rosco de reyes"
+],
+"alg": "FGHLU"
+},
+{
+"n": "Alitas de pollo",
+"g": "p",
+"p": 17.5,
+"c": 0,
+"f": 12.9,
+"fib": 0,
+"src": "USDA SR 05100: Chicken, wing, meat and skin, raw (191 kcal)",
+"sw": false,
+"al": [
+"alitas",
+"alas de pollo",
+"alita de pollo"
 ]
 }
 ]

@@ -743,7 +743,49 @@ def fill_comp(J):
     d.column_dimensions['A'].width = 22; d.column_dimensions['B'].width = 60
     out = io.BytesIO(); wb.save(out); return out.getvalue()
 
+# 24 dic: los clientes de otros profesionales (J['pro']) descargaban la plantilla de Robert con su nombre, «Tactical Biscuit Training»,
+# su logo y su nombre en las propiedades del archivo. Se cambia por la marca del profesional (J['brand']) o queda neutra.
+_PNG1 = bytes.fromhex('89504e470d0a1a0a0000000d49484452000000010000000108060000001f15c489'
+                      '0000000b49444154789c6360000200000500017a5eab3f0000000049454e44ae426082')  # 1×1 transparente
+_LOGOS = ('word/media/tbt_logo.png', 'word/media/tbt_watermark.png', 'xl/media/image1.png')
+
+def debrand(b, brand='', name=''):
+    import zipfile, re as _re
+    brand = (brand or '').strip(); name = (name or '').strip() or brand
+    def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    B, N = esc(brand), esc(name)
+    src = zipfile.ZipFile(io.BytesIO(b)); out = io.BytesIO(); dst = zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED)
+    for it in src.infolist():
+        data = src.read(it.filename)
+        if it.filename in _LOGOS:
+            data = _PNG1
+        elif it.filename.endswith('.xml') or it.filename.endswith('.rels'):
+            t = data.decode('utf-8')
+            if it.filename == 'docProps/core.xml':
+                t = _re.sub(r'<dc:creator>[^<]*</dc:creator>', '<dc:creator>%s</dc:creator>' % N, t)
+                t = _re.sub(r'<cp:lastModifiedBy>[^<]*</cp:lastModifiedBy>', '<cp:lastModifiedBy>%s</cp:lastModifiedBy>' % N, t)
+            # «Plan elaborado por Robert · Tactical Biscuit Training. Este plan…» (nombre y marca en trozos distintos)
+            t = t.replace(' · Tactical Biscuit Training. Este plan', '. Este plan' if B else 'Este plan')
+            if not N:
+                t = t.replace('>Plan elaborado por <', '><')
+            if B:
+                t = t.replace('Tactical Biscuit Training', B).replace('TACTICAL BISCUIT TRAINING', B.upper())
+            else:
+                for x in ('Tactical Biscuit Training  ·  ', 'Tactical Biscuit Training · ', ' · Tactical Biscuit Training', 'Tactical Biscuit Training', 'TACTICAL BISCUIT TRAINING'):
+                    t = t.replace(x, '')
+            t = t.replace(' · elaborado por Robert', (' · elaborado por ' + N) if N else '').replace('elaborado por Robert', ('elaborado por ' + N) if N else '')
+            t = _re.sub(r'>Robert Gaita<', '>%s<' % N, t)
+            t = _re.sub(r'>Robert<', '>%s<' % N, t)
+            data = t.encode('utf-8')
+        dst.writestr(it, data)
+    dst.close(); return out.getvalue()
+
 def export(J):
+    b, ext, w = _export(J)
+    if J.get('pro'): b = debrand(b, J.get('brand'), J.get('coach'))
+    return b, ext, w
+
+def _export(J):
     """Devuelve (bytes, extensión, avisos)."""
     if J.get('kind') == 'diet': return fill_plan(J), 'docx', []
     if J.get('kind') == 'run': return fill_run(J), 'xlsx', []

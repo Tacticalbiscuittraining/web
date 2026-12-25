@@ -37,6 +37,8 @@ def _n(t):
 GENERIC = {'aove': 'AOVE', 'fruta': 'Fruta', 'verdura': 'Verdura', 'verduras': 'Verdura', 'pescado blanco': 'Pescado blanco', 'legumbre': 'Legumbre'}
 FOOD = []  # (regex, nombre que se muestra, clave de la tabla, [P, HC, G])
 for x in FOODDB:
+    # 25 dic: los platos de receta («arroz con pollo») no entran aquí: en un plan de Word «150 g pollo con verduras» es el pollo, no el plato hecho
+    if x['src'].startswith('Receta calculada'): continue
     for al in [re.sub(r'\s*\(.*?\)', '', x['n'])] + x.get('al', []):
         disp = GENERIC.get(_n(al), x['n'])
         FOOD.append((r'\b' + re.escape(_n(al)) + r'\b', disp, x['n'], [x['p'], x['c'], x['f']]))

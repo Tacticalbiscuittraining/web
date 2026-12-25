@@ -3,7 +3,7 @@
    la app mira version.json (nunca guardado) y, si hay versión nueva, la trae fresca antes de recargar (real.js, verFresh).
    Sin copia guardada, espera a la red. Solo guarda la página de la app, la librería de Supabase y las imágenes propias; los datos van aparte (real.js). */
 const CACHE = 'tb-prueba-v1';
-const keep = (u) => (u.origin === self.location.origin && !/version\.json$/.test(u.pathname) && !/\/demo\.html$/.test(u.pathname))
+const keep = (u) => (u.origin === self.location.origin && !/version\.json$/.test(u.pathname) && !/\/(?:demo|ensayo)\.html$/.test(u.pathname))
   || (u.hostname === 'cdn.jsdelivr.net' && /supabase-js/.test(u.pathname));
 self.addEventListener('fetch', (e) => {
   const r = e.request;

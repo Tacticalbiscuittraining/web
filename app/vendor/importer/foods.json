@@ -204,11 +204,11 @@
 {
 "n": "Presa / aguja de cerdo",
 "g": "p",
-"p": 20.0,
+"p": 17.4,
 "c": 0,
-"f": 19.4,
+"f": 12.4,
 "fib": 0,
-"src": "BEDCA: Carne de cerdo de capa blanca, cabezada, partes grasa y magra, cruda (id 2700)",
+"src": "USDA SR 10080: Pork, fresh, shoulder, (Boston butt), blade (steaks), separable lean and fat, raw",
 "sw": true,
 "al": [
 "presa",
@@ -217,32 +217,34 @@
 "cabezada",
 "cinta de cerdo"
 ],
-"mx": 300
+"mx": 300,
+"pub": 1
 },
 {
 "n": "Chuleta de cerdo",
 "g": "p",
-"p": 19.0,
+"p": 20.3,
 "c": 0,
-"f": 15.0,
+"f": 11,
 "fib": 0,
-"src": "BEDCA: Cerdo, chuleta, crudo (id 2257)",
+"src": "USDA SR 10044: Pork, fresh, loin, center rib (chops or roasts), bone-in, separable lean and fat, raw",
 "sw": true,
 "al": [
 "chuleta",
 "chuletas de cerdo",
 "chuleta de aguja"
 ],
-"mx": 300
+"mx": 300,
+"pub": 1
 },
 {
 "n": "Costillas de cerdo",
 "g": "p",
-"p": 17.1,
+"p": 15.5,
 "c": 0,
-"f": 23.6,
+"f": 23.4,
 "fib": 0,
-"src": "BEDCA: Cerdo, costilla, crudo (id 2258)",
+"src": "USDA SR 10088: Pork, fresh, spareribs, separable lean and fat, raw",
 "sw": true,
 "al": [
 "costilla",
@@ -250,31 +252,33 @@
 "costilla de cerdo",
 "costillar de cerdo"
 ],
-"mx": 300
+"mx": 300,
+"pub": 1
 },
 {
 "n": "Panceta de cerdo",
 "g": "p",
-"p": 12.5,
-"c": 0.5,
-"f": 46.6,
+"p": 15.9,
+"c": 0.2,
+"f": 28.7,
 "fib": 0,
-"src": "BEDCA: Cerdo, panceta, cruda (id 2260)",
+"src": "Ciqual 2025 (Anses) 28479: Pork, belly, flank removed, raw",
 "sw": false,
 "al": [
 "panceta",
 "panceta fresca",
 "tocino"
-]
+],
+"pub": 1
 },
 {
 "n": "Merluza",
 "g": "p",
-"p": 15.9,
+"p": 17.6,
 "c": 0,
-"f": 2.8,
+"f": 1.4,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 26044: European hake, raw",
 "sw": true,
 "al": [
 "pescado blanco"
@@ -285,11 +289,11 @@
 {
 "n": "Bacalao fresco",
 "g": "p",
-"p": 17.7,
+"p": 18.1,
 "c": 0,
-"f": 0.4,
+"f": 0.6,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 26043: Cod, raw",
 "sw": true,
 "al": [
 "bacalao"
@@ -300,11 +304,11 @@
 {
 "n": "Dorada",
 "g": "p",
-"p": 17,
+"p": 20.9,
 "c": 0,
-"f": 1,
+"f": 5.1,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 26088: Gilthead seabream, raw, farmed",
 "sw": true,
 "al": [],
 "mx": 400,
@@ -313,11 +317,11 @@
 {
 "n": "Lubina",
 "g": "p",
-"p": 18,
+"p": 21.4,
 "c": 0,
-"f": 1.3,
+"f": 4.3,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 26206: Mediterranean bass, raw, farmed",
 "sw": true,
 "al": [],
 "mx": 400,
@@ -367,11 +371,11 @@
 {
 "n": "Boquerón",
 "g": "p",
-"p": 17.6,
+"p": 18.6,
 "c": 0,
-"f": 6.3,
+"f": 6.1,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 26079: Anchovy, raw",
 "sw": true,
 "al": [
 "boquerones",
@@ -420,11 +424,11 @@
 {
 "n": "Sepia",
 "g": "p",
-"p": 16.1,
-"c": 0,
-"f": 0.7,
+"p": 16.2,
+"c": 0.5,
+"f": 1.1,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 10016: Cuttlefish, raw",
 "sw": true,
 "al": [
 "calamar",
@@ -454,9 +458,9 @@
 "g": "p",
 "p": 20.1,
 "c": 0,
-"f": 1.4,
+"f": 0.5,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "USDA SR 15270: Crustaceans, shrimp, raw (not previously frozen)",
 "sw": true,
 "al": [
 "gamba",
@@ -470,11 +474,11 @@
 {
 "n": "Mejillones",
 "g": "p",
-"p": 10.8,
-"c": 0,
-"f": 1.9,
+"p": 10.7,
+"c": 2.8,
+"f": 1.7,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 10026: Mediterranean mussel, raw",
 "sw": true,
 "al": [
 "mejillón"
@@ -624,11 +628,11 @@
 {
 "n": "Jamón serrano",
 "g": "p",
-"p": 31,
-"c": 0,
-"f": 13,
+"p": 30.4,
+"c": 0.8,
+"f": 12.3,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Ciqual 2025 (Anses) 28845: Dry-cured ham, Serrano",
 "sw": true,
 "al": [
 "jamon serrano",
@@ -836,11 +840,11 @@
 {
 "n": "Queso fresco",
 "g": "kp",
-"p": 15,
-"c": 4,
-"f": 11,
+"p": 10,
+"c": 3.6,
+"f": 11.5,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "Mediana de 7 etiquetas de queso de Burgos (Open Food Facts)",
 "sw": true,
 "al": [
 "queso fresco tipo burgos"
@@ -898,10 +902,10 @@
 "n": "Leche desnatada",
 "g": "k",
 "p": 3.4,
-"c": 4.9,
-"f": 0.2,
+"c": 5,
+"f": 0.1,
 "fib": 0,
-"src": "Tablas Moreiras 2013 (ficha MAPA)",
+"src": "USDA SR 01085: Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
 "sw": true,
 "al": [
 "leche desnatada"
@@ -1900,14 +1904,15 @@
 {
 "n": "Almejas",
 "g": "p",
-"p": 10.7,
-"c": 0,
-"f": 1.6,
+"p": 11.5,
+"c": 2.7,
+"f": 2.7,
 "fib": 0,
-"src": "BEDCA: Almeja (id 2640)",
+"src": "Ciqual 2025 (Anses) 10017: Clam, raw",
 "sw": false,
 "al": [],
-"alg": "M"
+"alg": "M",
+"pub": 1
 },
 {
 "n": "Anchoas en aceite",
@@ -1916,133 +1921,144 @@
 "c": 0,
 "f": 9.7,
 "fib": 0,
-"src": "BEDCA: Anchoas en aceite vegetal (id 2129)",
+"src": "USDA SR 15002: Fish, anchovy, european, canned in oil, drained solids",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Atún a la plancha",
 "g": "p",
-"p": 23.0,
+"p": 29.2,
 "c": 0,
-"f": 12.0,
+"f": 0.6,
 "fib": 0,
-"src": "BEDCA: Atún, plancha (id 2135)",
+"src": "USDA SR 15221: Fish, tuna, yellowfin, fresh, cooked, dry heat",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Atún en aceite de oliva",
 "g": "p",
-"p": 26.5,
+"p": 29.1,
 "c": 0,
-"f": 8.1,
+"f": 8.2,
 "fib": 0,
-"src": "BEDCA: Atún en aceite de oliva isabel (id 2130)",
+"src": "USDA SR 15119: Fish, tuna, light, canned in oil, drained solids",
 "sw": false,
 "al": [
 "atun en lata",
 "atun en aceite",
 "atun lata"
 ],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Bacalao desalado",
 "g": "p",
-"p": 26.0,
+"p": 26,
 "c": 0,
-"f": 0.4,
+"f": 1,
 "fib": 0,
-"src": "BEDCA: Bacalao, salado, remojado, crudo (id 797)",
+"src": "Ciqual 2025 (Anses) 26024: Cod, salted, boiled/cooked in water",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Bacon",
 "g": "p",
-"p": 8.7,
-"c": 0.1,
-"f": 57.5,
+"p": 12.6,
+"c": 1.3,
+"f": 39.7,
 "fib": 0,
-"src": "BEDCA: Bacon, crudo, con grasa separable (id 682)",
+"src": "USDA SR 10123: Pork, cured, bacon, unprepared",
 "sw": false,
 "al": [
 "beicon",
 "bacón"
-]
+],
+"pub": 1
 },
 {
 "n": "Berberechos en conserva",
 "g": "p",
 "p": 10.7,
-"c": 0,
-"f": 0.5,
+"c": 3.7,
+"f": 0.7,
 "fib": 0,
-"src": "BEDCA: Berberechos en conserva (id 2307)",
+"src": "Mediana de 9 etiquetas de berberechos al natural (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "M"
+"alg": "M",
+"pub": 1
 },
 {
 "n": "Besugo",
 "g": "p",
-"p": 18.1,
+"p": 21,
 "c": 0,
-"f": 1.8,
+"f": 2,
 "fib": 0,
-"src": "BEDCA: Besugo (id 2312)",
+"src": "Ciqual 2025 (Anses) 26109: Blackspot seabream, raw",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Bonito del norte en aceite",
 "g": "p",
-"p": 32.2,
-"c": 0,
-"f": 8.4,
+"p": 31.3,
+"c": 1,
+"f": 7,
 "fib": 0,
-"src": "BEDCA: Bonito del norte, enlatado en aceite de soja (id 801)",
+"src": "Ciqual 2025 (Anses) 26179: Albacore, in olive oil, canned, drained",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Butifarra",
 "g": "p",
-"p": 10.0,
-"c": 5.5,
-"f": 20.0,
+"p": 18.1,
+"c": 0.8,
+"f": 12.4,
 "fib": 0,
-"src": "BEDCA: Butifarra (id 2254)",
+"src": "Mediana de 6 etiquetas de butifarra (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Carne picada (mixta)",
 "g": "p",
-"p": 15.2,
+"p": 17,
 "c": 0,
-"f": 20.5,
+"f": 20.6,
 "fib": 0,
-"src": "BEDCA: Carne picada (id 2680)",
+"src": "Mitad cerdo y mitad ternera: USDA SR 10219 (Pork, fresh, ground, raw) y 23572 (Beef, ground, 80% lean meat / 20% fat, raw)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Cecina",
 "g": "p",
-"p": 39.0,
-"c": 0,
-"f": 9.5,
+"p": 35,
+"c": 0.8,
+"f": 7.7,
 "fib": 0,
-"src": "BEDCA: Cecina (id 2256)",
+"src": "Mediana de 13 etiquetas de cecina (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Chorizo",
@@ -2051,242 +2067,262 @@
 "c": 1.9,
 "f": 36.0,
 "fib": 0,
-"src": "CIQUAL 2025 (ANSES): chorizo curado (P 24 / G 36, ~425 kcal); BEDCA daba G 23,1 (322 kcal), muy por debajo de un chorizo curado normal",
+"src": "CIQUAL 2025 (ANSES): chorizo curado (P 24 / G 36, ~425 kcal)",
 "sw": false,
 "al": []
 },
 {
 "n": "Conejo",
 "g": "p",
-"p": 20.7,
+"p": 20.1,
 "c": 0,
-"f": 5.3,
+"f": 5.6,
 "fib": 0,
-"src": "BEDCA: Conejo de granja, carne, cruda (id 1162)",
+"src": "USDA SR 17177: Game meat, rabbit, domesticated, composite of cuts, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Cordero (pierna asada)",
 "g": "p",
-"p": 25.0,
+"p": 26.2,
 "c": 0,
-"f": 13.6,
+"f": 14.4,
 "fib": 0,
-"src": "BEDCA: Cordero, pierna, con grasa, asada (id 974)",
+"src": "USDA SR 17231: Lamb, domestic, leg, whole (shank and sirloin), separable lean and fat, trimmed to 1/8\" fat, choice, cooked, roasted",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Dorada a la plancha",
 "g": "p",
-"p": 17.0,
+"p": 23.6,
 "c": 0,
-"f": 2.7,
+"f": 5.9,
 "fib": 0,
-"src": "BEDCA: Dorada, plancha (id 2333)",
+"src": "Ciqual 2025 (Anses) 27031: Gilthead seabream, roasted/baked",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Emperador a la plancha",
 "g": "p",
-"p": 16.0,
-"c": 1.3,
-"f": 8.7,
+"p": 23.5,
+"c": 0,
+"f": 7.9,
 "fib": 0,
-"src": "BEDCA: Pez espada, emperador, plancha (id 2356)",
+"src": "USDA SR 15111: Fish, swordfish, cooked, dry heat",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Fuet",
 "g": "p",
-"p": 19.5,
-"c": 5.5,
-"f": 42.0,
+"p": 27,
+"c": 3,
+"f": 35,
 "fib": 0,
-"src": "BEDCA: Fuet (id 1161)",
+"src": "Mediana de 47 etiquetas de fuet (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Huevo duro",
 "g": "p",
-"p": 12.5,
-"c": 0.3,
-"f": 10.5,
+"p": 12.6,
+"c": 1.1,
+"f": 10.6,
 "fib": 0,
-"src": "BEDCA: Huevo de gallina, hervido, duro (id 2126)",
+"src": "USDA SR 01129: Egg, whole, cooked, hard-boiled",
 "sw": false,
 "al": [],
 "ud": [
 55,
 "huevo"
 ],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Huevo frito",
 "g": "p",
-"p": 13.4,
-"c": 0.3,
-"f": 14.6,
+"p": 13.6,
+"c": 0.8,
+"f": 14.8,
 "fib": 0,
-"src": "BEDCA: Huevo de gallina, frito (id 759)",
+"src": "USDA SR 01128: Egg, whole, cooked, fried",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Hígado de pollo",
 "g": "p",
-"p": 22.1,
-"c": 1.2,
-"f": 4.7,
+"p": 16.9,
+"c": 0.7,
+"f": 4.8,
 "fib": 0,
-"src": "BEDCA: Higado de pollo, crudo (id 2270)",
+"src": "USDA SR 05027: Chicken, liver, all classes, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Jamón ibérico de bellota",
 "g": "p",
-"p": 33.2,
+"p": 30,
 "c": 0.5,
-"f": 22.2,
+"f": 21.8,
 "fib": 0,
-"src": "BEDCA: Jamón ibérico de bellota (id 1781)",
+"src": "Mediana de 13 etiquetas de jamón ibérico (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Lacón",
 "g": "p",
-"p": 19.1,
-"c": 9.9,
-"f": 10.8,
+"p": 18,
+"c": 2.8,
+"f": 4.5,
 "fib": 0,
-"src": "BEDCA: Lacón (id 2274)",
+"src": "Ciqual 2025 (Anses) 28911: Cooked pork shoulder, choice, rind less defatted",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Lenguado",
 "g": "p",
-"p": 16.5,
+"p": 18,
 "c": 0,
-"f": 1.3,
+"f": 0.6,
 "fib": 0,
-"src": "BEDCA: Lenguado (id 2341)",
+"src": "Ciqual 2025 (Anses) 26058: Common sole, raw",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Lomo embuchado",
 "g": "p",
-"p": 34.0,
-"c": 0,
-"f": 20.7,
+"p": 36,
+"c": 1.1,
+"f": 10,
 "fib": 0,
-"src": "BEDCA: Lomo embuchado (id 2277)",
+"src": "Mediana de 10 etiquetas de lomo embuchado (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Mejillones en escabeche",
 "g": "p",
-"p": 10.7,
-"c": 0,
-"f": 14.0,
-"fib": 0,
-"src": "BEDCA: Mejillón, en escabeche (id 2346)",
+"p": 15.1,
+"c": 3.4,
+"f": 12.4,
+"fib": 0.2,
+"src": "Mediana de 15 etiquetas de mejillones en escabeche (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "M"
+"alg": "M",
+"pub": 1
 },
 {
 "n": "Mero",
 "g": "p",
 "p": 19.4,
 "c": 0,
-"f": 1.2,
+"f": 1,
 "fib": 0,
-"src": "BEDCA: Mero, crudo (id 826)",
+"src": "USDA SR 15031: Fish, grouper, mixed species, raw",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Morcilla",
 "g": "p",
-"p": 11.0,
-"c": 3.2,
-"f": 30.0,
-"fib": 0,
-"src": "BEDCA: Morcilla (id 2280)",
+"p": 7.1,
+"c": 14.2,
+"f": 16.9,
+"fib": 0.4,
+"src": "Mediana de 22 etiquetas de morcilla (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Mortadela",
 "g": "p",
-"p": 14.0,
-"c": 3.0,
-"f": 25.4,
+"p": 15.2,
+"c": 0.7,
+"f": 27.4,
 "fib": 0,
-"src": "BEDCA: Mortadela (id 2282)",
+"src": "Ciqual 2025 (Anses) 30789: Mortadella",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Panga",
 "g": "p",
-"p": 13.4,
-"c": 0.3,
-"f": 1.2,
+"p": 13.1,
+"c": 0,
+"f": 0.8,
 "fib": 0,
-"src": "BEDCA: Panga, cruda (id 2351)",
+"src": "Ciqual 2025 (Anses) 27018: Pangasius, filets, cooked (P 17,5 / G 1), pasado a crudo con un 25 % de merma",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Pavo en lonchas bajo en grasa",
 "g": "p",
-"p": 19.3,
-"c": 3.6,
-"f": 0.8,
+"p": 16.5,
+"c": 1.3,
+"f": 0.5,
 "fib": 0,
-"src": "BEDCA: Pavo, fiambre, bajo en grasa (id 2287)",
+"src": "Mediana de 7 etiquetas de pechuga de pavo en lonchas (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pechuga de pavo a la plancha",
 "g": "p",
-"p": 29.9,
+"p": 28.5,
 "c": 0,
-"f": 2.6,
+"f": 1.1,
 "fib": 0,
-"src": "BEDCA: Pavo, pechuga, sin piel, a la plancha (id 990)",
+"src": "Ciqual 2025 (Anses) 36306: Turkey, escalope, grilled/pan-fried",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pescadilla",
 "g": "p",
-"p": 11.8,
+"p": 17.6,
 "c": 0,
-"f": 0.8,
+"f": 1.4,
 "fib": 0,
-"src": "BEDCA: Pescadilla, congelada, cruda (id 1174)",
+"src": "Ciqual 2025 (Anses) 26044: European hake, raw",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Pollo asado con piel",
@@ -2295,220 +2331,238 @@
 "c": 0,
 "f": 13.6,
 "fib": 0,
-"src": "USDA: Chicken, broilers or fryers, meat and skin, cooked, roasted. Antes BEDCA id 980 con solo 5 g de grasa",
+"src": "USDA: Chicken, broilers or fryers, meat and skin, cooked, roasted",
 "sw": false,
 "al": []
 },
 {
 "n": "Pollo en lonchas bajo en grasa",
 "g": "p",
-"p": 18.3,
-"c": 1.7,
-"f": 0.6,
-"fib": 0,
-"src": "BEDCA: Pollo, fiambre, bajo en grasa (id 2294)",
+"p": 20.7,
+"c": 1.4,
+"f": 1.8,
+"fib": 0.5,
+"src": "Ciqual 2025 (Anses) 28963: Cooked ham, from chicken, in slices",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pulpo cocido",
 "g": "p",
-"p": 13.4,
-"c": 1.4,
-"f": 0.9,
+"p": 18.7,
+"c": 0.8,
+"f": 1.2,
 "fib": 0,
-"src": "BEDCA: Pulpo, hervido (id 2374)",
+"src": "Mediana de 11 etiquetas de pulpo cocido (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "M"
+"alg": "M",
+"pub": 1
 },
 {
 "n": "Salchichas de pollo",
 "g": "p",
-"p": 13.1,
-"c": 0.9,
-"f": 28.1,
+"p": 15.6,
+"c": 1.1,
+"f": 19.1,
 "fib": 0,
-"src": "BEDCA: Salchicha de pollo fresca (id 2308)",
+"src": "Ciqual 2025 (Anses) 30130: Poultry sausage, delicatessen-style",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Salchichas tipo Frankfurt",
 "g": "p",
-"p": 12.7,
-"c": 1.3,
-"f": 26.0,
-"fib": 0.1,
-"src": "BEDCA: Salchicha, tipo \"frankfurt\" (id 2309)",
+"p": 13.7,
+"c": 3.4,
+"f": 23.4,
+"fib": 0,
+"src": "Ciqual 2025 (Anses) 30134: Frankfurter sausage",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Salchichón",
 "g": "p",
-"p": 25.8,
-"c": 2.0,
-"f": 34.7,
+"p": 24,
+"c": 3.2,
+"f": 27,
 "fib": 0,
-"src": "BEDCA: Salchichón (id 2310)",
+"src": "Mediana de 27 etiquetas de salchichón (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Salmonete",
 "g": "p",
-"p": 14.1,
+"p": 18.4,
 "c": 0,
-"f": 3.7,
+"f": 9.4,
 "fib": 0,
-"src": "BEDCA: Salmonete (id 2629)",
+"src": "Ciqual 2025 (Anses) 26085: Surmullet or red mullet, raw",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Salmón a la plancha",
 "g": "p",
-"p": 20.2,
+"p": 25.5,
 "c": 0,
-"f": 11.0,
+"f": 13.5,
 "fib": 0,
-"src": "BEDCA: Salmón, plancha (id 2628)",
+"src": "Ciqual 2025 (Anses) 26229: Salmon, grilled/pan-fried without added fat",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Salmón ahumado",
 "g": "p",
-"p": 25.4,
-"c": 0,
-"f": 8.7,
-"fib": 0,
-"src": "BEDCA: Salmón ahumado (id 2627)",
+"p": 22.2,
+"c": 0.1,
+"f": 10.5,
+"fib": 0.3,
+"src": "Ciqual 2025 (Anses) 26037: Salmon, smoked",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Sardinas",
 "g": "p",
-"p": 18.1,
+"p": 19.5,
 "c": 0,
-"f": 7.5,
+"f": 9.2,
 "fib": 0,
-"src": "BEDCA: Sardina (id 2630)",
+"src": "Ciqual 2025 (Anses) 26065: European pilchard or sardine, raw",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Sardinas en aceite",
 "g": "p",
-"p": 23.9,
-"c": 0,
-"f": 15.8,
+"p": 23.3,
+"c": 0.1,
+"f": 14.5,
 "fib": 0,
-"src": "BEDCA: Sardina, enlatada, en aceite, escurrida (id 2632)",
+"src": "Ciqual 2025 (Anses) 26040: European pilchard or sardine, in olive oil, canned, drained",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Seitán",
 "g": "p",
-"p": 24.0,
-"c": 2.0,
-"f": 2.0,
-"fib": 0,
-"src": "BEDCA: Seitán (id 2568)",
+"p": 20.6,
+"c": 6.7,
+"f": 2.5,
+"fib": 0.9,
+"src": "Ciqual 2025 (Anses) 25598: Seitan, prepacked",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Sobrasada",
 "g": "p",
-"p": 12.9,
-"c": 0,
-"f": 61.4,
-"fib": 0,
-"src": "BEDCA: Sobrasada (id 2311)",
+"p": 8.8,
+"c": 2.5,
+"f": 62.5,
+"fib": 0.9,
+"src": "Mediana de 8 etiquetas de sobrasada (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Soja cocida",
 "g": "p",
-"p": 14.0,
-"c": 3.8,
-"f": 7.2,
-"fib": 6.1,
-"src": "BEDCA: Soja, seca, remojada, hervida (id 1122)",
+"p": 18.2,
+"c": 2.4,
+"f": 9,
+"fib": 6,
+"src": "USDA SR 16109: Soybeans, mature cooked, boiled, without salt",
 "sw": false,
 "al": [],
-"alg": "S"
+"alg": "S",
+"pub": 1
 },
 {
 "n": "Surimi",
 "g": "p",
-"p": 14.7,
-"c": 6.1,
-"f": 0.7,
-"fib": 0,
-"src": "BEDCA: Surimi (id 2562)",
+"p": 7.5,
+"c": 11.8,
+"f": 4.3,
+"fib": 0.7,
+"src": "Ciqual 2025 (Anses) 26046: Surimi, on sticks, in slices or grated, crab flavour",
 "sw": false,
 "al": [],
-"alg": "HP"
+"alg": "HP",
+"pub": 1
 },
 {
 "n": "Tortilla francesa",
 "g": "p",
-"p": 14.6,
-"c": 0.4,
-"f": 12.3,
+"p": 13.8,
+"c": 0.9,
+"f": 15.3,
 "fib": 0,
-"src": "BEDCA: Tortilla, a la francesa (id 779)",
+"src": "Ciqual 2025 (Anses) 22500: Omelette, plain, homemade",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Trucha",
 "g": "p",
-"p": 15.7,
+"p": 19.3,
 "c": 0,
-"f": 3.0,
+"f": 6.2,
 "fib": 0,
-"src": "BEDCA: Trucha (id 2636)",
+"src": "Ciqual 2025 (Anses) 27008: Trout, raw, farmed",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "P",
+"pub": 1
 },
 {
 "n": "Yema de huevo",
 "g": "p",
-"p": 16.5,
-"c": 2.3,
-"f": 31.5,
+"p": 15.9,
+"c": 3.6,
+"f": 26.5,
 "fib": 0,
-"src": "BEDCA: Huevo de gallina, yema, cruda (id 2125)",
+"src": "USDA SR 01125: Egg, yolk, raw, fresh",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Queso fresco de cabra",
 "g": "kp",
-"p": 19.8,
-"c": 1.1,
-"f": 23.9,
+"p": 12,
+"c": 2.5,
+"f": 15.2,
 "fib": 0,
-"src": "BEDCA: Queso fresco, cabra (id 934)",
+"src": "Ciqual 2025 (Anses) 12805: Cheese, fresh, from goat's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Bebida de almendra",
@@ -2517,7 +2571,7 @@
 "c": 0.1,
 "f": 1.1,
 "fib": 0.4,
-"src": "Etiqueta tipo de bebida de almendra sin azúcar (Alpro sin azúcar: 13 kcal/100 ml). Antes BEDCA id 2490, que era otro producto (60 g HC, 348 kcal)",
+"src": "Etiqueta tipo de bebida de almendra sin azúcar (Alpro sin azúcar: 13 kcal/100 ml)",
 "sw": false,
 "al": [
 "leche de almendra",
@@ -2529,241 +2583,262 @@
 "n": "Bebida de soja",
 "g": "k",
 "p": 3.2,
-"c": 5.8,
-"f": 1.8,
-"fib": 1.3,
-"src": "BEDCA: Bebida de soja (id 2491)",
+"c": 2.9,
+"f": 2,
+"fib": 0.8,
+"src": "Ciqual 2025 (Anses) 18113: Soy drink, prepacked (average)",
 "sw": false,
 "al": [
 "leche de soja",
 "leche soja"
 ],
-"alg": "S"
+"alg": "S",
+"pub": 1
 },
 {
 "n": "Café con leche",
 "g": "k",
-"p": 1.7,
-"c": 2.5,
-"f": 2.4,
+"p": 1.6,
+"c": 2.4,
+"f": 1.6,
 "fib": 0,
-"src": "BEDCA: Café, con leche (id 681)",
+"src": "Receta calculada: café solo 100 g, leche entera 100 g",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Cuajada",
 "g": "k",
-"p": 4.5,
-"c": 6.6,
-"f": 4.7,
+"p": 5,
+"c": 3.6,
+"f": 6.3,
 "fib": 0,
-"src": "BEDCA: Cuajada (id 2485)",
+"src": "Mediana de 11 etiquetas de cuajada (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Leche de cabra",
 "g": "k",
-"p": 3.4,
-"c": 4.4,
-"f": 3.7,
+"p": 3,
+"c": 4.2,
+"f": 4,
 "fib": 0,
-"src": "BEDCA: Leche de cabra (id 1000)",
+"src": "Ciqual 2025 (Anses) 19200: Goat milk, whole, UHT",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Leche entera",
 "g": "k",
 "p": 3.1,
-"c": 4.7,
-"f": 3.8,
+"c": 4.8,
+"f": 3.2,
 "fib": 0,
-"src": "BEDCA: Leche de vaca, entera (id 2493)",
+"src": "Mediana de 38 etiquetas de leche entera (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Yogur desnatado azucarado",
 "g": "k",
-"p": 4.5,
-"c": 13.8,
-"f": 0.3,
+"p": 5.2,
+"c": 15.1,
+"f": 0.2,
 "fib": 0,
-"src": "BEDCA: Yogur, desnatado, sabor natural, azucarado (id 2531)",
+"src": "Receta calculada: yogur natural desnatado 92 g, azúcar 8 g",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Yogur desnatado con frutas",
 "g": "k",
-"p": 3.8,
-"c": 13.1,
-"f": 0.2,
-"fib": 1.1,
-"src": "BEDCA: Yogur, desnatado, con frutas (id 2527)",
+"p": 4.5,
+"c": 6.1,
+"f": 0.1,
+"fib": 0.5,
+"src": "Ciqual 2025 (Anses) 19671: Yogurt or fermented milk, with fruits or flavoured, 0% fat (average)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Yogur griego entero",
 "g": "k",
-"p": 6.4,
-"c": 5.4,
-"f": 10.2,
-"fib": 0,
-"src": "BEDCA: Yogur griego (id 2520)",
+"p": 3,
+"c": 3.7,
+"f": 8.2,
+"fib": 0.1,
+"src": "Ciqual 2025 (Anses) 19860: Yogurt, Greek-style, plain",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Yogur líquido (tipo Actimel)",
 "g": "k",
-"p": 3.6,
-"c": 4.4,
-"f": 3.4,
+"p": 3.9,
+"c": 5.9,
+"f": 2.3,
 "fib": 0,
-"src": "BEDCA: Yogur líquido, \"tipo actimel\" (id 2521)",
+"src": "Ciqual 2025 (Anses) 19600: Yoghurt or fermented milk, plain (average)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Arroz inflado",
 "g": "c",
 "p": 6.3,
-"c": 87.7,
-"f": 0.6,
-"fib": 1.4,
-"src": "BEDCA: Arroz hinchado, para el desayuno, enriquecido (id 1120)",
+"c": 88.1,
+"f": 0.5,
+"fib": 1.7,
+"src": "USDA SR 08156: Cereals ready-to-eat, rice, puffed, fortified",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Baguette",
 "g": "c",
-"p": 8.0,
-"c": 55.9,
-"f": 1.1,
-"fib": 3.5,
-"src": "BEDCA: Pan blanco, tipo \"baguette\" (id 1066)",
+"p": 8.3,
+"c": 58.3,
+"f": 1.4,
+"fib": 2.7,
+"src": "Ciqual 2025 (Anses) 7001: Bread, French bread, baguette",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Barrita de cereales con chocolate",
 "g": "c",
-"p": 9.0,
-"c": 73.0,
-"f": 7.0,
-"fib": 1.5,
-"src": "BEDCA: Barrita cereales con chocolate (id 2662)",
+"p": 6.6,
+"c": 73,
+"f": 14.9,
+"fib": 4.5,
+"src": "Ciqual 2025 (Anses) 31106: Cereal bar with chocolate",
 "sw": false,
 "al": [],
-"alg": "GL"
+"alg": "GL",
+"pub": 1
 },
 {
 "n": "Barrita de cereales con frutas",
 "g": "c",
-"p": 8.0,
-"c": 78.0,
-"f": 5.0,
-"fib": 1.5,
-"src": "BEDCA: Barrita cereales con frutas (id 2663)",
+"p": 5.5,
+"c": 74.1,
+"f": 7.1,
+"fib": 3.8,
+"src": "Ciqual 2025 (Anses) 31113: Cereal bar with fruit",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Castañas asadas",
 "g": "c",
-"p": 4.0,
-"c": 39.7,
-"f": 5.3,
+"p": 3.3,
+"c": 41.1,
+"f": 1.7,
 "fib": 7.1,
-"src": "BEDCA: Castaña, tostada (id 935)",
+"src": "Ciqual 2025 (Anses) 15021: Chestnut, grilled",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Cereales de desayuno (maíz y trigo)",
 "g": "c",
-"p": 6.0,
-"c": 80.8,
-"f": 3.0,
-"fib": 3.4,
-"src": "BEDCA: Cereales desayuno base de maíz y trigo (id 1032)",
+"p": 8.4,
+"c": 77.1,
+"f": 3.4,
+"fib": 6.1,
+"src": "Ciqual 2025 (Anses) 32032: Breakfast cereals, not fortified (average)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Cereales ricos en fibra (tipo All-Bran)",
 "g": "c",
-"p": 14.0,
-"c": 45.6,
-"f": 2.7,
-"fib": 29.0,
-"src": "BEDCA: Cereales para el desayuno, ricos en fibra, tipo \"all-bran\" (id 1119)",
+"p": 13.1,
+"c": 44.9,
+"f": 4.9,
+"fib": 29.3,
+"src": "USDA SR 08001: Cereals ready-to-eat, KELLOGG, KELLOGG'S ALL-BRAN Original",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Galletas digestive",
 "g": "c",
-"p": 6.3,
-"c": 63.2,
-"f": 20.8,
-"fib": 4.6,
-"src": "BEDCA: Galleta, tipo \"Digestiva\" (id 1102)",
+"p": 6,
+"c": 70,
+"f": 17,
+"fib": 3.6,
+"src": "Igual que «Galletas Digestive Hacendado» (etiqueta, Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Galletas integrales",
 "g": "c",
-"p": 10.0,
-"c": 42.9,
-"f": 21.2,
-"fib": 12.5,
-"src": "BEDCA: Galletas integrales (id 2674)",
+"p": 7.8,
+"c": 63,
+"f": 18.4,
+"fib": 6.6,
+"src": "Ciqual 2025 (Anses) 24020: Biscuit (cookie) from whole grain cereals",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Galletas María",
 "g": "c",
-"p": 7.1,
-"c": 69.0,
-"f": 19.0,
-"fib": 3.1,
-"src": "BEDCA: Galletas tipo maria (id 2675)",
+"p": 6.5,
+"c": 76.3,
+"f": 9.5,
+"fib": 3.2,
+"src": "Mediana de 10 etiquetas de galletas maría (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Gofio",
 "g": "c",
-"p": 10.8,
-"c": 81.6,
-"f": 2.5,
-"fib": 1.9,
-"src": "BEDCA: Gofio (id 2676)",
+"p": 11.4,
+"c": 64.9,
+"f": 1.5,
+"fib": 10.2,
+"src": "Ciqual 2025 (Anses) 9415: Wheat flour, type 150 (harina integral: el gofio es la misma harina, tostada)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1,
+"alg": "G"
 },
 {
 "n": "Guisantes cocidos",
@@ -2772,20 +2847,21 @@
 "c": 9.8,
 "f": 0.3,
 "fib": 4.5,
-"src": "USDA SR28 11313: Peas, green, frozen, boiled, drained (P 5,15 / HC 14,26 / fibra 4,5 / G 0,27); BEDCA daba HC 6,9",
+"src": "USDA SR28 11313: Peas, green, frozen, boiled, drained (P 5,15 / HC 14,26 / fibra 4,5 / G 0,27)",
 "sw": false,
 "al": []
 },
 {
 "n": "Habas",
 "g": "c",
-"p": 4.6,
-"c": 8.6,
-"f": 0.4,
+"p": 5.6,
+"c": 7.5,
+"f": 0.6,
 "fib": 4.2,
-"src": "BEDCA: Haba, fresca (id 2194)",
+"src": "USDA SR 11088: Broadbeans, immature seeds, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Harina de trigo",
@@ -2802,25 +2878,27 @@
 {
 "n": "Harina de trigo integral",
 "g": "c",
-"p": 11.5,
-"c": 62.6,
-"f": 2.2,
-"fib": 9.0,
-"src": "BEDCA: Harina de trigo, integral (id 1113)",
+"p": 11.4,
+"c": 64.9,
+"f": 1.5,
+"fib": 10.2,
+"src": "Ciqual 2025 (Anses) 9415: Wheat flour, type 150",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Lentejas en conserva",
 "g": "c",
-"p": 6.3,
-"c": 11.4,
-"f": 0.2,
-"fib": 5.1,
-"src": "BEDCA: Lenteja, en conserva (id 1126)",
+"p": 6.8,
+"c": 12.3,
+"f": 0.6,
+"fib": 4,
+"src": "Ciqual 2025 (Anses) 20510: Lentil, seasoned, canned, drained",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Maíz dulce",
@@ -2829,7 +2907,7 @@
 "c": 16.7,
 "f": 1.4,
 "fib": 2.0,
-"src": "USDA: Corn, sweet, yellow, raw (HC 18,7 − fibra 2,0). Antes BEDCA id 1114, que era grano seco (85,6 g HC)",
+"src": "USDA: Corn, sweet, yellow, raw (HC 18,7 − fibra 2,0)",
 "sw": false,
 "al": [
 "maiz dulce"
@@ -2838,49 +2916,55 @@
 {
 "n": "Muesli",
 "g": "c",
-"p": 10.3,
-"c": 65.8,
-"f": 6.9,
-"fib": 6.1,
-"src": "BEDCA: Cereales desayuno base muesli (id 2155)",
+"p": 10.6,
+"c": 60.9,
+"f": 7,
+"fib": 9.8,
+"src": "Ciqual 2025 (Anses) 32138: Muesli, with fruits, nuts and/or seeds, not fortified",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "FG",
+"pub": 1,
+"tr": "LS"
 },
 {
 "n": "Palomitas (sin aceite)",
 "g": "c",
-"p": 12.0,
-"c": 62.9,
-"f": 4.2,
-"fib": 15.0,
-"src": "BEDCA: Palomitas de maíz, sin aceite, sin sal (id 871)",
+"p": 12.9,
+"c": 63.3,
+"f": 4.5,
+"fib": 14.5,
+"src": "USDA SR 19034: Snacks, popcorn, air-popped",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pan de centeno",
 "g": "c",
-"p": 6.2,
-"c": 45.8,
-"f": 1.0,
-"fib": 6.5,
-"src": "BEDCA: Pan de centeno (id 2167)",
+"p": 5.7,
+"c": 39.5,
+"f": 0.9,
+"fib": 8.2,
+"src": "Ciqual 2025 (Anses) 7106: Rye bread, whole grain, prepacked",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Pan de hamburguesa",
 "g": "c",
-"p": 7.5,
-"c": 47.5,
-"f": 4.7,
-"fib": 4.1,
-"src": "BEDCA: Pan, tipo hamburguesa (id 2174)",
+"p": 8.2,
+"c": 47.2,
+"f": 4.9,
+"fib": 3.5,
+"src": "Ciqual 2025 (Anses) 7259: Rolls for burger/hotdog (buns), prepacked",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1,
+"tr": "Z"
 },
 {
 "n": "Pan de molde tostado",
@@ -2901,7 +2985,7 @@
 "c": 67.5,
 "f": 5.3,
 "fib": 4.5,
-"src": "USDA SR 174928: Bread, crumbs, dry, grated, plain (HC 72 − fibra 4,5; 395 kcal). Antes BEDCA con cifras de pan fresco (254 kcal)",
+"src": "USDA SR 174928: Bread, crumbs, dry, grated, plain (HC 72 − fibra 4,5; 395 kcal)",
 "sw": false,
 "al": [],
 "alg": "G"
@@ -2909,140 +2993,152 @@
 {
 "n": "Pasta al huevo (cruda)",
 "g": "c",
-"p": 13.5,
-"c": 69.2,
-"f": 4.2,
-"fib": 2.8,
-"src": "BEDCA: Pasta alimenticia, con huevo, cruda (id 1118)",
+"p": 14,
+"c": 68,
+"f": 4.7,
+"fib": 3.2,
+"src": "Ciqual 2025 (Anses) 9821: Pasta, dry, with egg, raw",
 "sw": false,
 "al": [],
-"alg": "GH"
+"alg": "GH",
+"pub": 1
 },
 {
 "n": "Pasta rellena (tortellini) cocida",
 "g": "c",
-"p": 4.7,
-"c": 12.7,
-"f": 3.4,
-"fib": 1.8,
-"src": "BEDCA: Pasta alimenticia, rellena con carne, hervida (id 1077)",
+"p": 6.9,
+"c": 25.1,
+"f": 4.7,
+"fib": 2.2,
+"src": "Ciqual 2025 (Anses) 25158: Fresh pasta, stuffed with meat (e.g. bolognese-style ravioli), prepacked, cooked",
 "sw": false,
 "al": [],
-"alg": "GHL"
+"alg": "GHL",
+"pub": 1
 },
 {
 "n": "Patatas fritas (caseras)",
 "g": "c",
-"p": 3.8,
-"c": 30.0,
-"f": 17.1,
-"fib": 3.0,
-"src": "BEDCA: Patata, frita con aceite s/e, sin sal (id 883)",
+"p": 3.3,
+"c": 32.7,
+"f": 11.9,
+"fib": 3.9,
+"src": "Ciqual 2025 (Anses) 4032: French fries or chips, frozen, deep-fried",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Puré de patata en copos",
 "g": "c",
-"p": 8.2,
-"c": 78.7,
-"f": 0.8,
-"fib": 6.0,
-"src": "BEDCA: Puré de patata, en copos (id 2413)",
+"p": 8,
+"c": 73.5,
+"f": 0.4,
+"fib": 8.1,
+"src": "Ciqual 2025 (Anses) 4022: Potato flakes, dehydrated, plain",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Salvado de trigo",
 "g": "c",
 "p": 15.6,
 "c": 21.7,
-"f": 4.2,
+"f": 4.3,
 "fib": 42.8,
-"src": "BEDCA: Salvado de trigo (id 2177)",
+"src": "USDA SR 20077: Wheat bran, crude",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Sémola de trigo",
 "g": "c",
-"p": 12.6,
-"c": 70.4,
-"f": 1.2,
-"fib": 4.0,
-"src": "BEDCA: Sémola de trigo, cruda (id 1084)",
+"p": 11.8,
+"c": 69.8,
+"f": 1.3,
+"fib": 3.7,
+"src": "Ciqual 2025 (Anses) 9610: Durum wheat semolina, raw",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"pub": 1
 },
 {
 "n": "Aceite de coco",
 "g": "f",
 "p": 0,
 "c": 0,
-"f": 100.0,
+"f": 99.1,
 "fib": 0,
-"src": "BEDCA: Aceite de coco (id 748)",
+"src": "USDA SR 04047: Oil, coconut",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Aceite de girasol",
 "g": "f",
 "p": 0,
 "c": 0,
-"f": 99.9,
+"f": 100,
 "fib": 0,
-"src": "BEDCA: Aceite de girasol (id 2541)",
+"src": "USDA SR 04506: Oil, sunflower, linoleic, (approx. 65%)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Aceitunas",
 "g": "f",
 "p": 1.3,
-"c": 1.0,
-"f": 12.5,
-"fib": 4.8,
-"src": "BEDCA: Aceituna (id 2214)",
+"c": 0.7,
+"f": 16.6,
+"fib": 3.8,
+"src": "Ciqual 2025 (Anses) 13184: Olive (average)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Anacardos",
 "g": "f",
-"p": 17.5,
-"c": 32.0,
-"f": 43.1,
-"fib": 1.4,
-"src": "BEDCA: Anacardo, crudo (id 922)",
+"p": 18.2,
+"c": 26.9,
+"f": 43.9,
+"fib": 3.3,
+"src": "USDA SR 12087: Nuts, cashew nuts, raw",
 "sw": false,
 "al": [],
-"alg": "F"
+"alg": "F",
+"pub": 1
 },
 {
 "n": "Cacahuetes tostados con sal",
 "g": "f",
-"p": 24.5,
-"c": 7.1,
-"f": 53.0,
-"fib": 6.9,
-"src": "BEDCA: Cacahuete, tostado, salado (id 2186)",
+"p": 22.9,
+"c": 14.2,
+"f": 50.8,
+"fib": 8.1,
+"src": "Ciqual 2025 (Anses) 15002: Peanut, grilled, salted",
 "sw": false,
 "al": [],
-"alg": "C"
+"alg": "C",
+"pub": 1
 },
 {
 "n": "Coco rallado",
 "g": "f",
-"p": 6.2,
-"c": 11.8,
-"f": 58.0,
-"fib": 17.0,
-"src": "BEDCA: Coco, desecado (id 908)",
+"p": 6.9,
+"c": 7.4,
+"f": 64.5,
+"fib": 16.3,
+"src": "USDA SR 12108: Nuts, coconut meat, dried (desiccated), not sweetened",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Crema de almendras",
@@ -3051,7 +3147,7 @@
 "c": 8.5,
 "f": 55.5,
 "fib": 10.3,
-"src": "USDA: Nuts, almond butter, plain, without salt added (HC 18,8 − fibra 10,3). Antes BEDCA id 2188, que era un dulce",
+"src": "USDA: Nuts, almond butter, plain, without salt added (HC 18,8 − fibra 10,3)",
 "sw": false,
 "al": [
 "crema de almendra",
@@ -3062,243 +3158,263 @@
 {
 "n": "Mantequilla",
 "g": "f",
-"p": 0.7,
-"c": 0.5,
-"f": 82.0,
+"p": 0.6,
+"c": 0.7,
+"f": 83,
 "fib": 0,
-"src": "BEDCA: Mantequilla salada (id 756)",
+"src": "Ciqual 2025 (Anses) 16400: Butter, 80% fat minimum, unsalted",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Margarina ligera",
 "g": "f",
-"p": 1.6,
-"c": 0.4,
-"f": 40.0,
+"p": 1.4,
+"c": 2.9,
+"f": 38.6,
 "fib": 0,
-"src": "BEDCA: Margarina, baja en calorías (id 2552)",
+"src": "Ciqual 2025 (Anses) 16592: Spreadable fat <= 41% fat, unsalted, standard",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Mayonesa",
 "g": "f",
-"p": 2.1,
-"c": 0.1,
-"f": 87.4,
-"fib": 0,
-"src": "BEDCA: Mayonesa, aceite de oliva (id 874)",
+"p": 1.3,
+"c": 3.4,
+"f": 74.5,
+"fib": 0.3,
+"src": "Ciqual 2025 (Anses) 11054: Mayonnaise (70% fat min.), prepacked",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Mayonesa ligera",
 "g": "f",
-"p": 1.0,
-"c": 10.8,
-"f": 28.1,
-"fib": 0,
-"src": "BEDCA: Mayonesa, baja en calorías (id 2554)",
+"p": 1.1,
+"c": 8.8,
+"f": 28.5,
+"fib": 0.3,
+"src": "Ciqual 2025 (Anses) 11079: Mayonnaise, reduced fat or light mayonnaise, prepacked",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Nata para cocinar",
 "g": "f",
-"p": 2.5,
-"c": 3.4,
-"f": 20.0,
+"p": 3,
+"c": 2.8,
+"f": 19.1,
 "fib": 0,
-"src": "BEDCA: Nata, líquida, para cocinar, 18% de grasa (id 923)",
+"src": "USDA SR 01050: Cream, fluid, light (coffee cream or table cream)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Pipas de calabaza",
 "g": "f",
 "p": 30.2,
-"c": 10.7,
-"f": 47.3,
-"fib": 6.0,
-"src": "BEDCA: Pipa de calabaza (id 2204)",
+"c": 4.7,
+"f": 49.1,
+"fib": 6,
+"src": "USDA SR 12014: Seeds, pumpkin and squash seed kernels, dried",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pipas de girasol",
 "g": "f",
-"p": 27.0,
-"c": 20.0,
-"f": 43.0,
-"fib": 2.7,
-"src": "BEDCA: Pipa de girasol (id 2205)",
+"p": 21.2,
+"c": 12.7,
+"f": 51,
+"fib": 8.3,
+"src": "Ciqual 2025 (Anses) 15045: Sunflower seed, grilled, salted",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Piñones",
 "g": "f",
-"p": 14.0,
-"c": 4.0,
-"f": 62.6,
-"fib": 1.9,
-"src": "BEDCA: Piñon (id 2244)",
+"p": 13.7,
+"c": 9.4,
+"f": 68.4,
+"fib": 3.7,
+"src": "USDA SR 12147: Nuts, pine nuts, dried",
 "sw": false,
 "al": [],
-"alg": "F"
+"alg": "F",
+"pub": 1
 },
 {
 "n": "Queso azul",
 "g": "f",
-"p": 21.1,
-"c": 0,
-"f": 29.8,
+"p": 21.4,
+"c": 2.3,
+"f": 28.7,
 "fib": 0,
-"src": "BEDCA: Queso azul (id 2498)",
+"src": "USDA SR 01004: Cheese, blue",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso cheddar",
 "g": "f",
-"p": 26.0,
-"c": 0.1,
-"f": 33.6,
+"p": 24.7,
+"c": 1.2,
+"f": 32.6,
 "fib": 0,
-"src": "BEDCA: Queso Cheddar (id 1005)",
+"src": "Ciqual 2025 (Anses) 12726: Cheddar cheese, from cow's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso de untar",
 "g": "f",
-"p": 15.6,
-"c": 2.3,
-"f": 32.4,
+"p": 6.7,
+"c": 5.2,
+"f": 24,
 "fib": 0,
-"src": "BEDCA: Queso para untar (id 2511)",
+"src": "Mediana de 39 etiquetas de queso crema (Open Food Facts)",
 "sw": false,
 "al": [
 "philadelphia",
 "queso crema"
 ],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso edam",
 "g": "f",
-"p": 20.7,
+"p": 25.7,
 "c": 0,
-"f": 28.3,
+"f": 24.4,
 "fib": 0,
-"src": "BEDCA: Queso edam (id 2504)",
+"src": "Ciqual 2025 (Anses) 12729: Edam cheese, from cow's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso emmental",
 "g": "f",
-"p": 27.3,
+"p": 27.9,
 "c": 0,
 "f": 28.8,
 "fib": 0,
-"src": "BEDCA: Queso emmental (id 2505)",
+"src": "Ciqual 2025 (Anses) 12115: Emmental cheese, from cow's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso en porciones",
 "g": "f",
-"p": 18.0,
-"c": 2.5,
-"f": 25.5,
+"p": 11,
+"c": 5.3,
+"f": 19.6,
 "fib": 0,
-"src": "BEDCA: Queso en porciones (id 2506)",
+"src": "Mediana de 14 etiquetas de quesitos (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso gouda",
 "g": "f",
-"p": 20.4,
+"p": 24.7,
 "c": 0,
-"f": 27.4,
+"f": 30.2,
 "fib": 0,
-"src": "BEDCA: Queso Gouda (id 941)",
+"src": "Ciqual 2025 (Anses) 12736: Gouda cheese, from cow's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso manchego",
 "g": "f",
-"p": 28.8,
-"c": 0.5,
-"f": 30.4,
+"p": 24.3,
+"c": 1.4,
+"f": 31.6,
 "fib": 0,
-"src": "BEDCA: Queso manchego (id 2508)",
+"src": "Mediana de 30 etiquetas de queso manchego (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso parmesano",
 "g": "f",
-"p": 32.3,
-"c": 0,
-"f": 26.5,
+"p": 31.1,
+"c": 1.1,
+"f": 31,
 "fib": 0,
-"src": "BEDCA: Queso parmesano (id 2512)",
+"src": "Ciqual 2025 (Anses) 12120: Parmesan cheese, from cow's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso rallado",
 "g": "f",
-"p": 26.9,
-"c": 0,
-"f": 32.1,
+"p": 27.6,
+"c": 0.6,
+"f": 28.2,
 "fib": 0,
-"src": "BEDCA: Queso rallado, genérico (id 2513)",
+"src": "Ciqual 2025 (Anses) 12118: Emmental cheese, grated, from cow's milk",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso semicurado",
 "g": "f",
-"p": 29.0,
-"c": 0.5,
-"f": 30.4,
+"p": 25,
+"c": 1.4,
+"f": 33,
 "fib": 0,
-"src": "BEDCA: Queso semicurado, genérico (id 2515)",
+"src": "Mediana de 13 etiquetas de queso semicurado (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Queso tierno",
 "g": "f",
-"p": 26.0,
-"c": 0,
-"f": 25.4,
+"p": 21.7,
+"c": 1.2,
+"f": 31,
 "fib": 0,
-"src": "BEDCA: Queso tierno, genérico (id 2516)",
+"src": "Mediana de 17 etiquetas de queso tierno (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Semillas de lino",
@@ -3307,111 +3423,121 @@
 "c": 1.6,
 "f": 42.2,
 "fib": 27.3,
-"src": "BEDCA: Semilla de lino (id 2178); HC sin fibra (28,9 − 27,3), como el resto de la tabla",
+"src": "USDA SR 12220: Seeds, flaxseed",
 "sw": false,
 "al": [
 "linaza"
-]
+],
+"pub": 1
 },
 {
 "n": "Sésamo",
 "g": "f",
-"p": 19.0,
-"c": 10.0,
-"f": 50.0,
-"fib": 11.0,
-"src": "BEDCA: Sésamo, semilla (id 1127)",
+"p": 17.7,
+"c": 11.7,
+"f": 49.7,
+"fib": 11.8,
+"src": "USDA SR 12023: Seeds, sesame seeds, whole, dried",
 "sw": false,
 "al": [],
-"alg": "Z"
+"alg": "Z",
+"pub": 1
 },
 {
 "n": "Albaricoque",
 "g": "fr",
-"p": 0.8,
-"c": 9.5,
-"f": 0,
-"fib": 2.1,
-"src": "BEDCA: Albaricoque (id 2218)",
+"p": 1.4,
+"c": 9.1,
+"f": 0.4,
+"fib": 2,
+"src": "USDA SR 09021: Apricots, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Caqui",
 "g": "fr",
-"p": 0.7,
-"c": 15.3,
+"p": 0.6,
+"c": 15,
 "f": 0.2,
-"fib": 2.5,
-"src": "BEDCA: Caqui (id 2213)",
+"fib": 3.6,
+"src": "USDA SR 09263: Persimmons, japanese, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Cerezas",
 "g": "fr",
-"p": 0.8,
-"c": 13.5,
-"f": 0.5,
-"fib": 1.5,
-"src": "BEDCA: Cereza (id 2220)",
+"p": 1.1,
+"c": 13.9,
+"f": 0.2,
+"fib": 2.1,
+"src": "USDA SR 09070: Cherries, sweet, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Chirimoya",
 "g": "fr",
-"p": 1.0,
-"c": 20.0,
-"f": 0.2,
-"fib": 1.9,
-"src": "BEDCA: Chirimoya (id 2222)",
+"p": 1.6,
+"c": 14.7,
+"f": 0.7,
+"fib": 3,
+"src": "USDA SR 09062: Cherimoya, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Ciruela",
 "g": "fr",
-"p": 0.8,
-"c": 12.0,
-"f": 0.2,
-"fib": 2.3,
-"src": "BEDCA: Ciruela, con piel, cruda (id 1172)",
+"p": 0.7,
+"c": 10,
+"f": 0.3,
+"fib": 1.4,
+"src": "USDA SR 09279: Plums, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Frambuesas",
 "g": "fr",
 "p": 1.2,
-"c": 7.0,
-"f": 0.5,
-"fib": 6.7,
-"src": "BEDCA: Frambuesa, cruda (id 914)",
+"c": 5.4,
+"f": 0.7,
+"fib": 6.5,
+"src": "USDA SR 09302: Raspberries, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Granada",
 "g": "fr",
-"p": 1.0,
-"c": 13.7,
-"f": 0.3,
-"fib": 3.5,
-"src": "BEDCA: Granada (id 2226)",
+"p": 1.7,
+"c": 14.7,
+"f": 1.2,
+"fib": 4,
+"src": "USDA SR 09286: Pomegranates, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Higos",
 "g": "fr",
-"p": 1.2,
-"c": 16.0,
-"f": 0,
-"fib": 2.5,
-"src": "BEDCA: Higos y brevas (id 2227)",
+"p": 0.8,
+"c": 16.3,
+"f": 0.3,
+"fib": 2.9,
+"src": "USDA SR 09089: Figs, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Macedonia en su jugo",
@@ -3428,10 +3554,10 @@
 "n": "Mandarina",
 "g": "fr",
 "p": 0.8,
-"c": 9.0,
+"c": 9.2,
 "f": 0,
-"fib": 1.9,
-"src": "BEDCA: Mandarina (id 2229)",
+"fib": 1.7,
+"src": "Ciqual 2025 (Anses) 13024: Clementine or Mandarin orange, flesh without skin, without seeds, raw",
 "sw": true,
 "al": [
    "mandarinas"
@@ -3440,161 +3566,176 @@
    75,
    "mandarina"
   ],
-  "rc": 150
+  "rc": 150,
+"pub": 1
 },
 {
 "n": "Melocotón",
 "g": "fr",
-"p": 0.6,
-"c": 9.0,
-"f": 0,
-"fib": 1.4,
-"src": "BEDCA: Melocotón (id 2232)",
+"p": 0.9,
+"c": 8,
+"f": 0.3,
+"fib": 1.5,
+"src": "USDA SR 09236: Peaches, yellow, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Melocotón en almíbar",
 "g": "fr",
-"p": 0.4,
-"c": 13.8,
+"p": 0.5,
+"c": 13.5,
 "f": 0,
-"fib": 1.3,
-"src": "BEDCA: Melocotón en almíbar (id 2233)",
+"fib": 1.5,
+"src": "Ciqual 2025 (Anses) 13730: Peach, pitted, canned in light syrup, drained",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Nectarina",
 "g": "fr",
-"p": 1.4,
-"c": 9.0,
-"f": 0.1,
-"fib": 2.2,
-"src": "BEDCA: Nectarina (id 2236)",
+"p": 1.1,
+"c": 8.9,
+"f": 0.3,
+"fib": 1.7,
+"src": "USDA SR 09191: Nectarines, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Papaya",
 "g": "fr",
 "p": 0.5,
-"c": 7.6,
-"f": 0,
-"fib": 1.9,
-"src": "BEDCA: Papaya, cruda (id 1008)",
+"c": 9.1,
+"f": 0.3,
+"fib": 1.7,
+"src": "USDA SR 09226: Papayas, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Paraguaya",
 "g": "fr",
-"p": 0.9,
-"c": 10.2,
-"f": 0.1,
-"fib": 2.2,
-"src": "BEDCA: Paraguaya (id 2239)",
+"p": 0.7,
+"c": 9.5,
+"f": 0,
+"fib": 2.1,
+"src": "Ciqual 2025 (Anses) 13193: Peach, white-flesh variety, flesh and skin, pitted, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Piña en su jugo",
 "g": "fr",
 "p": 0.3,
-"c": 11.8,
+"c": 12.9,
 "f": 0,
-"fib": 0.8,
-"src": "BEDCA: Piña, enlatada en su jugo (id 1167)",
+"fib": 1.4,
+"src": "Ciqual 2025 (Anses) 13716: Pineapple, in pineapple juice, canned, drained",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pomelo",
 "g": "fr",
-"p": 0.7,
-"c": 5.4,
+"p": 0.6,
+"c": 7,
 "f": 0.1,
-"fib": 1.3,
-"src": "BEDCA: Pomelo (id 2246)",
+"fib": 1.1,
+"src": "USDA SR 09111: Grapefruit, raw, pink and red and white, all areas",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Uvas pasas",
 "g": "fr",
-"p": 2.5,
-"c": 69.3,
+"p": 3.1,
+"c": 75.5,
 "f": 0.5,
-"fib": 6.5,
-"src": "BEDCA: Uva pasa (id 2251)",
+"fib": 3.7,
+"src": "USDA SR 09298: Raisins, seedless",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Zumo de manzana",
 "g": "fr",
-"p": 0.1,
-"c": 11.0,
-"f": 0,
-"fib": 0,
-"src": "BEDCA: Zumo de manzana (id 2467)",
+"p": 0.2,
+"c": 11.4,
+"f": 0.1,
+"fib": 0.2,
+"src": "Ciqual 2025 (Anses) 2074: Apple juice, pure juice",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Zumo de naranja",
 "g": "fr",
 "p": 0.7,
-"c": 9.0,
+"c": 9.2,
 "f": 0.2,
-"fib": 0.1,
-"src": "BEDCA: Zumo de naranja (id 2468)",
+"fib": 0.2,
+"src": "Ciqual 2025 (Anses) 2013: Orange juice, fresh",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Acelgas cocidas",
 "g": "v",
 "p": 1.9,
-"c": 4.4,
-"f": 0.4,
-"fib": 0.8,
-"src": "BEDCA: Acelgas, hervidas (id 2360)",
+"c": 2,
+"f": 0.1,
+"fib": 2.1,
+"src": "USDA SR 11148: Chard, swiss, cooked, boiled, drained, without salt",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Ajo",
 "g": "v",
-"p": 3.9,
-"c": 24.3,
-"f": 0.2,
-"fib": 1.2,
-"src": "BEDCA: Ajo (id 2361)",
+"p": 6.4,
+"c": 31,
+"f": 0.5,
+"fib": 2.1,
+"src": "USDA SR 11215: Garlic, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Alcachofa",
 "g": "v",
-"p": 2.9,
-"c": 2.3,
+"p": 3.3,
+"c": 5.1,
 "f": 0.2,
-"fib": 9.4,
-"src": "BEDCA: Alcachofa, cruda (id 1176)",
+"fib": 5.4,
+"src": "USDA SR 11007: Artichokes, (globe or french), raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Berenjena",
 "g": "v",
-"p": 0.7,
-"c": 3.8,
+"p": 1,
+"c": 2.9,
 "f": 0.2,
-"fib": 2.4,
-"src": "BEDCA: Berenjena (id 2370)",
+"fib": 3,
+"src": "USDA SR 11209: Eggplant, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Brócoli cocido",
@@ -3603,108 +3744,117 @@
 "c": 3.9,
 "f": 0.4,
 "fib": 3.3,
-"src": "USDA SR28 11091: Broccoli, cooked, boiled, drained (P 2,38 / HC 7,18 / fibra 3,3 / G 0,41); BEDCA daba HC 1,1",
+"src": "USDA SR28 11091: Broccoli, cooked, boiled, drained (P 2,38 / HC 7,18 / fibra 3,3 / G 0,41)",
 "sw": false,
 "al": []
 },
 {
 "n": "Calabacín asado",
 "g": "v",
-"p": 1.8,
-"c": 1.8,
-"f": 0.4,
-"fib": 1.6,
-"src": "BEDCA: Calabacín, asado (id 2377)",
+"p": 1.5,
+"c": 3.1,
+"f": 0,
+"fib": 1.7,
+"src": "Ciqual 2025 (Anses) 20313: Courgette or zucchini, flesh and skin, roasted/baked",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Cebolla",
 "g": "v",
 "p": 1.1,
-"c": 5.3,
-"f": 0,
-"fib": 1.8,
-"src": "BEDCA: Cebolla (id 2381)",
+"c": 7.6,
+"f": 0.1,
+"fib": 1.7,
+"src": "USDA SR 11282: Onions, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Champiñones en conserva",
 "g": "v",
-"p": 2.2,
-"c": 0.1,
-"f": 0.5,
-"fib": 1.5,
-"src": "BEDCA: Champiñones en conserva (id 2385)",
+"p": 2,
+"c": 0.6,
+"f": 0.4,
+"fib": 2.5,
+"src": "Ciqual 2025 (Anses) 20079: Button mushroom or cultivated mushroom, canned, drained",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Coles de Bruselas",
 "g": "v",
-"p": 4.0,
-"c": 3.5,
-"f": 0.5,
-"fib": 4.3,
-"src": "BEDCA: Col de bruselas, cruda (id 1180)",
+"p": 3.4,
+"c": 4.6,
+"f": 0.3,
+"fib": 3.8,
+"src": "Ciqual 2025 (Anses) 20058: Brussels sprout, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Coliflor cocida",
 "g": "v",
-"p": 2.8,
-"c": 2.0,
-"f": 0.9,
-"fib": 1.6,
-"src": "BEDCA: Coliflor, hervida (id 2387)",
+"p": 1.8,
+"c": 1.8,
+"f": 0.5,
+"fib": 2.3,
+"src": "USDA SR 11136: Cauliflower, cooked, boiled, drained, without salt",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Espinacas cocidas",
 "g": "v",
-"p": 2.4,
-"c": 1.9,
-"f": 0.5,
-"fib": 1.8,
-"src": "BEDCA: Espinaca, hervida (id 2395)",
+"p": 3,
+"c": 1.4,
+"f": 0.3,
+"fib": 2.4,
+"src": "USDA SR 11458: Spinach, cooked, boiled, drained, without salt",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Espárragos blancos en conserva",
 "g": "v",
-"p": 1.9,
-"c": 3.4,
-"f": 0.3,
-"fib": 1.0,
-"src": "BEDCA: Esparragos blancos en conserva (id 2393)",
+"p": 1.6,
+"c": 1.2,
+"f": 0.7,
+"fib": 1.6,
+"src": "Ciqual 2025 (Anses) 20076: Asparagus, canned, drained",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Espárragos verdes",
 "g": "v",
-"p": 2.9,
-"c": 2.0,
-"f": 0.6,
-"fib": 1.7,
-"src": "BEDCA: Espárrago, verde (id 1179)",
+"p": 2.5,
+"c": 2,
+"f": 0.3,
+"fib": 2.2,
+"src": "Ciqual 2025 (Anses) 20279: Asparagus, green, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Gazpacho",
 "g": "v",
-"p": 0.6,
-"c": 1.6,
-"f": 2.8,
-"fib": 0.2,
-"src": "BEDCA: Gazpacho (id 2614)",
+"p": 0.8,
+"c": 3.5,
+"f": 2.5,
+"fib": 1.1,
+"src": "Mediana de 51 etiquetas de gazpacho (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Judías verdes cocidas",
@@ -3713,131 +3863,142 @@
 "c": 4.7,
 "f": 0.3,
 "fib": 3.2,
-"src": "USDA: Beans, snap, green, cooked, boiled, drained, without salt (HC 7,9 − fibra 3,2). Antes BEDCA id 2397 con 6,8 g de grasa (rehogadas)",
+"src": "USDA: Beans, snap, green, cooked, boiled, drained, without salt (HC 7,9 − fibra 3,2)",
 "sw": false,
 "al": []
 },
 {
 "n": "Lombarda",
 "g": "v",
-"p": 1.5,
-"c": 3.5,
+"p": 1.4,
+"c": 5.3,
 "f": 0.2,
-"fib": 2.5,
-"src": "BEDCA: Lombarda (id 2400)",
+"fib": 2.1,
+"src": "USDA SR 11112: Cabbage, red, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pepinillos",
 "g": "v",
-"p": 1.0,
-"c": 2.6,
-"f": 0.1,
-"fib": 1.2,
-"src": "BEDCA: Pepinillos en vinagre (id 2406)",
+"p": 1.1,
+"c": 0.8,
+"f": 0,
+"fib": 1.5,
+"src": "Ciqual 2025 (Anses) 11004: Gherkin, pickled in vinegar",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pimiento frito",
 "g": "v",
-"p": 0.9,
-"c": 3.6,
-"f": 0.2,
-"fib": 1.4,
-"src": "BEDCA: Pimiento, frito (id 2410)",
+"p": 1.3,
+"c": 3.5,
+"f": 0.3,
+"fib": 3,
+"src": "Ciqual 2025 (Anses) 20330: Sweet pepper, green, sautéed/pan-fried, without added fat",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pimiento morrón en conserva",
 "g": "v",
-"p": 1.2,
-"c": 5.2,
-"f": 0.4,
-"fib": 1.5,
-"src": "BEDCA: Pimiento morrón, en conserva (id 2408)",
+"p": 1,
+"c": 4.5,
+"f": 0.2,
+"fib": 1.4,
+"src": "Ciqual 2025 (Anses) 20275: Sweet pepper, red, canned, drained",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Puerro",
 "g": "v",
-"p": 1.6,
-"c": 3.7,
+"p": 1.5,
+"c": 4.6,
 "f": 0.3,
-"fib": 2.8,
-"src": "BEDCA: Puerro, crudo y congelado (id 2411)",
+"fib": 1.8,
+"src": "Ciqual 2025 (Anses) 20039: Leek, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Remolacha cocida",
 "g": "v",
-"p": 1.2,
-"c": 5.6,
-"f": 0.2,
+"p": 1.4,
+"c": 7.1,
+"f": 0.4,
 "fib": 2.5,
-"src": "BEDCA: Remolacha, en conserva (id 2416)",
+"src": "Ciqual 2025 (Anses) 20003: Beetroot, cooked",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Repollo",
 "g": "v",
-"p": 1.8,
-"c": 3.7,
-"f": 0.4,
-"fib": 3.1,
-"src": "BEDCA: Repollo (id 2417)",
+"p": 1.3,
+"c": 3.3,
+"f": 0.1,
+"fib": 2.5,
+"src": "USDA SR 11109: Cabbage, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Rábano",
 "g": "v",
-"p": 0.6,
-"c": 2.6,
-"f": 0.3,
-"fib": 1.2,
-"src": "BEDCA: Rábano (id 2415)",
+"p": 0.7,
+"c": 1.8,
+"f": 0.1,
+"fib": 1.6,
+"src": "USDA SR 11429: Radishes, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Rúcula",
 "g": "v",
 "p": 2.6,
-"c": 3.6,
+"c": 2.1,
 "f": 0.7,
 "fib": 1.6,
-"src": "BEDCA: Rúcula (id 2418)",
+"src": "USDA SR 11959: Arugula, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Setas",
 "g": "v",
-"p": 1.8,
-"c": 4.0,
-"f": 0.3,
-"fib": 2.5,
-"src": "BEDCA: Seta (id 2419)",
+"p": 3.3,
+"c": 3.8,
+"f": 0.4,
+"fib": 2.3,
+"src": "USDA SR 11987: Mushrooms, oyster, raw",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Alioli",
 "g": "x",
-"p": 0.5,
-"c": 2.8,
-"f": 86.9,
-"fib": 0.1,
-"src": "BEDCA: Alioli (id 790)",
+"p": 1.4,
+"c": 3.2,
+"f": 71.6,
+"fib": 0,
+"src": "Mediana de 9 etiquetas de alioli (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"pub": 1
 },
 {
 "n": "Altramuces",
@@ -3846,7 +4007,7 @@
 "c": 7.1,
 "f": 2.9,
 "fib": 2.8,
-"src": "USDA: Lupins, mature seeds, cooked, boiled (HC 9,9 − fibra 2,8): como se comen, en salmuera. Antes BEDCA id 2183, que era la semilla seca",
+"src": "USDA: Lupins, mature seeds, cooked, boiled (HC 9,9 − fibra 2,8): como se comen, en salmuera",
 "sw": false,
 "al": [
 "altramuz"
@@ -3856,270 +4017,291 @@
 {
 "n": "Arroz con leche",
 "g": "x",
-"p": 3.3,
-"c": 16.4,
-"f": 1.3,
-"fib": 0.1,
-"src": "BEDCA: Arroz con leche (id 2479)",
+"p": 3,
+"c": 18.9,
+"f": 3.4,
+"fib": 1.2,
+"src": "Ciqual 2025 (Anses) 39212: Rice pudding, vanilla, cinnamon or plain, refrigerated",
 "sw": false,
 "al": [],
 "ud": [
 125,
 "envase"
 ],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Azúcar",
 "g": "x",
 "p": 0,
-"c": 100.0,
+"c": 100,
 "f": 0,
 "fib": 0,
-"src": "BEDCA: Azúcar blanca (id 2642)",
+"src": "USDA SR 19335: Sugars, granulated",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Azúcar moreno",
 "g": "x",
-"p": 0,
-"c": 97.6,
+"p": 0.1,
+"c": 98.1,
 "f": 0,
 "fib": 0,
-"src": "BEDCA: Azúcar, moreno (id 780)",
+"src": "USDA SR 19334: Sugars, brown",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Bebida isotónica",
 "g": "x",
 "p": 0,
-"c": 7.9,
+"c": 5.4,
 "f": 0,
 "fib": 0,
-"src": "BEDCA: Bebida isotónica (id 2430)",
+"src": "Ciqual 2025 (Anses) 18348: Sports drink, with sugar(s)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Bechamel",
 "g": "x",
-"p": 4.1,
-"c": 10.8,
-"f": 10.3,
-"fib": 0.3,
-"src": "BEDCA: Salsa bechamel (id 2580)",
+"p": 3.8,
+"c": 9,
+"f": 10.6,
+"fib": 0.2,
+"src": "Ciqual 2025 (Anses) 11143: Béchamel sauce, w butter, homemade",
 "sw": false,
 "al": [],
-"alg": "GL"
+"alg": "GL",
+"pub": 1
 },
 {
 "n": "Bizcocho",
 "g": "x",
-"p": 6.5,
-"c": 39.6,
-"f": 21.9,
-"fib": 0.8,
-"src": "BEDCA: Bizcocho (id 2664)",
+"p": 5.9,
+"c": 52,
+"f": 19.1,
+"fib": 2.7,
+"src": "Ciqual 2025 (Anses) 23588: Yogurt cake, prepacked",
 "sw": false,
 "al": [],
-"alg": "GHL"
+"alg": "GHL",
+"pub": 1
 },
 {
 "n": "Cacao en polvo azucarado",
 "g": "x",
-"p": 5.9,
-"c": 81.0,
-"f": 4.0,
-"fib": 3.5,
-"src": "BEDCA: Cacao en polvo, azucarado (id 2648)",
+"p": 6.7,
+"c": 75.6,
+"f": 3.3,
+"fib": 10.5,
+"src": "Ciqual 2025 (Anses) 18101: Cocoa or chocolate powder, for beverages, with sugar(s)",
 "sw": false,
 "al": [
 "colacao",
 "cola cao",
 "cacao soluble",
 "nesquik"
-]
+],
+"pub": 1
 },
 {
 "n": "Cerveza sin alcohol",
 "g": "x",
-"p": 0.4,
-"c": 5.4,
-"f": 0,
+"p": 0.2,
+"c": 6.1,
+"f": 0.1,
 "fib": 0,
-"src": "BEDCA: Cerveza sin alcohol (id 2438)",
+"src": "Ciqual 2025 (Anses) 5030: Beer, alcohol-free (<1,2° alcohol), without added sugars, flavoured or unflavoured",
 "sw": false,
 "al": ["cerveza 0", "cerveza sin", "sin alcohol", "0,0"],
 "alg": "G",
-"ud": [330, "tercio"]
+"ud": [330, "tercio"],
+"pub": 1
 },
 {
 "n": "Chocolate blanco",
 "g": "x",
-"p": 8.0,
-"c": 58.8,
-"f": 30.9,
-"fib": 0.8,
-"src": "BEDCA: Chocolate blanco (id 2650)",
+"p": 6.2,
+"c": 57.1,
+"f": 34.2,
+"fib": 1,
+"src": "Ciqual 2025 (Anses) 31010: White chocolate, bar",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Chocolate con leche",
 "g": "x",
-"p": 9.2,
-"c": 54.1,
-"f": 31.5,
-"fib": 0.8,
-"src": "BEDCA: Chocolate con leche (id 2651)",
+"p": 7.5,
+"c": 58.9,
+"f": 30.8,
+"fib": 2.9,
+"src": "Ciqual 2025 (Anses) 31004: Milk chocolate, bar",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Crema de cacao y avellanas",
 "g": "x",
-"p": 5.4,
-"c": 56.0,
-"f": 33.0,
-"fib": 1.1,
-"src": "BEDCA: Crema de chocolate con avellanas (id 783)",
+"p": 5,
+"c": 57.9,
+"f": 32.4,
+"fib": 3.2,
+"src": "Ciqual 2025 (Anses) 31032: Chocolate spread with hazelnuts",
 "sw": false,
 "al": [],
-"alg": "FL"
+"alg": "FL",
+"pub": 1
 },
 {
 "n": "Croquetas de pollo",
 "g": "x",
-"p": 5.8,
-"c": 20.4,
-"f": 5.3,
-"fib": 2.5,
-"src": "BEDCA: Croquetas de pollo (id 2268)",
+"p": 8.4,
+"c": 13.5,
+"f": 12.7,
+"fib": 0.5,
+"src": "Receta calculada: leche entera 400 g, harina de trigo 50 g, mantequilla 40 g, pechuga de pollo 120 g, pan rallado 50 g, huevos 40 g, aceite de oliva 30 g (pierde 60 g al cocinarse)",
 "sw": false,
 "al": [],
 "ud": [
 30,
 "croqueta"
 ],
-"alg": "GHL"
+"alg": "GHL",
+"pub": 1
 },
 {
 "n": "Cruasán",
 "g": "x",
-"p": 7.5,
-"c": 55.0,
-"f": 17.2,
-"fib": 2.2,
-"src": "BEDCA: Croissant (id 2669)",
+"p": 6.3,
+"c": 47.6,
+"f": 21.1,
+"fib": 1.8,
+"src": "Ciqual 2025 (Anses) 7615: Croissant, ordinary, from bakery",
 "sw": false,
 "al": [],
-"alg": "GHL"
+"alg": "GHL",
+"pub": 1
 },
 {
 "n": "Dónut",
 "g": "x",
 "p": 6.1,
-"c": 42.0,
-"f": 22.4,
-"fib": 3.0,
-"src": "BEDCA: Donut (id 2670)",
+"c": 45.8,
+"f": 22.7,
+"fib": 2.1,
+"src": "USDA SR 18255: Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)",
 "sw": false,
 "al": [],
-"alg": "GLS"
+"alg": "GLS",
+"pub": 1
 },
 {
 "n": "Empanadilla",
 "g": "x",
-"p": 4.8,
-"c": 29.7,
-"f": 12.0,
-"fib": 5.4,
-"src": "BEDCA: Empanadilla (id 2619)",
+"p": 7.4,
+"c": 37,
+"f": 12,
+"fib": 1.6,
+"src": "Mediana de 23 etiquetas de empanadillas (Open Food Facts)",
 "sw": false,
 "al": [],
 "ud": [
 45,
 "empanadilla"
 ],
-"alg": "G"
+"alg": "GP",
+"pub": 1
 },
 {
 "n": "Ensaladilla rusa",
 "g": "x",
-"p": 2.7,
-"c": 9.8,
-"f": 6.7,
-"fib": 2.3,
-"src": "BEDCA: Ensaladilla rusa (id 2617)",
+"p": 3.6,
+"c": 9.2,
+"f": 19.1,
+"fib": 1.5,
+"src": "Mediana de 3 etiquetas de ensaladilla rusa (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "HP",
+"pub": 1
 },
 {
 "n": "Fabada",
 "g": "x",
-"p": 6.1,
-"c": 13.4,
-"f": 8.8,
-"fib": 7.8,
-"src": "BEDCA: Fabada (id 2616)",
+"p": 6.5,
+"c": 7.9,
+"f": 8.5,
+"fib": 4.3,
+"src": "Mediana de 5 etiquetas de fabada asturiana (Open Food Facts)",
 "sw": false,
 "al": [],
 "ud": [
 300,
 "plato"
-]
+],
+"pub": 1
 },
 {
 "n": "Flan de huevo",
 "g": "x",
-"p": 4.8,
-"c": 20.4,
-"f": 3.4,
+"p": 5.3,
+"c": 24,
+"f": 2.9,
 "fib": 0,
-"src": "BEDCA: Flan de huevo (id 2486)",
+"src": "Mediana de 3 etiquetas de flan de huevo (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "HL"
+"alg": "HL",
+"pub": 1
 },
 {
 "n": "Galletas con chocolate (tipo cookies)",
 "g": "x",
-"p": 6.2,
-"c": 64.3,
-"f": 22.9,
-"fib": 1.8,
-"src": "BEDCA: Galletas, con chocolate, tipo \"cookies\" (id 1051)",
+"p": 5.1,
+"c": 63.4,
+"f": 24.7,
+"fib": 2,
+"src": "USDA SR 18159: Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",
 "sw": false,
 "al": [],
-"alg": "GHLS"
+"alg": "GHLS",
+"pub": 1
 },
 {
 "n": "Helado de nata",
 "g": "x",
-"p": 3.9,
-"c": 24.4,
-"f": 10.8,
-"fib": 0,
-"src": "BEDCA: Helado de nata (id 2489)",
+"p": 3.5,
+"c": 22.9,
+"f": 11,
+"fib": 0.7,
+"src": "USDA SR 19095: Ice creams, vanilla",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Horchata",
 "g": "x",
-"p": 1.2,
-"c": 17.0,
-"f": 2.7,
-"fib": 0.1,
-"src": "BEDCA: Horchata (id 2442)",
+"p": 0.7,
+"c": 14,
+"f": 2.5,
+"fib": 0,
+"src": "Mediana de 3 etiquetas de horchata de chufa (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Kétchup",
@@ -4128,7 +4310,7 @@
 "c": 27.1,
 "f": 0.1,
 "fib": 0.3,
-"src": "USDA SR28 11935: Catsup (P 1,04 / HC 27,4 / fibra 0,3 / G 0,1); BEDCA daba P 3,4",
+"src": "USDA SR28 11935: Catsup (P 1,04 / HC 27,4 / fibra 0,3 / G 0,1)",
 "sw": false,
 "al": []
 },
@@ -4136,111 +4318,119 @@
 "n": "Lasaña",
 "g": "x",
 "p": 6.3,
-"c": 10.3,
-"f": 7.9,
-"fib": 0.8,
-"src": "BEDCA: Lasaña (id 2604)",
+"c": 13.5,
+"f": 5.7,
+"fib": 1.9,
+"src": "Ciqual 2025 (Anses) 25081: Lasagna or cannelloni with meat (bolognese sauce), prepacked",
 "sw": false,
 "al": [],
 "ud": [
 300,
 "ración"
 ],
-"alg": "GHL"
+"alg": "GHL",
+"pub": 1
 },
 {
 "n": "Magdalena",
 "g": "x",
-"p": 6.1,
-"c": 39.9,
-"f": 22.4,
-"fib": 1.0,
-"src": "BEDCA: Magdalena (id 2678)",
+"p": 5.1,
+"c": 54,
+"f": 22,
+"fib": 1.6,
+"src": "Mediana de 35 etiquetas de magdalenas (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "GHL"
+"alg": "GHL",
+"pub": 1
 },
 {
 "n": "Mermelada de fresa",
 "g": "x",
 "p": 0.3,
-"c": 59.6,
-"f": 0.6,
-"fib": 2.6,
-"src": "BEDCA: Mermelada de fresa (id 2656)",
+"c": 60.5,
+"f": 0.5,
+"fib": 0.7,
+"src": "Ciqual 2025 (Anses) 31024: Jam, strawberry",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Mermelada de fresa light",
 "g": "x",
-"p": 0.7,
-"c": 53.6,
-"f": 0,
-"fib": 2.3,
-"src": "BEDCA: Mermelada de fresa, baja en calorías (id 2657)",
+"p": 0,
+"c": 36.1,
+"f": 0.1,
+"fib": 1.5,
+"src": "USDA SR 43344: Jams, preserves, marmalade, reduced sugar",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Mostaza",
 "g": "x",
-"p": 5.9,
-"c": 5.0,
-"f": 10.0,
-"fib": 1.3,
-"src": "BEDCA: Mostaza (id 2600)",
+"p": 6.9,
+"c": 4.3,
+"f": 11.2,
+"fib": 0,
+"src": "Ciqual 2025 (Anses) 11013: Mustard",
 "sw": false,
 "al": [],
-"alg": "O"
+"alg": "O",
+"pub": 1
 },
 {
 "n": "Natillas",
 "g": "x",
-"p": 3.7,
-"c": 15.5,
-"f": 2.9,
+"p": 3.8,
+"c": 18.3,
+"f": 4.4,
 "fib": 0,
-"src": "BEDCA: Natillas sabor vainilla (id 2497)",
+"src": "Mediana de 5 etiquetas de natillas de vainilla (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"pub": 1
 },
 {
 "n": "Paella",
 "g": "x",
-"p": 12.4,
-"c": 17.4,
-"f": 5.7,
-"fib": 0.5,
-"src": "BEDCA: Paella (id 2597)",
+"p": 6.2,
+"c": 15.9,
+"f": 3.5,
+"fib": 1.3,
+"src": "Mediana de 82 etiquetas de paella (Open Food Facts)",
 "sw": false,
 "al": [],
 "ud": [
 300,
 "plato"
 ],
-"alg": "KMP"
+"alg": "KMP",
+"pub": 1
 },
 {
 "n": "Patatas chips",
 "g": "x",
-"p": 6.5,
-"c": 49.5,
-"f": 34.9,
-"fib": 4.0,
-"src": "BEDCA: Patatas, fritas, chips (id 2594)",
+"p": 6,
+"c": 51,
+"f": 32.7,
+"fib": 4.7,
+"src": "Ciqual 2025 (Anses) 4004: Potato, crisps, plain or flavoured, standard",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Pizza",
 "g": "x",
-"p": 8.2,
-"c": 22.2,
-"f": 9.8,
-"fib": 1.7,
-"src": "BEDCA: Pizza, precocinada (id 2589)",
+"p": 10,
+"c": 27.4,
+"f": 8.9,
+"fib": 2.1,
+"src": "Ciqual 2025 (Anses) 25516: Pizza (average)",
 "sw": false,
 "al": [],
 "ud": [
@@ -4251,54 +4441,59 @@
 6,
 "porción"
 ],
-"alg": "GL"
+"alg": "GL",
+"pub": 1
 },
 {
 "n": "Salsa barbacoa",
 "g": "x",
-"p": 1.8,
-"c": 37.8,
-"f": 1.8,
-"fib": 5.9,
-"src": "BEDCA: Salsa barbacoa (id 2581)",
+"p": 0.6,
+"c": 30.3,
+"f": 0.6,
+"fib": 1.2,
+"src": "Ciqual 2025 (Anses) 11100: Barbecue sauce, prepacked",
 "sw": false,
 "al": [],
-"alg": "O"
+"alg": "O",
+"pub": 1
 },
 {
 "n": "Salsa de soja",
 "g": "x",
-"p": 8.7,
-"c": 6.7,
-"f": 0.1,
-"fib": 1.6,
-"src": "BEDCA: Salsa de soja (id 2575)",
+"p": 8.1,
+"c": 4.1,
+"f": 0.6,
+"fib": 0.8,
+"src": "USDA SR 16123: Soy sauce made from soy and wheat (shoyu)",
 "sw": false,
 "al": [],
-"alg": "GS"
+"alg": "GS",
+"pub": 1
 },
 {
 "n": "Tomate frito",
 "g": "x",
-"p": 1.5,
-"c": 5.2,
-"f": 6.4,
-"fib": 1.6,
-"src": "BEDCA: Tomate frito (id 2560)",
+"p": 1.3,
+"c": 9.2,
+"f": 3.3,
+"fib": 1.2,
+"src": "Mediana de 43 etiquetas de tomate frito (Open Food Facts)",
 "sw": false,
-"al": []
+"al": [],
+"pub": 1
 },
 {
 "n": "Turrón duro",
 "g": "x",
-"p": 13.1,
-"c": 44.9,
-"f": 28.1,
-"fib": 5.9,
-"src": "BEDCA: Turrón, tipo Alicante (id 785)",
+"p": 14.5,
+"c": 43.5,
+"f": 34.5,
+"fib": 6.3,
+"src": "Mediana de 4 etiquetas de turrón de Alicante (Open Food Facts)",
 "sw": false,
 "al": [],
-"alg": "FH"
+"alg": "FH",
+"pub": 1
 },
 {
 "n": "Hummus",
@@ -4797,7 +4992,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410173072025)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "G",
+"tr": "H"
 },
 {
 "n": "Tortellini carne Pagani",
@@ -4843,7 +5039,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001043260)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GS",
+"tr": "Z"
 },
 {
 "n": "Pincho Mexicano de pollo con varilla",
@@ -5952,7 +6150,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001033032)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "K",
+"tr": "U"
 },
 {
 "n": "Gamba pelada cruda tamaño mediano Hacendado ultracongelada",
@@ -6012,7 +6212,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436048071894)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M",
+"tr": "K"
 },
 {
 "n": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
@@ -6071,7 +6273,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8436048071856)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "M"
 },
 {
 "n": "Atún claro en escabeche blanco Hacendado",
@@ -6462,7 +6665,8 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001000904)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Mantequilla sin sal añadida Hacendado",
@@ -6560,7 +6764,8 @@
 45,
 "panecillo"
 ],
-"tr": "G"
+"tr": "",
+"alg": "G"
 },
 {
 "n": "Barra pan integral 100% rebanado",
@@ -6624,7 +6829,8 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001058790)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Media Hogaza integral de avena, semillas de girasol y sésamo Hacendado rebanado",
@@ -6769,7 +6975,8 @@
 "fib": 4,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001045820)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Pan hot dog Hacendado",
@@ -6888,7 +7095,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001040399)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "L"
 },
 {
 "n": "Bífidus con frutos silvestres probióticos Hacendado 0% MG 0% azúcares añadidos",
@@ -7116,7 +7324,8 @@
 "ud": [
 280,
 "botella"
-]
+],
+"alg": "L"
 },
 {
 "n": "Bebida láctea sabor stracciatella +Proteínas 20 g 0% azúcares añadidos",
@@ -7324,7 +7533,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000335814)",
 "sw": false,
 "al": [],
-"tr": "L"
+"tr": "GL"
 },
 {
 "n": "Cuquitos sabor queso Hacendado",
@@ -7663,7 +7872,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001023743)",
 "sw": false,
 "al": [],
-"tr": "S"
+"tr": "GLS"
 },
 {
 "n": "Tiras de maíz frito sabor barbacoa Hacendado",
@@ -8173,7 +8382,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001026263)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Chocolate blanco Hacendado",
@@ -8235,7 +8444,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001037078)",
 "sw": false,
 "al": [],
-"alg": "F"
+"alg": "FL"
 },
 {
 "n": "Chocolate con leche Hacendado avellanas troceadas",
@@ -8688,7 +8897,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001034893)",
 "sw": false,
 "al": [],
-"alg": "LCS"
+"alg": "CLS",
+"tr": "F"
 },
 {
 "n": "Mix mini barritas de chocolate Hacendado",
@@ -8812,7 +9022,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410109131864)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL",
+"tr": "CGS"
 },
 {
 "n": "Surtido bombones Senzza de chocolate con leche 0% azúcares añadidos",
@@ -8847,7 +9059,9 @@
 "fib": 2.7,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001038358)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "FL",
+"tr": "CGS"
 },
 {
 "n": "Trufas clásicas al cacao Hacendado",
@@ -9198,7 +9412,9 @@
 "fib": 6.2,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000678355)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "F",
+"tr": "GH"
 },
 {
 "n": "Turrón blando de Jijona Antiu Xixona",
@@ -10174,7 +10390,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001059056)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "GL",
+"tr": "H"
 },
 {
 "n": "Surtido de galletas y barquillos Hacendado",
@@ -10213,7 +10430,7 @@
 "sw": false,
 "al": [],
 "alg": "GS",
-"tr": "FL"
+"tr": "FHL"
 },
 {
 "n": "Barra de helado sabor vainilla, chocolate y nata Hacendado",
@@ -10357,7 +10574,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000640000)",
 "sw": false,
 "al": [],
-"alg": "F"
+"alg": "FL"
 },
 {
 "n": "Helado bombón negro sabor nata Hacendado",
@@ -10640,7 +10857,7 @@
 44,
 "unidad"
 ],
-"alg": "F"
+"alg": "FL"
 },
 {
 "n": "Mini helado bombón sabor nocciola Hacendado",
@@ -10792,7 +11009,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000707116)",
 "sw": false,
 "al": [],
-"alg": "GLS",
+"alg": "GHLS",
 "tr": "F"
 },
 {
@@ -10926,7 +11143,7 @@
 8,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizza Truffata con queso, champiñones y trufa Hacendado ultracongelada",
@@ -11027,7 +11244,7 @@
 6,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizzas tomate y queso Hacendado ultracongeladas",
@@ -11084,8 +11301,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410063089126)",
 "sw": false,
 "al": [],
-"alg": "MP",
-"tr": "K"
+"alg": "GMP",
+"tr": "HK"
 },
 {
 "n": "Bocaditos de queso mozzarella, tomate y orégano Pizza Bites Hacendado ultracongelados",
@@ -11285,7 +11502,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8410063089621)",
 "sw": false,
 "al": [],
-"alg": "P"
+"alg": "GP",
+"tr": "HKM"
 },
 {
 "n": "Palitos de merluza a la romana Hacendado ultracongelados",
@@ -11395,7 +11613,7 @@
 50,
 "crepe"
 ],
-"alg": "G"
+"alg": "GHL"
 },
 {
 "n": "Mousse de queso Hacendado congelado",
@@ -11488,7 +11706,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001036958)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "GHL",
+"tr": "F"
 },
 {
 "n": "Tarta de queso Hacendado congelada",
@@ -11513,7 +11732,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000876072)",
 "sw": false,
 "al": [],
-"tr": "G"
+"tr": "F",
+"alg": "GHL"
 },
 {
 "n": "Tarta selva negra Hacendado congelada",
@@ -11525,7 +11745,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000876027)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "GHL",
+"tr": "F"
 },
 {
 "n": "Tarta tres chocolates Hacendado congelada",
@@ -11546,7 +11767,8 @@
 "porción",
 1
 ],
-"alg": "G"
+"alg": "GHL",
+"tr": "F"
 },
 {
 "n": "Tarta tres leches con dulce de leche Hacendado congelada",
@@ -11558,7 +11780,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001059568)",
 "sw": false,
 "al": [],
-"alg": "GL"
+"alg": "GHL"
 },
 {
 "n": "Trenza hojaldre de mantequilla Hacendado congelada",
@@ -11581,7 +11803,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001055607)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "HLSZ"
 },
 {
 "n": "24 Mini saladas surtidas",
@@ -11592,7 +11816,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 2105900845978)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "HLSZ"
 },
 {
 "n": "Bizcocho azúcar sin gluten",
@@ -11604,7 +11830,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001038211)",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "H",
+"tr": "L"
 },
 {
 "n": "Bizcocho con azúcar moreno y nueces",
@@ -11616,7 +11843,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001026447)",
 "sw": false,
 "al": [],
-"alg": "GHF"
+"alg": "FGH",
+"tr": "L"
 },
 {
 "n": "Bizcocho de cacao",
@@ -11641,7 +11869,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001047640)",
 "sw": false,
 "al": [],
-"alg": "GH"
+"alg": "GH",
+"tr": "L"
 },
 {
 "n": "Bizcocho de yogur Hacendado",
@@ -11711,7 +11940,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001037863)",
 "sw": false,
 "al": [],
-"alg": "GH"
+"alg": "GH",
+"tr": "L"
 },
 {
 "n": "Bizcochos Hacendado",
@@ -11815,7 +12045,7 @@
 41.7,
 "unidad"
 ],
-"alg": "FGLS",
+"alg": "FGHLS",
 "tr": "O"
 },
 {
@@ -11874,7 +12104,7 @@
 110,
 "gofre"
 ],
-"alg": "G"
+"alg": "GHL"
 },
 {
 "n": "Gofres con chocolate Hacendado",
@@ -11901,7 +12131,9 @@
 "ud": [
 33,
 "unidad"
-]
+],
+"alg": "FH",
+"tr": "G"
 },
 {
 "n": "Magdalenas Hacendado",
@@ -12026,7 +12258,7 @@
 46.3,
 "unidad"
 ],
-"alg": "G"
+"alg": "GHL"
 },
 {
 "n": "Palmeritas Hacendado",
@@ -12096,7 +12328,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001013508)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GHL",
+"tr": "FS"
 },
 {
 "n": "Panettone con pepitas de chocolate Hacendado",
@@ -12134,7 +12368,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001018848)",
 "sw": false,
 "al": [],
-"tr": "G"
+"tr": "",
+"alg": "GHL"
 },
 {
 "n": "Tortas de aceite Inés Rosales",
@@ -12351,7 +12586,8 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000827869)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G"
 },
 {
 "n": "Picatostes tostados Hacendado",
@@ -12474,7 +12710,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8423102210108)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "Z"
 },
 {
 "n": "Rosquilletas de horno saladitas Anitin",
@@ -12498,7 +12736,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000820075)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "G",
+"tr": "Z"
 },
 {
 "n": "Tarta delicia de fresa Hacendado congelada",
@@ -12510,7 +12750,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001034930)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "GHL",
+"tr": "F"
 },
 {
 "n": "Ensalada de marisco Listo para Comer",
@@ -12526,7 +12767,7 @@
 300,
 "envase"
 ],
-"alg": "KM"
+"alg": "KMP"
 },
 {
 "n": "Poke salmón",
@@ -12550,7 +12791,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001002748)",
 "sw": false,
 "al": [],
-"alg": "ACHKLMOPSU"
+"alg": "ACGHKLMOPSU"
 },
 {
 "n": "Surtido sushi Bento pequeño",
@@ -12561,7 +12802,9 @@
 "fib": 0,
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001001956)",
 "sw": false,
-"al": []
+"al": [],
+"alg": "GPS",
+"tr": "HKLMOZ"
 },
 {
 "n": "Tortilla de patata con calabacín Listo para Comer",
@@ -12775,7 +13018,7 @@
 6,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizza Prosciutto Hacendado jamón y queso",
@@ -12815,7 +13058,7 @@
 6,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizza atún y bacón Hacendado",
@@ -12875,7 +13118,7 @@
 8,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizza carbonara Hacendado",
@@ -12935,7 +13178,7 @@
 8,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizza jamón y queso Hacendado",
@@ -13075,7 +13318,7 @@
 6,
 "porción"
 ],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Pizza serrana Hacendado",
@@ -13267,7 +13510,7 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8402001050008)",
 "sw": false,
 "al": [],
-"alg": "G"
+"alg": "GL"
 },
 {
 "n": "Carne de cerdo Pulled Pork Hacendado sabor barbacoa",
@@ -13641,8 +13884,8 @@
 280,
 "bandeja"
 ],
-"alg": "GL",
-"tr": "H"
+"alg": "GHL",
+"tr": ""
 },
 {
 "n": "Sándwiches jamón y queso Hacendado",
@@ -13750,7 +13993,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000807823)",
 "sw": false,
 "al": [],
-"alg": "H"
+"alg": "HKP",
+"tr": "GMO"
 },
 {
 "n": "Ensaladilla al estilo Portuguesa Hacendado",
@@ -13985,7 +14229,8 @@
 "src": "Mercadona: etiqueta (Open Food Facts, EAN 8480000681065)",
 "sw": false,
 "al": [],
-"alg": "L"
+"alg": "L",
+"tr": "H"
 },
 {
 "n": "Natillas con chocolate +Proteínas 10 g 1,3 g MG",
@@ -14133,7 +14378,8 @@
 35,
 "bizcocho"
 ],
-"alg": "GH"
+"alg": "GHL",
+"tr": "FS"
 },
 {
 "n": "Lay's Campesinas (patatas fritas)",
@@ -14429,6 +14675,4439 @@
 "alitas",
 "alas de pollo",
 "alita de pollo"
+]
+},
+{
+"n": "Garbanzos (crudos)",
+"g": "c",
+"p": 20.5,
+"c": 50.8,
+"f": 6,
+"fib": 12.2,
+"src": "USDA SR 16056: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw (378 kcal)",
+"sw": false,
+"al": [
+"garbanzos secos"
+]
+},
+{
+"n": "Alubias blancas (crudas)",
+"g": "c",
+"p": 23.4,
+"c": 45.1,
+"f": 0.8,
+"fib": 15.2,
+"src": "USDA SR 16049: Beans, white, mature seeds, raw (333 kcal)",
+"sw": false,
+"al": [
+"alubias crudas",
+"alubias secas",
+"judías blancas crudas",
+"fabes crudas"
+]
+},
+{
+"n": "Alubias rojas (crudas)",
+"g": "c",
+"p": 22.5,
+"c": 46.1,
+"f": 1.1,
+"fib": 15.2,
+"src": "USDA SR 16032: Beans, kidney, red, mature seeds, raw (337 kcal)",
+"sw": false,
+"al": [
+"judías rojas crudas",
+"kidney crudas"
+]
+},
+{
+"n": "Alubias rojas cocidas",
+"g": "c",
+"p": 8.7,
+"c": 15.4,
+"f": 0.5,
+"fib": 7.4,
+"src": "USDA SR 16033: Beans, kidney, red, mature seeds, cooked, boiled, without salt (127 kcal)",
+"sw": false,
+"al": [
+"alubias rojas",
+"judías rojas",
+"frijoles rojos",
+"kidney"
+]
+},
+{
+"n": "Alubias negras (crudas)",
+"g": "c",
+"p": 21.6,
+"c": 46.9,
+"f": 1.4,
+"fib": 15.5,
+"src": "USDA SR 16014: Beans, black, mature seeds, raw (341 kcal)",
+"sw": false,
+"al": [
+"frijoles negros crudos",
+"judías negras crudas"
+]
+},
+{
+"n": "Alubias negras cocidas",
+"g": "c",
+"p": 8.9,
+"c": 15,
+"f": 0.5,
+"fib": 8.7,
+"src": "USDA SR 16015: Beans, black, mature seeds, cooked, boiled, without salt (132 kcal)",
+"sw": false,
+"al": [
+"alubias negras",
+"frijoles negros",
+"frijoles",
+"judías negras"
+]
+},
+{
+"n": "Alubias pintas cocidas",
+"g": "c",
+"p": 9,
+"c": 17.2,
+"f": 0.7,
+"fib": 9,
+"src": "USDA SR 16043: Beans, pinto, mature seeds, cooked, boiled, without salt (143 kcal)",
+"sw": false,
+"al": [
+"alubias pintas",
+"judías pintas",
+"frijoles pintos"
+]
+},
+{
+"n": "Lentejas rojas (crudas)",
+"g": "c",
+"p": 23.9,
+"c": 52.3,
+"f": 2.2,
+"fib": 10.8,
+"src": "USDA SR 16144: Lentils, pink or red, raw (358 kcal)",
+"sw": false,
+"al": [
+"lenteja roja",
+"lentejas rojas",
+"lentejas peladas",
+"lenteja coral"
+]
+},
+{
+"n": "Guisantes secos partidos (crudos)",
+"g": "c",
+"p": 23.1,
+"c": 39.4,
+"f": 3.9,
+"fib": 22.2,
+"src": "USDA SR 16085: Peas, green, split, mature seeds, raw (364 kcal)",
+"sw": false,
+"al": [
+"guisante seco",
+"guisantes partidos"
+]
+},
+{
+"n": "Habas secas (crudas)",
+"g": "c",
+"p": 26.1,
+"c": 33.3,
+"f": 1.5,
+"fib": 25,
+"src": "USDA SR 16052: Broadbeans (fava beans), mature seeds, raw (341 kcal)",
+"sw": false,
+"al": [
+"habas secas"
+]
+},
+{
+"n": "Judías mungo (crudas)",
+"g": "c",
+"p": 23.9,
+"c": 46.3,
+"f": 1.1,
+"fib": 16.3,
+"src": "USDA SR 16080: Mung beans, mature seeds, raw (347 kcal)",
+"sw": false,
+"al": [
+"mungo"
+]
+},
+{
+"n": "Mijo (crudo)",
+"g": "c",
+"p": 11,
+"c": 64.3,
+"f": 4.2,
+"fib": 8.5,
+"src": "USDA SR 20031: Millet, raw (378 kcal)",
+"sw": false,
+"al": [
+"mijo"
+]
+},
+{
+"n": "Mijo cocido",
+"g": "c",
+"p": 3.5,
+"c": 22.4,
+"f": 1,
+"fib": 1.3,
+"src": "USDA SR 20032: Millet, cooked (119 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Bulgur (crudo)",
+"g": "c",
+"p": 12.3,
+"c": 63.4,
+"f": 1.3,
+"fib": 12.5,
+"src": "USDA SR 20012: Bulgur, dry (342 kcal)",
+"sw": false,
+"al": [
+"bulgur",
+"bulgur seco",
+"trigo bulgur"
+],
+"alg": "G"
+},
+{
+"n": "Bulgur cocido",
+"g": "c",
+"p": 3.1,
+"c": 14.1,
+"f": 0.2,
+"fib": 4.5,
+"src": "USDA SR 20013: Bulgur, cooked (83 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Polenta (cruda)",
+"g": "c",
+"p": 7.1,
+"c": 75.5,
+"f": 1.8,
+"fib": 3.9,
+"src": "USDA SR 20422: Cornmeal, degermed, unenriched, yellow (370 kcal)",
+"sw": false,
+"al": [
+"polenta",
+"sémola de maíz"
+]
+},
+{
+"n": "Trigo sarraceno en grano (crudo)",
+"g": "c",
+"p": 13.2,
+"c": 61.5,
+"f": 3.4,
+"fib": 10,
+"src": "USDA SR 20008: Buckwheat (343 kcal)",
+"sw": false,
+"al": [
+"alforfón"
+]
+},
+{
+"n": "Trigo sarraceno en grano cocido",
+"g": "c",
+"p": 3.4,
+"c": 17.2,
+"f": 0.6,
+"fib": 2.7,
+"src": "USDA SR 20010: Buckwheat groats, roasted, cooked (92 kcal)",
+"sw": false,
+"al": [
+"alforfón cocido"
+]
+},
+{
+"n": "Cebada perlada (cruda)",
+"g": "c",
+"p": 9.9,
+"c": 62.1,
+"f": 1.2,
+"fib": 15.6,
+"src": "USDA SR 20005: Barley, pearled, raw (352 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Espelta en grano (cruda)",
+"g": "c",
+"p": 14.6,
+"c": 59.5,
+"f": 2.4,
+"fib": 10.7,
+"src": "USDA SR 20140: Spelt, uncooked (338 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Espelta en grano cocida",
+"g": "c",
+"p": 5.5,
+"c": 22.5,
+"f": 0.8,
+"fib": 3.9,
+"src": "USDA SR 20141: Spelt, cooked (127 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Arroz integral cocido",
+"g": "c",
+"p": 2.7,
+"c": 24,
+"f": 1,
+"fib": 1.6,
+"src": "USDA SR 20037: Rice, brown, long-grain, cooked (123 kcal)",
+"sw": false,
+"al": [
+"arroz integral hervido"
+]
+},
+{
+"n": "Arroz salvaje (crudo)",
+"g": "c",
+"p": 14.7,
+"c": 68.7,
+"f": 1.1,
+"fib": 6.2,
+"src": "USDA SR 20088: Wild rice, raw (357 kcal)",
+"sw": false,
+"al": [
+"arroz salvaje"
+]
+},
+{
+"n": "Quinoa cocida",
+"g": "c",
+"p": 4.4,
+"c": 18.5,
+"f": 1.9,
+"fib": 2.8,
+"src": "USDA SR 20137: Quinoa, cooked (120 kcal)",
+"sw": false,
+"al": [
+"quinoa hervida"
+]
+},
+{
+"n": "Cuscús cocido",
+"g": "c",
+"p": 3.8,
+"c": 21.8,
+"f": 0.2,
+"fib": 1.4,
+"src": "USDA SR 20029: Couscous, cooked (112 kcal)",
+"sw": false,
+"al": [
+"cous cous cocido",
+"cuscús hecho"
+],
+"alg": "G"
+},
+{
+"n": "Pasta integral cocida",
+"g": "c",
+"p": 6,
+"c": 26.2,
+"f": 1.7,
+"fib": 3.9,
+"src": "USDA SR 20125: Pasta, whole-wheat, cooked (149 kcal)",
+"sw": false,
+"al": [
+"macarrones integrales cocidos",
+"espaguetis integrales cocidos"
+],
+"alg": "G"
+},
+{
+"n": "Fideos de arroz (crudos)",
+"g": "c",
+"p": 6,
+"c": 78.6,
+"f": 0.6,
+"fib": 1.6,
+"src": "USDA SR 20133: Rice noodles, dry (364 kcal)",
+"sw": false,
+"al": [
+"fideos de arroz",
+"noodles de arroz"
+]
+},
+{
+"n": "Fideos de arroz cocidos",
+"g": "c",
+"p": 1.8,
+"c": 23,
+"f": 0.2,
+"fib": 1,
+"src": "USDA SR 20134: Rice noodles, cooked (108 kcal)",
+"sw": false,
+"al": [
+"noodles de arroz cocidos"
+]
+},
+{
+"n": "Gachas de avena con agua",
+"g": "c",
+"p": 2.5,
+"c": 10.3,
+"f": 1.5,
+"fib": 1.7,
+"src": "USDA SR 08121: Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt (71 kcal)",
+"sw": false,
+"al": [
+"gachas",
+"porridge",
+"avena cocida",
+"gachas de avena"
+],
+"ud": [
+250,
+"bol"
+],
+"alg": "G"
+},
+{
+"n": "Granola casera",
+"g": "c",
+"p": 13.7,
+"c": 45,
+"f": 24.3,
+"fib": 8.9,
+"src": "USDA SR 08037: Cereals ready-to-eat, granola, homemade (489 kcal)",
+"sw": false,
+"al": [
+"granola"
+],
+"alg": "FG"
+},
+{
+"n": "Salvado de avena",
+"g": "c",
+"p": 17.3,
+"c": 50.8,
+"f": 7,
+"fib": 15.4,
+"src": "USDA SR 20033: Oat bran, raw (246 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Germen de trigo",
+"g": "c",
+"p": 23.1,
+"c": 38.6,
+"f": 9.7,
+"fib": 13.2,
+"src": "USDA SR 20078: Wheat germ, crude (360 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Harina de centeno",
+"g": "c",
+"p": 10.9,
+"c": 63.6,
+"f": 1.5,
+"fib": 11.8,
+"src": "USDA SR 20064: Rye flour, medium (349 kcal)",
+"sw": false,
+"al": [],
+"alg": "G"
+},
+{
+"n": "Harina de arroz",
+"g": "c",
+"p": 6,
+"c": 77.7,
+"f": 1.4,
+"fib": 2.4,
+"src": "USDA SR 20061: Rice flour, white, unenriched (366 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Harina de garbanzo",
+"g": "c",
+"p": 22.4,
+"c": 47,
+"f": 6.7,
+"fib": 10.8,
+"src": "USDA SR 16157: Chickpea flour (besan) (387 kcal)",
+"sw": false,
+"al": [
+"harina de garbanzos"
+]
+},
+{
+"n": "Maicena",
+"g": "c",
+"p": 0.3,
+"c": 90.4,
+"f": 0.1,
+"fib": 0.9,
+"src": "USDA SR 20027: Cornstarch (381 kcal)",
+"sw": false,
+"al": [
+"almidón de maíz",
+"fécula de maíz"
+]
+},
+{
+"n": "Tapioca",
+"g": "c",
+"p": 0.2,
+"c": 87.8,
+"f": 0,
+"fib": 0.9,
+"src": "USDA SR 20068: Tapioca, pearl, dry (358 kcal)",
+"sw": false,
+"al": [
+"perlas de tapioca"
+]
+},
+{
+"n": "Yuca (cruda)",
+"g": "c",
+"p": 1.4,
+"c": 36.3,
+"f": 0.3,
+"fib": 1.8,
+"src": "USDA SR 11134: Cassava, raw (160 kcal)",
+"sw": false,
+"al": [
+"yuca",
+"mandioca",
+"casava"
+]
+},
+{
+"n": "Ñame cocido",
+"g": "c",
+"p": 1.5,
+"c": 23.6,
+"f": 0.1,
+"fib": 3.9,
+"src": "USDA SR 11602: Yam, cooked, boiled, drained, or baked, without salt (116 kcal)",
+"sw": false,
+"al": [
+"ñame"
+]
+},
+{
+"n": "Plátano macho (crudo)",
+"g": "c",
+"p": 1.3,
+"c": 30.2,
+"f": 0.3,
+"fib": 1.7,
+"src": "USDA SR 09277: Plantains, raw (122 kcal)",
+"sw": false,
+"al": [
+"plátano macho"
+]
+},
+{
+"n": "Plátano macho cocido",
+"g": "c",
+"p": 0.8,
+"c": 28.8,
+"f": 0.2,
+"fib": 2.3,
+"src": "USDA SR 09278: Plantains, cooked (116 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Plátano macho frito",
+"g": "c",
+"p": 1.5,
+"c": 45.7,
+"f": 11.8,
+"fib": 3.5,
+"src": "USDA SR 09446: Plantains, green, fried (309 kcal)",
+"sw": false,
+"al": [
+"patacones",
+"tostones"
+]
+},
+{
+"n": "Mazorca de maíz cocida",
+"g": "c",
+"p": 3.4,
+"c": 18.6,
+"f": 1.5,
+"fib": 2.4,
+"src": "USDA SR 11168: Corn, sweet, yellow, cooked, boiled, drained, without salt (96 kcal)",
+"sw": false,
+"al": [
+"mazorca",
+"mazorca de maíz",
+"maíz cocido",
+"elote"
+],
+"ud": [
+100,
+"mazorca"
+]
+},
+{
+"n": "Patata asada con piel",
+"g": "c",
+"p": 2.5,
+"c": 18.9,
+"f": 0.1,
+"fib": 2.2,
+"src": "USDA SR 11674: Potatoes, baked, flesh and skin, without salt (93 kcal)",
+"sw": false,
+"al": [
+"patata al horno",
+"patatas asadas"
+],
+"ud": [
+170,
+"patata"
+]
+},
+{
+"n": "Puré de patatas casero",
+"g": "c",
+"p": 2,
+"c": 15.4,
+"f": 4.2,
+"fib": 1.5,
+"src": "USDA SR 11371: Potatoes, mashed, home-prepared, whole milk and margarine added (113 kcal)",
+"sw": false,
+"al": [
+"puré de patata",
+"puré de patatas"
+],
+"ud": [
+200,
+"ración"
+],
+"alg": "L"
+},
+{
+"n": "Bagel",
+"g": "c",
+"p": 10.6,
+"c": 50.8,
+"f": 1.3,
+"fib": 1.6,
+"src": "USDA SR 18001: Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame) (264 kcal)",
+"sw": false,
+"al": [
+"bagels",
+"pan bagel"
+],
+"ud": [
+100,
+"bagel"
+],
+"alg": "GZ"
+},
+{
+"n": "Pato sin piel (crudo)",
+"g": "p",
+"p": 18.3,
+"c": 0.9,
+"f": 6,
+"fib": 0,
+"src": "USDA SR 05141: Duck, domesticated, meat only, raw (135 kcal)",
+"sw": false,
+"al": [
+"pato",
+"carne de pato"
+]
+},
+{
+"n": "Pato con piel (crudo)",
+"g": "p",
+"p": 11.5,
+"c": 0,
+"f": 39.3,
+"fib": 0,
+"src": "USDA SR 05139: Duck, domesticated, meat and skin, raw (404 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Codorniz (cruda)",
+"g": "p",
+"p": 19.6,
+"c": 0,
+"f": 12.1,
+"fib": 0,
+"src": "USDA SR 05157: Quail, meat and skin, raw (192 kcal)",
+"sw": false,
+"al": [
+"codorniz",
+"codornices"
+],
+"ud": [
+110,
+"pieza"
+]
+},
+{
+"n": "Venado (crudo)",
+"g": "p",
+"p": 23,
+"c": 0,
+"f": 2.4,
+"fib": 0,
+"src": "USDA SR 17164: Game meat, deer, raw (120 kcal)",
+"sw": false,
+"al": [
+"venado",
+"ciervo",
+"carne de caza"
+]
+},
+{
+"n": "Jabalí (crudo)",
+"g": "p",
+"p": 21.5,
+"c": 0,
+"f": 3.3,
+"fib": 0,
+"src": "USDA SR 17158: Game meat, boar, wild, raw (122 kcal)",
+"sw": false,
+"al": [
+"jabalí"
+]
+},
+{
+"n": "Carne de caballo (cruda)",
+"g": "p",
+"p": 21.4,
+"c": 0,
+"f": 4.6,
+"fib": 0,
+"src": "USDA SR 17170: Game meat, horse, raw (133 kcal)",
+"sw": false,
+"al": [
+"caballo",
+"potro",
+"carne de potro"
+]
+},
+{
+"n": "Avestruz (crudo)",
+"g": "p",
+"p": 21.8,
+"c": 0,
+"f": 2.6,
+"fib": 0,
+"src": "USDA SR 05643: Ostrich, fan, raw (117 kcal)",
+"sw": false,
+"al": [
+"avestruz"
+]
+},
+{
+"n": "Hígado de ternera (crudo)",
+"g": "p",
+"p": 19.9,
+"c": 2.9,
+"f": 4.8,
+"fib": 0,
+"src": "USDA SR 17202: Veal, variety meats and by-products, liver, raw (140 kcal)",
+"sw": false,
+"al": [
+"hígado",
+"hígado de ternera"
+]
+},
+{
+"n": "Hígado de cerdo (crudo)",
+"g": "p",
+"p": 21.4,
+"c": 2.5,
+"f": 3.6,
+"fib": 0,
+"src": "USDA SR 10110: Pork, fresh, variety meats and by-products, liver, raw (134 kcal)",
+"sw": false,
+"al": [
+"hígado de cerdo"
+]
+},
+{
+"n": "Mollejas de pollo (crudas)",
+"g": "p",
+"p": 17.7,
+"c": 0,
+"f": 2.1,
+"fib": 0,
+"src": "USDA SR 05023: Chicken, gizzard, all classes, raw (94 kcal)",
+"sw": false,
+"al": [
+"mollejas",
+"mollejas de pollo"
+]
+},
+{
+"n": "Corazón de pollo (crudo)",
+"g": "p",
+"p": 15.6,
+"c": 0.7,
+"f": 9.3,
+"fib": 0,
+"src": "USDA SR 05025: Chicken, heart, all classes, raw (153 kcal)",
+"sw": false,
+"al": [
+"corazones de pollo"
+]
+},
+{
+"n": "Callos de ternera (crudos)",
+"g": "p",
+"p": 12.1,
+"c": 0,
+"f": 3.7,
+"fib": 0,
+"src": "USDA SR 13341: Beef, variety meats and by-products, tripe, raw (85 kcal)",
+"sw": false,
+"al": [
+"callos crudos"
+]
+},
+{
+"n": "Lengua de ternera (cruda)",
+"g": "p",
+"p": 14.9,
+"c": 3.7,
+"f": 16.1,
+"fib": 0,
+"src": "USDA SR 13339: Beef, variety meats and by-products, tongue, raw (224 kcal)",
+"sw": false,
+"al": [
+"lengua de ternera"
+]
+},
+{
+"n": "Manitas de cerdo (crudas)",
+"g": "p",
+"p": 23.2,
+"c": 0,
+"f": 12.6,
+"fib": 0,
+"src": "USDA SR 10102: Pork, fresh, variety meats and by-products, feet, raw (212 kcal)",
+"sw": false,
+"al": [
+"manitas de cerdo",
+"pies de cerdo"
+]
+},
+{
+"n": "Chuletas de cordero (crudas)",
+"g": "p",
+"p": 17.2,
+"c": 0,
+"f": 22.8,
+"fib": 0,
+"src": "USDA SR 17236: Lamb, domestic, loin, separable lean and fat, trimmed to 1/8\" fat, choice, raw (279 kcal)",
+"sw": false,
+"al": [
+"chuletas de cordero",
+"chuletillas de cordero",
+"costillas de cordero"
+]
+},
+{
+"n": "Paletilla de cordero (cruda)",
+"g": "p",
+"p": 17.1,
+"c": 0,
+"f": 19,
+"fib": 0,
+"src": "USDA SR 17242: Lamb, domestic, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8\" fat, choice, raw (244 kcal)",
+"sw": false,
+"al": [
+"paletilla de cordero"
+]
+},
+{
+"n": "Entrecot de ternera (crudo)",
+"g": "p",
+"p": 18.4,
+"c": 0,
+"f": 19.9,
+"fib": 0,
+"src": "USDA SR 23202: Beef, rib eye steak/roast, boneless, lip-on, separable lean and fat, trimmed to 1/8\" fat, choice, raw (253 kcal)",
+"sw": false,
+"al": [
+"entrecot de ternera",
+"chuletón",
+"lomo alto",
+"ribeye"
+]
+},
+{
+"n": "Entraña de ternera (cruda)",
+"g": "p",
+"p": 20.4,
+"c": 0,
+"f": 11.7,
+"fib": 0,
+"src": "USDA SR 23217: Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0\" fat, all grades, raw (187 kcal)",
+"sw": false,
+"al": [
+"entraña"
+]
+},
+{
+"n": "Carne picada de ternera (20 % grasa)",
+"g": "p",
+"p": 17.2,
+"c": 0,
+"f": 20,
+"fib": 0,
+"src": "USDA SR 23572: Beef, ground, 80% lean meat / 20% fat, raw (254 kcal)",
+"sw": false,
+"al": [
+"carne picada con grasa"
+]
+},
+{
+"n": "Huevos de codorniz",
+"g": "p",
+"p": 13.1,
+"c": 0.4,
+"f": 11.1,
+"fib": 0,
+"src": "USDA SR 01140: Egg, quail, whole, fresh, raw (158 kcal)",
+"sw": false,
+"al": [
+"huevo de codorniz"
+],
+"ud": [
+9,
+"huevo"
+],
+"alg": "H"
+},
+{
+"n": "Huevos revueltos",
+"g": "p",
+"p": 10,
+"c": 1.6,
+"f": 11,
+"fib": 0,
+"src": "USDA SR 01132: Egg, whole, cooked, scrambled (149 kcal)",
+"sw": false,
+"al": [
+"huevo revuelto",
+"revuelto de huevos"
+],
+"ud": [
+120,
+"ración"
+],
+"alg": "HL"
+},
+{
+"n": "Huevo poché",
+"g": "p",
+"p": 12.5,
+"c": 0.7,
+"f": 9.5,
+"fib": 0,
+"src": "USDA SR 01131: Egg, whole, cooked, poached (143 kcal)",
+"sw": false,
+"al": [
+"huevo escalfado",
+"huevo poche"
+],
+"ud": [
+50,
+"huevo"
+],
+"alg": "H"
+},
+{
+"n": "Rodaballo (crudo)",
+"g": "p",
+"p": 16.1,
+"c": 0,
+"f": 3,
+"fib": 0,
+"src": "USDA SR 15129: Fish, turbot, european, raw (95 kcal)",
+"sw": false,
+"al": [
+"rodaballo"
+],
+"alg": "P"
+},
+{
+"n": "Fletán (crudo)",
+"g": "p",
+"p": 18.6,
+"c": 0,
+"f": 1.3,
+"fib": 0,
+"src": "USDA SR 15036: Fish, halibut, Atlantic and Pacific, raw (91 kcal)",
+"sw": false,
+"al": [
+"fletán",
+"halibut"
+],
+"alg": "P"
+},
+{
+"n": "Gallo o platija (crudo)",
+"g": "p",
+"p": 12.4,
+"c": 0,
+"f": 1.9,
+"fib": 0,
+"src": "USDA SR 15028: Fish, flatfish (flounder and sole species), raw (70 kcal)",
+"sw": false,
+"al": [
+"gallo",
+"platija",
+"pescado gallo"
+],
+"alg": "P"
+},
+{
+"n": "Perca (cruda)",
+"g": "p",
+"p": 19.4,
+"c": 0,
+"f": 0.9,
+"fib": 0,
+"src": "USDA SR 15060: Fish, perch, mixed species, raw (91 kcal)",
+"sw": false,
+"al": [
+"perca"
+],
+"alg": "P"
+},
+{
+"n": "Tilapia (cruda)",
+"g": "p",
+"p": 20.1,
+"c": 0,
+"f": 1.7,
+"fib": 0,
+"src": "USDA SR 15261: Fish, tilapia, raw (96 kcal)",
+"sw": false,
+"al": [
+"tilapia"
+],
+"alg": "P"
+},
+{
+"n": "Abadejo (crudo)",
+"g": "p",
+"p": 19.4,
+"c": 0,
+"f": 1,
+"fib": 0,
+"src": "USDA SR 15065: Fish, pollock, Atlantic, raw (92 kcal)",
+"sw": false,
+"al": [
+"abadejo"
+],
+"alg": "P"
+},
+{
+"n": "Eglefino (crudo)",
+"g": "p",
+"p": 16.3,
+"c": 0,
+"f": 0.5,
+"fib": 0,
+"src": "USDA SR 15033: Fish, haddock, raw (74 kcal)",
+"sw": false,
+"al": [
+"eglefino"
+],
+"alg": "P"
+},
+{
+"n": "Arenque (crudo)",
+"g": "p",
+"p": 18,
+"c": 0,
+"f": 9,
+"fib": 0,
+"src": "USDA SR 15039: Fish, herring, Atlantic, raw (158 kcal)",
+"sw": false,
+"al": [
+"arenque"
+],
+"alg": "P"
+},
+{
+"n": "Anguila (cruda)",
+"g": "p",
+"p": 18.4,
+"c": 0,
+"f": 11.7,
+"fib": 0,
+"src": "USDA SR 15025: Fish, eel, mixed species, raw (184 kcal)",
+"sw": false,
+"al": [
+"anguila"
+],
+"alg": "P"
+},
+{
+"n": "Pargo (crudo)",
+"g": "p",
+"p": 20.5,
+"c": 0,
+"f": 1.3,
+"fib": 0,
+"src": "USDA SR 15101: Fish, snapper, mixed species, raw (100 kcal)",
+"sw": false,
+"al": [
+"pargo"
+],
+"alg": "P"
+},
+{
+"n": "Pez espada (crudo)",
+"g": "p",
+"p": 19.7,
+"c": 0,
+"f": 6.7,
+"fib": 0,
+"src": "USDA SR 15110: Fish, swordfish, raw (144 kcal)",
+"sw": false,
+"al": [
+"pez espada",
+"emperador",
+"emperador crudo"
+],
+"alg": "P"
+},
+{
+"n": "Huevas de pescado (crudas)",
+"g": "p",
+"p": 22.3,
+"c": 1.5,
+"f": 6.4,
+"fib": 0,
+"src": "USDA SR 15072: Fish, roe, mixed species, raw (143 kcal)",
+"sw": false,
+"al": [
+"huevas"
+],
+"alg": "P"
+},
+{
+"n": "Langosta (cruda)",
+"g": "p",
+"p": 20.6,
+"c": 2.4,
+"f": 1.5,
+"fib": 0,
+"src": "USDA SR 15154: Crustaceans, spiny lobster, mixed species, raw (112 kcal)",
+"sw": false,
+"al": [
+"langosta"
+],
+"alg": "K"
+},
+{
+"n": "Bogavante (crudo)",
+"g": "p",
+"p": 16.5,
+"c": 0,
+"f": 0.8,
+"fib": 0,
+"src": "USDA SR 15147: Crustaceans, lobster, northern, raw (77 kcal)",
+"sw": false,
+"al": [
+"bogavante"
+],
+"alg": "K"
+},
+{
+"n": "Cangrejo cocido",
+"g": "p",
+"p": 17.9,
+"c": 0,
+"f": 0.7,
+"fib": 0,
+"src": "USDA SR 15140: Crustaceans, crab, blue, cooked, moist heat (83 kcal)",
+"sw": false,
+"al": [
+"cangrejo",
+"buey de mar",
+"centollo",
+"nécora"
+],
+"alg": "K"
+},
+{
+"n": "Cangrejo de río cocido",
+"g": "p",
+"p": 16.8,
+"c": 0,
+"f": 1.2,
+"fib": 0,
+"src": "USDA SR 15146: Crustaceans, crayfish, mixed species, wild, cooked, moist heat (82 kcal)",
+"sw": false,
+"al": [
+"cangrejos de río"
+],
+"alg": "K"
+},
+{
+"n": "Ostras (crudas)",
+"g": "p",
+"p": 9.4,
+"c": 5,
+"f": 2.3,
+"fib": 0,
+"src": "USDA SR 15171: Mollusks, oyster, Pacific, raw (81 kcal)",
+"sw": false,
+"al": [
+"ostras",
+"ostra"
+],
+"alg": "M"
+},
+{
+"n": "Vieiras (crudas)",
+"g": "p",
+"p": 12.1,
+"c": 3.2,
+"f": 0.5,
+"fib": 0,
+"src": "USDA SR 15172: Mollusks, scallop, mixed species, raw (69 kcal)",
+"sw": false,
+"al": [
+"vieiras",
+"vieira",
+"zamburiñas"
+],
+"alg": "M"
+},
+{
+"n": "Caracoles (crudos)",
+"g": "p",
+"p": 16.1,
+"c": 2,
+"f": 1.4,
+"fib": 0,
+"src": "USDA SR 90560: Mollusks, snail, raw (90 kcal)",
+"sw": false,
+"al": [
+"caracoles"
+],
+"alg": "M"
+},
+{
+"n": "Boquerones en vinagre",
+"g": "p",
+"p": 21.4,
+"c": 1.2,
+"f": 9.8,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8437002871345; 179 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"boquerón en vinagre"
+],
+"alg": "P"
+},
+{
+"n": "Navajas al natural",
+"g": "p",
+"p": 18,
+"c": 3.7,
+"f": 2.2,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8412370661088; 105 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"navajas",
+"navaja"
+],
+"alg": "M"
+},
+{
+"n": "Tempeh",
+"g": "p",
+"p": 20.3,
+"c": 7.6,
+"f": 10.8,
+"fib": 0,
+"src": "USDA SR 16114: Tempeh (192 kcal; fibra no indicada)",
+"sw": false,
+"al": [],
+"alg": "S"
+},
+{
+"n": "Tofu sedoso",
+"g": "p",
+"p": 7.2,
+"c": 1,
+"f": 3.7,
+"fib": 0.2,
+"src": "USDA SR 16127: Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari) (61 kcal)",
+"sw": false,
+"al": [
+"tofu blando"
+],
+"alg": "S"
+},
+{
+"n": "Heura (bocados vegetales)",
+"g": "p",
+"p": 18,
+"c": 2,
+"f": 4.2,
+"fib": 5.8,
+"src": "Etiqueta (Open Food Facts, EAN 2968460003895; 135 kcal)",
+"sw": false,
+"al": [
+"heura",
+"pollo vegetal",
+"carne vegetal"
+],
+"alg": "S"
+},
+{
+"n": "Proteína de guisante en polvo",
+"g": "p",
+"p": 83.7,
+"c": 1.1,
+"f": 4.5,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8437018728961; 381 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"proteína vegetal",
+"proteína de guisante",
+"proteína vegana"
+]
+},
+{
+"n": "Caseína en polvo",
+"g": "p",
+"p": 84,
+"c": 2.1,
+"f": 1.3,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 5600499562512; 356 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"caseína",
+"proteína caseína"
+],
+"alg": "L"
+},
+{
+"n": "Maltodextrina",
+"g": "x",
+"p": 0,
+"c": 95,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 5060326271732; 380 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"maltodextrina en polvo"
+]
+},
+{
+"n": "Gel energético",
+"g": "x",
+"p": 0.6,
+"c": 55,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8424644006037; 222 kcal)",
+"sw": false,
+"al": [
+"geles energéticos",
+"gel de carbohidratos"
+],
+"ud": [
+40,
+"gel"
+]
+},
+{
+"n": "Levadura nutricional",
+"g": "x",
+"p": 51,
+"c": 14.9,
+"f": 4,
+"fib": 22,
+"src": "Etiqueta (Open Food Facts, EAN 8422584316629; 344 kcal; su etiqueta da 36,9 g de HC con la fibra dentro)",
+"sw": false,
+"al": []
+},
+{
+"n": "Apio",
+"g": "v",
+"p": 0.7,
+"c": 1.4,
+"f": 0.2,
+"fib": 1.6,
+"src": "USDA SR 11143: Celery, raw (16 kcal)",
+"sw": false,
+"al": [],
+"alg": "A"
+},
+{
+"n": "Apionabo",
+"g": "v",
+"p": 1.5,
+"c": 7.4,
+"f": 0.3,
+"fib": 1.8,
+"src": "USDA SR 11141: Celeriac, raw (42 kcal)",
+"sw": false,
+"al": [
+"raíz de apio"
+],
+"alg": "A"
+},
+{
+"n": "Kale",
+"g": "v",
+"p": 2.9,
+"c": 0.3,
+"f": 1.5,
+"fib": 4.1,
+"src": "USDA SR 11233: Kale, raw (35 kcal)",
+"sw": false,
+"al": [
+"col rizada",
+"berza"
+]
+},
+{
+"n": "Nabo",
+"g": "v",
+"p": 0.9,
+"c": 4.6,
+"f": 0.1,
+"fib": 1.8,
+"src": "USDA SR 11564: Turnips, raw (28 kcal)",
+"sw": false,
+"al": [
+"nabos"
+]
+},
+{
+"n": "Grelos",
+"g": "v",
+"p": 1.5,
+"c": 3.9,
+"f": 0.3,
+"fib": 3.2,
+"src": "USDA SR 11568: Turnip greens, raw (32 kcal)",
+"sw": false,
+"al": [
+"nabizas",
+"hojas de nabo"
+]
+},
+{
+"n": "Chirivía",
+"g": "v",
+"p": 1.2,
+"c": 13.1,
+"f": 0.3,
+"fib": 4.9,
+"src": "USDA SR 11298: Parsnips, raw (75 kcal)",
+"sw": false,
+"al": [
+"chirivia",
+"pastinaca"
+]
+},
+{
+"n": "Endibias",
+"g": "v",
+"p": 0.9,
+"c": 0.9,
+"f": 0.1,
+"fib": 3.1,
+"src": "USDA SR 11151: Chicory, witloof, raw (17 kcal)",
+"sw": false,
+"al": [
+"endibia",
+"endivia",
+"endivias"
+]
+},
+{
+"n": "Escarola",
+"g": "v",
+"p": 1.2,
+"c": 0.2,
+"f": 0.2,
+"fib": 3.1,
+"src": "USDA SR 11213: Endive, raw (17 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Canónigos",
+"g": "v",
+"p": 2,
+"c": 3.6,
+"f": 0.4,
+"fib": 0,
+"src": "USDA SR 11190: Cornsalad, raw (21 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"canonigo"
+]
+},
+{
+"n": "Berros",
+"g": "v",
+"p": 2.3,
+"c": 0.8,
+"f": 0.1,
+"fib": 0.5,
+"src": "USDA SR 11591: Watercress, raw (11 kcal)",
+"sw": false,
+"al": [
+"berro"
+]
+},
+{
+"n": "Hinojo",
+"g": "v",
+"p": 1.2,
+"c": 4.2,
+"f": 0.2,
+"fib": 3.1,
+"src": "USDA SR 11957: Fennel, bulb, raw (31 kcal)",
+"sw": false,
+"al": [
+"bulbo de hinojo"
+]
+},
+{
+"n": "Okra",
+"g": "v",
+"p": 1.9,
+"c": 4.2,
+"f": 0.2,
+"fib": 3.2,
+"src": "USDA SR 11278: Okra, raw (33 kcal)",
+"sw": false,
+"al": [
+"quimbombó"
+]
+},
+{
+"n": "Romanesco",
+"g": "v",
+"p": 3,
+"c": 2.9,
+"f": 0.3,
+"fib": 3.2,
+"src": "USDA SR 11965: Cauliflower, green, raw (31 kcal)",
+"sw": false,
+"al": [
+"romanescu",
+"coliflor verde"
+]
+},
+{
+"n": "Pak choi",
+"g": "v",
+"p": 1.5,
+"c": 1.2,
+"f": 0.2,
+"fib": 1,
+"src": "USDA SR 11116: Cabbage, chinese (pak-choi), raw (13 kcal)",
+"sw": false,
+"al": [
+"bok choy",
+"pak choy"
+]
+},
+{
+"n": "Col china",
+"g": "v",
+"p": 1.2,
+"c": 2,
+"f": 0.2,
+"fib": 1.2,
+"src": "USDA SR 11119: Cabbage, chinese (pe-tsai), raw (16 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Achicoria roja",
+"g": "v",
+"p": 1.4,
+"c": 3.6,
+"f": 0.2,
+"fib": 0.9,
+"src": "USDA SR 11952: Radicchio, raw (23 kcal)",
+"sw": false,
+"al": [
+"radicchio"
+]
+},
+{
+"n": "Acelgas (crudas)",
+"g": "v",
+"p": 1.8,
+"c": 2.1,
+"f": 0.2,
+"fib": 1.6,
+"src": "USDA SR 11147: Chard, swiss, raw (19 kcal)",
+"sw": false,
+"al": [
+"acelga",
+"acelgas"
+]
+},
+{
+"n": "Remolacha (cruda)",
+"g": "v",
+"p": 1.6,
+"c": 6.8,
+"f": 0.2,
+"fib": 2.8,
+"src": "USDA SR 11080: Beets, raw (43 kcal)",
+"sw": false,
+"al": [
+"remolacha cruda"
+]
+},
+{
+"n": "Zanahoria cocida",
+"g": "v",
+"p": 0.8,
+"c": 5.2,
+"f": 0.2,
+"fib": 3,
+"src": "USDA SR 11125: Carrots, cooked, boiled, drained, without salt (35 kcal)",
+"sw": false,
+"al": [
+"zanahorias cocidas"
+]
+},
+{
+"n": "Berenjena cocida",
+"g": "v",
+"p": 0.8,
+"c": 6.2,
+"f": 0.2,
+"fib": 2.5,
+"src": "USDA SR 11210: Eggplant, cooked, boiled, drained, without salt (35 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Pimiento verde",
+"g": "v",
+"p": 0.9,
+"c": 2.9,
+"f": 0.2,
+"fib": 1.7,
+"src": "USDA SR 11333: Peppers, sweet, green, raw (20 kcal)",
+"sw": false,
+"al": [
+"pimiento italiano",
+"pimientos verdes",
+"pimientos de padrón"
+]
+},
+{
+"n": "Pimiento amarillo",
+"g": "v",
+"p": 1,
+"c": 5.4,
+"f": 0.2,
+"fib": 0.9,
+"src": "USDA SR 11951: Peppers, sweet, yellow, raw (27 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Guindilla",
+"g": "v",
+"p": 1.9,
+"c": 7.3,
+"f": 0.4,
+"fib": 1.5,
+"src": "USDA SR 11819: Peppers, hot chili, red, raw (40 kcal)",
+"sw": false,
+"al": [
+"chile",
+"guindillas"
+]
+},
+{
+"n": "Cebolleta",
+"g": "v",
+"p": 1.8,
+"c": 4.7,
+"f": 0.2,
+"fib": 2.6,
+"src": "USDA SR 11291: Onions, spring or scallions (includes tops and bulb), raw (32 kcal)",
+"sw": false,
+"al": [
+"cebolla tierna",
+"cebolletas"
+]
+},
+{
+"n": "Chalota",
+"g": "v",
+"p": 2.5,
+"c": 13.6,
+"f": 0.1,
+"fib": 3.2,
+"src": "USDA SR 11677: Shallots, raw (72 kcal)",
+"sw": false,
+"al": [
+"chalotas"
+]
+},
+{
+"n": "Guisantes frescos (crudos)",
+"g": "c",
+"p": 5.4,
+"c": 8.8,
+"f": 0.4,
+"fib": 5.7,
+"src": "USDA SR 11304: Peas, green, raw (81 kcal)",
+"sw": false,
+"al": [
+"guisante fresco",
+"guisantes crudos"
+]
+},
+{
+"n": "Tirabeques",
+"g": "v",
+"p": 2.8,
+"c": 4.9,
+"f": 0.2,
+"fib": 2.6,
+"src": "USDA SR 11300: Peas, edible-podded, raw (42 kcal)",
+"sw": false,
+"al": [
+"tirabeque"
+]
+},
+{
+"n": "Brotes de soja",
+"g": "v",
+"p": 3,
+"c": 4.1,
+"f": 0.2,
+"fib": 1.8,
+"src": "USDA SR 11043: Mung beans, mature seeds, sprouted, raw (30 kcal)",
+"sw": false,
+"al": [
+"brotes de judía mungo",
+"germinados de soja"
+],
+"alg": "S"
+},
+{
+"n": "Brotes de alfalfa",
+"g": "v",
+"p": 4,
+"c": 0.2,
+"f": 0.7,
+"fib": 1.9,
+"src": "USDA SR 11001: Alfalfa seeds, sprouted, raw (23 kcal)",
+"sw": false,
+"al": [
+"germinados"
+]
+},
+{
+"n": "Brotes de bambú",
+"g": "v",
+"p": 1.7,
+"c": 1.8,
+"f": 0.4,
+"fib": 1.4,
+"src": "USDA SR 11028: Bamboo shoots, canned, drained solids (19 kcal)",
+"sw": false,
+"al": [
+"bambú"
+]
+},
+{
+"n": "Palmitos",
+"g": "v",
+"p": 2.5,
+"c": 2.2,
+"f": 0.6,
+"fib": 2.4,
+"src": "USDA SR 11961: Hearts of palm, canned (28 kcal)",
+"sw": false,
+"al": [
+"palmito"
+]
+},
+{
+"n": "Setas shiitake",
+"g": "v",
+"p": 2.2,
+"c": 4.3,
+"f": 0.5,
+"fib": 2.5,
+"src": "USDA SR 11238: Mushrooms, shiitake, raw (34 kcal)",
+"sw": false,
+"al": [
+"shiitake"
+]
+},
+{
+"n": "Champiñón portobello",
+"g": "v",
+"p": 2.1,
+"c": 2.6,
+"f": 0.3,
+"fib": 1.3,
+"src": "USDA SR 11265: Mushrooms, portabella, raw (22 kcal)",
+"sw": false,
+"al": [
+"portobello"
+]
+},
+{
+"n": "Alga wakame",
+"g": "v",
+"p": 3,
+"c": 8.6,
+"f": 0.6,
+"fib": 0.5,
+"src": "USDA SR 11669: Seaweed, wakame, raw (45 kcal)",
+"sw": false,
+"al": [
+"wakame"
+]
+},
+{
+"n": "Alga nori",
+"g": "v",
+"p": 5.8,
+"c": 4.8,
+"f": 0.3,
+"fib": 0.3,
+"src": "USDA SR 11446: Seaweed, laver, raw (35 kcal)",
+"sw": false,
+"al": [
+"nori"
+]
+},
+{
+"n": "Chucrut",
+"g": "v",
+"p": 0.9,
+"c": 1.4,
+"f": 0.1,
+"fib": 2.9,
+"src": "USDA SR 11439: Sauerkraut, canned, solids and liquids (19 kcal)",
+"sw": false,
+"al": [
+"sauerkraut"
+]
+},
+{
+"n": "Kimchi",
+"g": "v",
+"p": 1.1,
+"c": 0.8,
+"f": 0.5,
+"fib": 1.6,
+"src": "USDA SR 11118: Cabbage, kimchi (15 kcal)",
+"sw": false,
+"al": [],
+"alg": "KPS"
+},
+{
+"n": "Tomate seco",
+"g": "x",
+"p": 14.1,
+"c": 43.5,
+"f": 3,
+"fib": 12.3,
+"src": "USDA SR 11955: Tomatoes, sun-dried (258 kcal)",
+"sw": false,
+"al": [
+"tomates secos"
+]
+},
+{
+"n": "Tomate seco en aceite",
+"g": "x",
+"p": 5.1,
+"c": 17.5,
+"f": 14.1,
+"fib": 5.8,
+"src": "USDA SR 11956: Tomatoes, sun-dried, packed in oil, drained (213 kcal)",
+"sw": false,
+"al": [
+"tomates secos en aceite"
+]
+},
+{
+"n": "Moras",
+"g": "fr",
+"p": 1.4,
+"c": 4.3,
+"f": 0.5,
+"fib": 5.3,
+"src": "USDA SR 09042: Blackberries, raw (43 kcal)",
+"sw": false,
+"al": [
+"mora",
+"zarzamoras"
+]
+},
+{
+"n": "Grosellas",
+"g": "fr",
+"p": 1.4,
+"c": 9.5,
+"f": 0.2,
+"fib": 4.3,
+"src": "USDA SR 09084: Currants, red and white, raw (56 kcal)",
+"sw": false,
+"al": [
+"grosella",
+"grosellas rojas"
+]
+},
+{
+"n": "Nísperos",
+"g": "fr",
+"p": 0.4,
+"c": 10.4,
+"f": 0.2,
+"fib": 1.7,
+"src": "USDA SR 09174: Loquats, raw (47 kcal)",
+"sw": false,
+"al": [
+"níspero"
+],
+"ud": [
+30,
+"níspero"
+]
+},
+{
+"n": "Lichis",
+"g": "fr",
+"p": 0.8,
+"c": 15.2,
+"f": 0.4,
+"fib": 1.3,
+"src": "USDA SR 09164: Litchis, raw (66 kcal)",
+"sw": false,
+"al": [
+"lichi",
+"litchi"
+],
+"ud": [
+10,
+"lichi"
+]
+},
+{
+"n": "Guayaba",
+"g": "fr",
+"p": 2.5,
+"c": 8.9,
+"f": 0.9,
+"fib": 5.4,
+"src": "USDA SR 09139: Guavas, common, raw (68 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+55,
+"guayaba"
+]
+},
+{
+"n": "Maracuyá",
+"g": "fr",
+"p": 2.2,
+"c": 13,
+"f": 0.7,
+"fib": 10.4,
+"src": "USDA SR 09231: Passion-fruit, (granadilla), purple, raw (97 kcal)",
+"sw": false,
+"al": [
+"fruta de la pasión"
+],
+"ud": [
+18,
+"maracuyá"
+]
+},
+{
+"n": "Membrillo fresco",
+"g": "fr",
+"p": 0.4,
+"c": 13.4,
+"f": 0.1,
+"fib": 1.9,
+"src": "USDA SR 09296: Quinces, raw (57 kcal)",
+"sw": false,
+"al": [
+"membrillo crudo"
+]
+},
+{
+"n": "Lima",
+"g": "fr",
+"p": 0.7,
+"c": 7.7,
+"f": 0.2,
+"fib": 2.8,
+"src": "USDA SR 09159: Limes, raw (30 kcal)",
+"sw": false,
+"al": [
+"limas"
+]
+},
+{
+"n": "Arándanos rojos secos",
+"g": "fr",
+"p": 0.2,
+"c": 77.5,
+"f": 1.1,
+"fib": 5.3,
+"src": "USDA SR 09079: Cranberries, dried, sweetened (308 kcal)",
+"sw": false,
+"al": [
+"arándanos deshidratados",
+"arándanos secos"
+],
+"alg": "U"
+},
+{
+"n": "Orejones de albaricoque",
+"g": "fr",
+"p": 3.4,
+"c": 55.3,
+"f": 0.5,
+"fib": 7.3,
+"src": "USDA SR 09032: Apricots, dried, sulfured, uncooked (241 kcal)",
+"sw": false,
+"al": [
+"orejones",
+"orejón",
+"albaricoque seco"
+],
+"alg": "U"
+},
+{
+"n": "Higos secos",
+"g": "fr",
+"p": 3.3,
+"c": 54.1,
+"f": 0.9,
+"fib": 9.8,
+"src": "USDA SR 09094: Figs, dried, uncooked (249 kcal)",
+"sw": false,
+"al": [
+"higo seco"
+],
+"ud": [
+8,
+"higo"
+],
+"alg": "U"
+},
+{
+"n": "Manzana deshidratada",
+"g": "fr",
+"p": 0.9,
+"c": 57.2,
+"f": 0.3,
+"fib": 8.7,
+"src": "USDA SR 09011: Apples, dried, sulfured, uncooked (243 kcal)",
+"sw": false,
+"al": [
+"manzana seca"
+],
+"alg": "U"
+},
+{
+"n": "Plátano deshidratado",
+"g": "fr",
+"p": 3.9,
+"c": 78.4,
+"f": 1.8,
+"fib": 9.9,
+"src": "USDA SR 09041: Bananas, dehydrated, or banana powder (346 kcal)",
+"sw": false,
+"al": [
+"plátano en polvo",
+"banana deshidratada"
+]
+},
+{
+"n": "Compota de manzana sin azúcar",
+"g": "fr",
+"p": 0.2,
+"c": 10.2,
+"f": 0.1,
+"fib": 1.1,
+"src": "USDA SR 09019: Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity) (42 kcal)",
+"sw": false,
+"al": [
+"compota",
+"compota de manzana",
+"puré de manzana"
+],
+"ud": [
+100,
+"envase"
+]
+},
+{
+"n": "Zumo de piña",
+"g": "fr",
+"p": 0.4,
+"c": 12.7,
+"f": 0.1,
+"fib": 0.2,
+"src": "USDA SR 09273: Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid (53 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+200,
+"vaso"
+]
+},
+{
+"n": "Zumo de uva",
+"g": "fr",
+"p": 0.4,
+"c": 14.6,
+"f": 0.1,
+"fib": 0.2,
+"src": "USDA SR 09135: Grape juice, canned or bottled, unsweetened, without added ascorbic acid (60 kcal)",
+"sw": false,
+"al": [
+"mosto"
+],
+"ud": [
+200,
+"vaso"
+],
+"alg": "U"
+},
+{
+"n": "Zumo de tomate",
+"g": "x",
+"p": 0.8,
+"c": 3.1,
+"f": 0.3,
+"fib": 0.4,
+"src": "USDA SR 11886: Tomato juice, canned, without salt added (17 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+200,
+"vaso"
+]
+},
+{
+"n": "Zumo de zanahoria",
+"g": "x",
+"p": 0.9,
+"c": 8.5,
+"f": 0.1,
+"fib": 0.8,
+"src": "USDA SR 11655: Carrot juice, canned (40 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+200,
+"vaso"
+]
+},
+{
+"n": "Zumo de limón",
+"g": "x",
+"p": 0.3,
+"c": 6.6,
+"f": 0.2,
+"fib": 0.3,
+"src": "USDA SR 09152: Lemon juice, raw (22 kcal)",
+"sw": false,
+"al": [
+"limón exprimido"
+]
+},
+{
+"n": "Coco fresco",
+"g": "f",
+"p": 3.3,
+"c": 6.2,
+"f": 33.5,
+"fib": 9,
+"src": "USDA SR 12104: Nuts, coconut meat, raw (354 kcal)",
+"sw": false,
+"al": [
+"pulpa de coco"
+]
+},
+{
+"n": "Leche de coco entera (lata)",
+"g": "f",
+"p": 2,
+"c": 2.8,
+"f": 21.3,
+"fib": 0,
+"src": "USDA SR 12118: Nuts, coconut milk, canned (liquid expressed from grated meat and water) (197 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"leche de coco entera",
+"leche de coco de lata"
+]
+},
+{
+"n": "Agua de coco",
+"g": "x",
+"p": 0.2,
+"c": 4.2,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14090: Beverages, Coconut water, ready-to-drink, unsweetened (18 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+250,
+"vaso"
+]
+},
+{
+"n": "Nueces de Brasil",
+"g": "f",
+"p": 14.3,
+"c": 4.2,
+"f": 67.1,
+"fib": 7.5,
+"src": "USDA SR 12078: Nuts, brazilnuts, dried, unblanched (659 kcal)",
+"sw": false,
+"al": [
+"nuez de brasil",
+"coquitos de brasil"
+],
+"alg": "F"
+},
+{
+"n": "Crema de anacardos",
+"g": "f",
+"p": 17.6,
+"c": 25.6,
+"f": 49.4,
+"fib": 2,
+"src": "USDA SR 12088: Nuts, cashew butter, plain, without salt added (587 kcal)",
+"sw": false,
+"al": [
+"crema de anacardo",
+"mantequilla de anacardo"
+],
+"alg": "F"
+},
+{
+"n": "Semillas de cáñamo peladas",
+"g": "f",
+"p": 31.6,
+"c": 4.7,
+"f": 48.8,
+"fib": 4,
+"src": "USDA SR 12012: Seeds, hemp seed, hulled (553 kcal)",
+"sw": false,
+"al": [
+"semillas de cáñamo",
+"cáñamo"
+]
+},
+{
+"n": "Semillas de amapola",
+"g": "f",
+"p": 18,
+"c": 8.6,
+"f": 41.6,
+"fib": 19.5,
+"src": "USDA SR 02033: Spices, poppy seed (525 kcal)",
+"sw": false,
+"al": [
+"amapola"
+]
+},
+{
+"n": "Aceite de aguacate",
+"g": "f",
+"p": 0,
+"c": 0,
+"f": 100,
+"fib": 0,
+"src": "USDA SR 04581: Oil, avocado (884 kcal)",
+"sw": false,
+"al": []
+},
+{
+"n": "Aceite de lino",
+"g": "f",
+"p": 0.1,
+"c": 0,
+"f": 100,
+"fib": 0,
+"src": "USDA SR 42231: Oil, flaxseed, cold pressed (884 kcal)",
+"sw": false,
+"al": [
+"aceite de linaza"
+]
+},
+{
+"n": "Aceite de sésamo",
+"g": "f",
+"p": 0,
+"c": 0,
+"f": 100,
+"fib": 0,
+"src": "USDA SR 04058: Oil, sesame, salad or cooking (884 kcal)",
+"sw": false,
+"al": [],
+"alg": "Z"
+},
+{
+"n": "Ghee",
+"g": "f",
+"p": 0.3,
+"c": 0,
+"f": 99.5,
+"fib": 0,
+"src": "USDA SR 01003: Butter oil, anhydrous (876 kcal)",
+"sw": false,
+"al": [
+"mantequilla clarificada"
+],
+"alg": "L"
+},
+{
+"n": "Manteca de cerdo",
+"g": "f",
+"p": 0,
+"c": 0,
+"f": 100,
+"fib": 0,
+"src": "USDA SR 04002: Lard (902 kcal)",
+"sw": false,
+"al": [
+"manteca"
+]
+},
+{
+"n": "Nata para montar",
+"g": "f",
+"p": 2.8,
+"c": 2.7,
+"f": 36.1,
+"fib": 0,
+"src": "USDA SR 01053: Cream, fluid, heavy whipping (340 kcal)",
+"sw": false,
+"al": [
+"nata montada sin azúcar",
+"nata 35 %"
+],
+"alg": "L"
+},
+{
+"n": "Nata agria",
+"g": "f",
+"p": 2.4,
+"c": 4.6,
+"f": 19.4,
+"fib": 0,
+"src": "USDA SR 01056: Cream, sour, cultured (198 kcal)",
+"sw": false,
+"al": [
+"crema agria",
+"sour cream"
+],
+"alg": "L"
+},
+{
+"n": "Queso de cabra tierno",
+"g": "f",
+"p": 18.5,
+"c": 0,
+"f": 21.1,
+"fib": 0,
+"src": "USDA SR 01159: Cheese, goat, soft type (264 kcal)",
+"sw": false,
+"al": [
+"queso de cabra",
+"rulo de cabra"
+],
+"alg": "L"
+},
+{
+"n": "Queso brie",
+"g": "f",
+"p": 20.8,
+"c": 0.5,
+"f": 27.7,
+"fib": 0,
+"src": "USDA SR 01006: Cheese, brie (334 kcal)",
+"sw": false,
+"al": [
+"brie"
+],
+"alg": "L"
+},
+{
+"n": "Queso roquefort",
+"g": "f",
+"p": 21.5,
+"c": 2,
+"f": 30.6,
+"fib": 0,
+"src": "USDA SR 01039: Cheese, roquefort (369 kcal)",
+"sw": false,
+"al": [
+"roquefort"
+],
+"alg": "L"
+},
+{
+"n": "Queso gruyer",
+"g": "f",
+"p": 29.8,
+"c": 0.4,
+"f": 32.3,
+"fib": 0,
+"src": "USDA SR 01023: Cheese, gruyere (413 kcal)",
+"sw": false,
+"al": [
+"gruyere",
+"queso gruyere"
+],
+"alg": "L"
+},
+{
+"n": "Burrata",
+"g": "f",
+"p": 15,
+"c": 1.1,
+"f": 18,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 5420024361201; 226 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"queso burrata"
+],
+"ud": [
+125,
+"burrata"
+],
+"alg": "L"
+},
+{
+"n": "Queso halloumi",
+"g": "f",
+"p": 21.2,
+"c": 2.3,
+"f": 23.2,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 5010482656447; 303 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"halloumi"
+],
+"alg": "L"
+},
+{
+"n": "Leche condensada",
+"g": "x",
+"p": 7.9,
+"c": 54.4,
+"f": 8.7,
+"fib": 0,
+"src": "USDA SR 01095: Milk, canned, condensed, sweetened (321 kcal)",
+"sw": false,
+"al": [],
+"alg": "L"
+},
+{
+"n": "Leche evaporada",
+"g": "k",
+"p": 6.8,
+"c": 10,
+"f": 7.6,
+"fib": 0,
+"src": "USDA SR 01153: Milk, canned, evaporated, with added vitamin A (134 kcal)",
+"sw": false,
+"al": [],
+"alg": "L"
+},
+{
+"n": "Leche desnatada en polvo",
+"g": "kp",
+"p": 36.2,
+"c": 52,
+"f": 0.8,
+"fib": 0,
+"src": "USDA SR 01091: Milk, dry, nonfat, regular, without added vitamin A and vitamin D (362 kcal)",
+"sw": false,
+"al": [
+"leche en polvo"
+],
+"alg": "L"
+},
+{
+"n": "Paté de cerdo",
+"g": "x",
+"p": 12.7,
+"c": 1.1,
+"f": 26,
+"fib": 0.9,
+"src": "Etiqueta (Open Food Facts, EAN 8411769500038; 289 kcal)",
+"sw": false,
+"al": [
+"paté",
+"pate",
+"foie",
+"paté a las finas hierbas"
+],
+"alg": "LS"
+},
+{
+"n": "Pan sin gluten",
+"g": "c",
+"p": 2.2,
+"c": 57,
+"f": 1.5,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8435048212023; 255 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"pan para celíacos"
+]
+},
+{
+"n": "Picos camperos",
+"g": "c",
+"p": 11.5,
+"c": 79.9,
+"f": 2.3,
+"fib": 3.6,
+"src": "Etiqueta (Open Food Facts, EAN 8480000822758; 394 kcal)",
+"sw": false,
+"al": [
+"picos",
+"picos de pan",
+"colines",
+"rosquilletas"
+],
+"alg": "G"
+},
+{
+"n": "Regañás",
+"g": "c",
+"p": 12,
+"c": 73,
+"f": 6.9,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8411428006383; 403 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"regañá",
+"regañas"
+],
+"alg": "GZ"
+},
+{
+"n": "Palmera de chocolate",
+"g": "x",
+"p": 4.4,
+"c": 62,
+"f": 30,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8413760009558; 543 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"palmera",
+"palmeras"
+],
+"ud": [
+100,
+"palmera"
+],
+"alg": "GLS"
+},
+{
+"n": "Tarta de manzana",
+"g": "x",
+"p": 2.4,
+"c": 37.1,
+"f": 12.5,
+"fib": 0,
+"src": "USDA SR 18302: Pie, apple, prepared from recipe (265 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"pastel de manzana"
+],
+"ud": [
+125,
+"porción"
+],
+"alg": "GHL"
+},
+{
+"n": "Brownie",
+"g": "x",
+"p": 6.2,
+"c": 50.2,
+"f": 29.1,
+"fib": 0,
+"src": "USDA SR 18154: Cookies, brownies, prepared from recipe (466 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"brownies",
+"brownie de chocolate"
+],
+"ud": [
+60,
+"brownie"
+],
+"alg": "FGHL"
+},
+{
+"n": "Gelatina",
+"g": "x",
+"p": 1.2,
+"c": 14.2,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 19173: Gelatin desserts, dry mix, prepared with water (62 kcal)",
+"sw": false,
+"al": [
+"gelatina de sabores"
+],
+"ud": [
+100,
+"envase"
+]
+},
+{
+"n": "Gelatina sin azúcar",
+"g": "x",
+"p": 0.8,
+"c": 4.2,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 19176: Gelatin desserts, dry mix, reduced calorie, with aspartame, prepared with water (20 kcal)",
+"sw": false,
+"al": [
+"gelatina 0",
+"gelatina light",
+"gelatina zero"
+],
+"ud": [
+100,
+"envase"
+]
+},
+{
+"n": "Tortitas americanas",
+"g": "x",
+"p": 6.4,
+"c": 28.3,
+"f": 9.7,
+"fib": 0,
+"src": "USDA SR 18293: Pancakes, plain, prepared from recipe (227 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"pancakes",
+"pancake",
+"tortitas caseras"
+],
+"ud": [
+40,
+"tortita"
+],
+"alg": "GHL"
+},
+{
+"n": "Gofre",
+"g": "x",
+"p": 7.9,
+"c": 32.9,
+"f": 14.1,
+"fib": 0,
+"src": "USDA SR 18367: Waffles, plain, prepared from recipe (291 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"gofres",
+"waffle"
+],
+"ud": [
+75,
+"gofre"
+],
+"alg": "GHL"
+},
+{
+"n": "Miso",
+"g": "x",
+"p": 12.8,
+"c": 20,
+"f": 6,
+"fib": 5.4,
+"src": "USDA SR 16112: Miso (198 kcal)",
+"sw": false,
+"al": [
+"pasta de miso"
+],
+"alg": "GS"
+},
+{
+"n": "Salsa teriyaki",
+"g": "x",
+"p": 5.9,
+"c": 15.5,
+"f": 0,
+"fib": 0.1,
+"src": "USDA SR 06112: Sauce, teriyaki, ready-to-serve (89 kcal)",
+"sw": false,
+"al": [
+"teriyaki"
+],
+"alg": "GS"
+},
+{
+"n": "Salsa de ostras",
+"g": "x",
+"p": 1.4,
+"c": 10.6,
+"f": 0.2,
+"fib": 0.3,
+"src": "USDA SR 06176: Sauce, oyster, ready-to-serve (51 kcal)",
+"sw": false,
+"al": [],
+"alg": "GMS"
+},
+{
+"n": "Salsa de pescado",
+"g": "x",
+"p": 5.1,
+"c": 3.6,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 06179: Sauce, fish, ready-to-serve (35 kcal)",
+"sw": false,
+"al": [
+"nam pla"
+],
+"alg": "P"
+},
+{
+"n": "Salsa sriracha",
+"g": "x",
+"p": 1.9,
+"c": 17,
+"f": 0.9,
+"fib": 2.2,
+"src": "USDA SR 06631: Sauce, hot chile, sriracha (93 kcal)",
+"sw": false,
+"al": [
+"sriracha",
+"salsa picante"
+]
+},
+{
+"n": "Salsa césar",
+"g": "x",
+"p": 2.1,
+"c": 7.7,
+"f": 30,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8414807544032; 312 kcal)",
+"sw": false,
+"al": [
+"salsa cesar"
+],
+"alg": "HLOP"
+},
+{
+"n": "Salsa brava",
+"g": "x",
+"p": 1.4,
+"c": 15.4,
+"f": 2.5,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8480000173041; 94 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"salsa bravas"
+]
+},
+{
+"n": "Vinagre balsámico",
+"g": "x",
+"p": 0.5,
+"c": 17,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 02069: Vinegar, balsamic (88 kcal; fibra no indicada)",
+"sw": false,
+"al": [
+"crema balsámica",
+"vinagre de módena"
+],
+"alg": "U"
+},
+{
+"n": "Vinagre de vino",
+"g": "x",
+"p": 0,
+"c": 0.3,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 02068: Vinegar, red wine (19 kcal)",
+"sw": false,
+"al": [
+"vinagre"
+],
+"alg": "U"
+},
+{
+"n": "Sirope de arce",
+"g": "x",
+"p": 0,
+"c": 67,
+"f": 0.1,
+"fib": 0,
+"src": "USDA SR 19353: Syrups, maple (260 kcal)",
+"sw": false,
+"al": [
+"jarabe de arce"
+]
+},
+{
+"n": "Té o infusión sin azúcar",
+"g": "x",
+"p": 0,
+"c": 0.3,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14355: Beverages, tea, black, brewed, prepared with tap water (1 kcal)",
+"sw": false,
+"al": [
+"infusión",
+"manzanilla",
+"té verde",
+"té negro",
+"poleo"
+],
+"ud": [
+200,
+"taza"
+]
+},
+{
+"n": "Tónica",
+"g": "x",
+"p": 0,
+"c": 8.8,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14155: Beverages, carbonated, tonic water (34 kcal)",
+"sw": false,
+"al": [
+"agua tónica"
+],
+"ud": [
+200,
+"botella"
+]
+},
+{
+"n": "Bebida energética",
+"g": "x",
+"p": 0.5,
+"c": 10.2,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14154: Beverages, Energy drink, RED BULL (43 kcal)",
+"sw": false,
+"al": [
+"red bull",
+"monster",
+"energética"
+],
+"ud": [
+250,
+"lata"
+]
+},
+{
+"n": "Bebida energética sin azúcar",
+"g": "x",
+"p": 0.2,
+"c": 0.7,
+"f": 0.1,
+"fib": 0,
+"src": "USDA SR 14156: Beverages, Energy drink, RED BULL, sugar free, with added caffeine, niacin, pantothenic acid, vitamins B6 and B12 (5 kcal)",
+"sw": false,
+"al": [
+"red bull sin azúcar",
+"monster zero",
+"energética zero"
+],
+"ud": [
+250,
+"lata"
+]
+},
+{
+"n": "Kombucha",
+"g": "x",
+"p": 0,
+"c": 3.5,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8410470182366; 14 kcal; fibra no indicada)",
+"sw": false,
+"al": [],
+"ud": [
+250,
+"vaso"
+]
+},
+{
+"n": "Ginebra, ron o vodka",
+"g": "x",
+"p": 0,
+"c": 57.8,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14037: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof (231 kcal; las kcal del alcohol van sumadas en los hidratos para que el total cuadre)",
+"sw": false,
+"al": [
+"ginebra",
+"ron",
+"vodka",
+"tequila",
+"chupito"
+],
+"ud": [
+50,
+"copa"
+]
+},
+{
+"n": "Whisky",
+"g": "x",
+"p": 0,
+"c": 62.5,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14052: Alcoholic beverage, distilled, whiskey, 86 proof (250 kcal; las kcal del alcohol van sumadas en los hidratos para que el total cuadre)",
+"sw": false,
+"al": [
+"whiskey",
+"bourbon"
+],
+"ud": [
+50,
+"copa"
+],
+"alg": "G"
+},
+{
+"n": "Vino dulce",
+"g": "x",
+"p": 0.2,
+"c": 39.8,
+"f": 0,
+"fib": 0,
+"src": "USDA SR 14057: Alcoholic beverage, wine, dessert, sweet (160 kcal; las kcal del alcohol van sumadas en los hidratos para que el total cuadre)",
+"sw": false,
+"al": [
+"moscatel",
+"vino de oporto",
+"pedro ximénez"
+],
+"ud": [
+75,
+"copa"
+],
+"alg": "U"
+},
+{
+"n": "Sidra",
+"g": "x",
+"p": 0,
+"c": 10.5,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8480000288981; 42 kcal; fibra no indicada; las kcal del alcohol van sumadas en los hidratos para que el total cuadre)",
+"sw": false,
+"al": [
+"sidra natural"
+],
+"ud": [
+200,
+"vaso"
+],
+"alg": "U"
+},
+{
+"n": "Tinto de verano",
+"g": "x",
+"p": 0,
+"c": 10.5,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8422823330515; 42 kcal; fibra no indicada; las kcal del alcohol van sumadas en los hidratos para que el total cuadre)",
+"sw": false,
+"al": [],
+"ud": [
+330,
+"lata"
+],
+"alg": "U"
+},
+{
+"n": "Sangría",
+"g": "x",
+"p": 0,
+"c": 18,
+"f": 0,
+"fib": 0,
+"src": "Etiqueta (Open Food Facts, EAN 8480000669223; 72 kcal; fibra no indicada; las kcal del alcohol van sumadas en los hidratos para que el total cuadre)",
+"sw": false,
+"al": [],
+"ud": [
+200,
+"vaso"
+],
+"alg": "U"
+},
+{
+"n": "Patatas fritas de hamburguesería",
+"g": "x",
+"p": 3.4,
+"c": 37.6,
+"f": 14.7,
+"fib": 3.8,
+"src": "USDA SR 21138: Fast foods, potato, french fried in vegetable oil (312 kcal)",
+"sw": false,
+"al": [
+"patatas fritas de comida rápida",
+"patatas del mcdonalds",
+"patatas deluxe"
+],
+"ud": [
+110,
+"ración"
+]
+},
+{
+"n": "Aros de cebolla",
+"g": "x",
+"p": 3.9,
+"c": 40.9,
+"f": 25.2,
+"fib": 2.7,
+"src": "USDA SR 21130: Fast foods, onion rings, breaded and fried (411 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+90,
+"ración"
+],
+"alg": "G"
+},
+{
+"n": "Nuggets de pollo",
+"g": "x",
+"p": 15.9,
+"c": 14,
+"f": 20.4,
+"fib": 0.9,
+"src": "USDA SR 21229: Fast foods, chicken, breaded and fried, boneless pieces, plain (307 kcal)",
+"sw": false,
+"al": [
+"nuggets",
+"fingers de pollo"
+],
+"ud": [
+17,
+"nugget"
+],
+"alg": "G"
+},
+{
+"n": "Quesadilla de pollo",
+"g": "x",
+"p": 15.1,
+"c": 22.3,
+"f": 15.2,
+"fib": 1.7,
+"src": "USDA SR 21488: Fast foods, quesadilla, with chicken (294 kcal)",
+"sw": false,
+"al": [
+"quesadilla"
+],
+"ud": [
+180,
+"quesadilla"
+],
+"alg": "GL"
+},
+{
+"n": "Nachos con queso",
+"g": "x",
+"p": 4.3,
+"c": 31.7,
+"f": 21.5,
+"fib": 3.2,
+"src": "USDA SR 21078: Fast foods, nachos, with cheese (343 kcal)",
+"sw": false,
+"al": [],
+"ud": [
+110,
+"ración"
+],
+"alg": "L"
+},
+{
+"n": "Falafel",
+"g": "x",
+"p": 13.3,
+"c": 31.8,
+"f": 17.8,
+"fib": 0,
+"src": "USDA SR 16138: Falafel, home-prepared (333 kcal; fibra no indicada)",
+"sw": false,
+"al": [],
+"ud": [
+17,
+"falafel"
+]
+},
+{
+"n": "Pollo agridulce",
+"g": "x",
+"p": 10.1,
+"c": 22.9,
+"f": 12.7,
+"fib": 1,
+"src": "USDA SR 36621: Restaurant, Chinese, sweet and sour chicken (250 kcal)",
+"sw": false,
+"al": [
+"cerdo agridulce"
+],
+"ud": [
+300,
+"plato"
+],
+"alg": "GHS"
+},
+{
+"n": "Pollo kung pao",
+"g": "x",
+"p": 9.8,
+"c": 5.4,
+"f": 7,
+"fib": 1.5,
+"src": "USDA SR 36619: Restaurant, Chinese, kung pao chicken (129 kcal)",
+"sw": false,
+"al": [
+"pollo con cacahuetes chino"
+],
+"ud": [
+300,
+"plato"
+],
+"alg": "CGS"
+},
+{
+"n": "Rollito de primavera",
+"g": "x",
+"p": 8.3,
+"c": 24.7,
+"f": 11.9,
+"fib": 2.6,
+"src": "USDA SR 36601: Restaurant, Chinese, egg rolls, assorted (250 kcal)",
+"sw": false,
+"al": [
+"rollito",
+"rollitos de primavera",
+"rollo de primavera"
+],
+"ud": [
+90,
+"rollito"
+],
+"alg": "GHS"
+},
+{
+"n": "Hamburguesa completa con queso",
+"g": "x",
+"p": 12.4,
+"c": 13.5,
+"f": 16.7,
+"fib": 1.2,
+"src": "Receta calculada: pan de hamburguesa 60 g, carne picada (mixta) 120 g, queso cheddar 20 g, tomate 30 g, lechuga 15 g, cebolla 15 g, kétchup 10 g, mayonesa 10 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [
+"hamburguesa",
+"cheeseburger",
+"hamburguesa completa",
+"burger"
+],
+"ud": [
+250,
+"hamburguesa"
+],
+"alg": "GHLZ",
+"tr": "O"
+},
+{
+"n": "Perrito caliente",
+"g": "x",
+"p": 10.3,
+"c": 24.9,
+"f": 12.4,
+"fib": 1.1,
+"src": "Receta calculada: pan hot dog hacendado 50 g, salchichas tipo frankfurt 50 g, kétchup 10 g, mostaza 5 g",
+"sw": false,
+"al": [
+"hot dog",
+"frankfurt"
+],
+"ud": [
+120,
+"perrito"
+],
+"alg": "GO",
+"tr": "LS"
+},
+{
+"n": "Kebab de pollo (dürüm)",
+"g": "x",
+"p": 13,
+"c": 13.1,
+"f": 9.5,
+"fib": 1.4,
+"src": "Receta calculada: maxi tortillas de trigo hacendado 80 g, pollo asado con piel 130 g, lechuga 30 g, tomate 40 g, cebolla 20 g, yogur griego entero 30 g, mayonesa 10 g",
+"sw": false,
+"al": [
+"kebab",
+"durum",
+"döner"
+],
+"ud": [
+340,
+"kebab"
+],
+"alg": "GHL",
+"tr": "OSZ"
+},
+{
+"n": "Burrito de ternera",
+"g": "x",
+"p": 10.7,
+"c": 20.8,
+"f": 9.2,
+"fib": 2.7,
+"src": "Receta calculada: maxi tortillas de trigo hacendado 70 g, carne picada (mixta) 80 g, arroz cocido 60 g, alubias negras cocidas 50 g, queso rallado 20 g, tomate 30 g (pierde 20 g al cocinarse)",
+"sw": false,
+"al": [
+"burrito de carne"
+],
+"ud": [
+290,
+"burrito"
+],
+"alg": "GL",
+"tr": "OS"
+},
+{
+"n": "Fajitas de pollo",
+"g": "x",
+"p": 15,
+"c": 15.8,
+"f": 6.7,
+"fib": 1.8,
+"src": "Receta calculada: maxi tortillas de trigo hacendado 80 g, pechuga de pollo a la plancha (cocinada) 120 g, pimiento rojo 60 g, cebolla 40 g, aceite de oliva 8 g (pierde 20 g al cocinarse)",
+"sw": false,
+"al": [
+"fajita"
+],
+"ud": [
+290,
+"ración"
+],
+"alg": "G",
+"tr": "OS"
+},
+{
+"n": "Bocadillo de jamón serrano",
+"g": "x",
+"p": 14,
+"c": 27.1,
+"f": 8.8,
+"fib": 1.4,
+"src": "Receta calculada: pan blanco (barra) 100 g, jamón serrano 50 g, tomate 30 g, aceite de oliva 8 g",
+"sw": false,
+"al": [
+"bocadillo",
+"bocata de jamón",
+"bocadillo de jamón"
+],
+"ud": [
+190,
+"bocadillo"
+],
+"alg": "G"
+},
+{
+"n": "Bocadillo de lomo con queso",
+"g": "x",
+"p": 18.9,
+"c": 23.5,
+"f": 13.7,
+"fib": 1,
+"src": "Receta calculada: pan blanco (barra) 100 g, lomo de cerdo 110 g, queso semicurado 25 g, aceite de oliva 8 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [
+"bocadillo de lomo",
+"bocata de lomo"
+],
+"ud": [
+210,
+"bocadillo"
+],
+"alg": "GL"
+},
+{
+"n": "Bocadillo de tortilla de patata",
+"g": "x",
+"p": 7.9,
+"c": 31.2,
+"f": 7.3,
+"fib": 1,
+"src": "Receta calculada: pan blanco (barra) 100 g, tortilla de patata y cebolla hacendado 130 g",
+"sw": false,
+"al": [
+"bocadillo de tortilla",
+"bocata de tortilla",
+"pincho de tortilla con pan"
+],
+"ud": [
+230,
+"bocadillo"
+],
+"alg": "GH"
+},
+{
+"n": "Bocadillo de atún",
+"g": "x",
+"p": 13.8,
+"c": 24.5,
+"f": 6.4,
+"fib": 1.3,
+"src": "Receta calculada: pan blanco (barra) 100 g, atún en aceite de oliva 60 g, tomate 40 g, mayonesa 8 g",
+"sw": false,
+"al": [
+"bocata de atún"
+],
+"ud": [
+210,
+"bocadillo"
+],
+"alg": "GHP",
+"tr": "O"
+},
+{
+"n": "Bocadillo de calamares",
+"g": "x",
+"p": 8.8,
+"c": 34,
+"f": 9.4,
+"fib": 1,
+"src": "Receta calculada: pan blanco (barra) 100 g, anillas de pota a la romana hacendado ultracongeladas 110 g, aceite de oliva 10 g (pierde 10 g al cocinarse)",
+"sw": false,
+"al": [
+"bocata de calamares"
+],
+"ud": [
+210,
+"bocadillo"
+],
+"alg": "GHM",
+"tr": "KLP"
+},
+{
+"n": "Bocadillo de chorizo",
+"g": "x",
+"p": 15.2,
+"c": 33.8,
+"f": 13.6,
+"fib": 1.5,
+"src": "Receta calculada: pan blanco (barra) 100 g, chorizo 50 g",
+"sw": false,
+"al": [
+"bocata de chorizo"
+],
+"ud": [
+150,
+"bocadillo"
+],
+"alg": "G",
+"tr": "LS"
+},
+{
+"n": "Sándwich mixto",
+"g": "x",
+"p": 13.9,
+"c": 26.1,
+"f": 10.8,
+"fib": 1.6,
+"src": "Receta calculada: pan de molde blanco rebanada gruesa hacendado 70 g, jamón cocido extra 30 g, queso gouda 25 g, mantequilla 5 g",
+"sw": false,
+"al": [
+"sandwich mixto",
+"sándwich",
+"bikini",
+"sándwich de jamón y queso"
+],
+"ud": [
+130,
+"sándwich"
+],
+"alg": "GL",
+"tr": "S"
+},
+{
+"n": "Sándwich vegetal",
+"g": "x",
+"p": 9.5,
+"c": 16.8,
+"f": 6.7,
+"fib": 1.4,
+"src": "Receta calculada: pan de molde blanco rebanada gruesa hacendado 70 g, atún al natural (escurrido) 40 g, huevo duro 30 g, lechuga 20 g, tomate 40 g, mayonesa 12 g",
+"sw": false,
+"al": [
+"sandwich vegetal"
+],
+"ud": [
+210,
+"sándwich"
+],
+"alg": "GHP",
+"tr": "OS"
+},
+{
+"n": "Tostada con tomate y aceite",
+"g": "x",
+"p": 6.3,
+"c": 28.6,
+"f": 8.8,
+"fib": 1.7,
+"src": "Receta calculada: pan blanco (barra) 60 g, tomate 40 g, aceite de oliva 8 g",
+"sw": false,
+"al": [
+"pan con tomate",
+"pan tumaca",
+"tostada de tomate"
+],
+"ud": [
+110,
+"tostada"
+],
+"alg": "G"
+},
+{
+"n": "Tostada de aguacate y huevo",
+"g": "x",
+"p": 8.7,
+"c": 18.9,
+"f": 8.5,
+"fib": 2.8,
+"src": "Receta calculada: pan blanco (barra) 60 g, aguacate 50 g, huevos 55 g",
+"sw": false,
+"al": [
+"tostada de aguacate",
+"tostada con aguacate"
+],
+"ud": [
+160,
+"tostada"
+],
+"alg": "GH"
+},
+{
+"n": "Lentejas estofadas con chorizo",
+"g": "x",
+"p": 6.3,
+"c": 9.6,
+"f": 4.5,
+"fib": 4.3,
+"src": "Receta calculada: lentejas cocidas 180 g, chorizo 25 g, patata cocida 50 g, zanahoria 30 g, cebolla 25 g, aceite de oliva 7 g, agua 60 g",
+"sw": false,
+"al": [
+"lentejas con chorizo",
+"lentejas estofadas",
+"lentejas guisadas",
+"estofado de lentejas"
+],
+"ud": [
+380,
+"plato"
+],
+"tr": "LS"
+},
+{
+"n": "Lentejas con verduras",
+"g": "x",
+"p": 4.8,
+"c": 7.7,
+"f": 2.1,
+"fib": 4.5,
+"src": "Receta calculada: lentejas cocidas 190 g, zanahoria 40 g, calabacín 40 g, cebolla 30 g, tomate 30 g, aceite de oliva 7 g, agua 50 g",
+"sw": false,
+"al": [
+"lentejas estofadas con verduras"
+],
+"ud": [
+390,
+"plato"
+]
+},
+{
+"n": "Garbanzos con espinacas",
+"g": "x",
+"p": 6.1,
+"c": 12.6,
+"f": 5,
+"fib": 5.2,
+"src": "Receta calculada: garbanzos cocidos 180 g, espinacas cocidas 100 g, tomate frito 25 g, ajo 3 g, aceite de oliva 10 g",
+"sw": false,
+"al": [
+"potaje de garbanzos",
+"potaje"
+],
+"ud": [
+320,
+"plato"
+]
+},
+{
+"n": "Alubias con verduras",
+"g": "x",
+"p": 4.3,
+"c": 10.8,
+"f": 2.6,
+"fib": 3.3,
+"src": "Receta calculada: alubias cocidas 190 g, zanahoria 35 g, pimiento rojo 30 g, cebolla 30 g, aceite de oliva 8 g, agua 50 g",
+"sw": false,
+"al": [
+"alubias guisadas",
+"judías blancas guisadas"
+],
+"ud": [
+340,
+"plato"
+]
+},
+{
+"n": "Cocido completo",
+"g": "x",
+"p": 8.5,
+"c": 11,
+"f": 4.4,
+"fib": 2.7,
+"src": "Receta calculada: garbanzos cocidos 130 g, patata cocida 80 g, repollo 60 g, zanahoria 30 g, ternera magra 40 g, pollo asado con piel 50 g, chorizo 20 g, morcilla 15 g, pasta cocida 30 g, agua 80 g (pierde 15 g al cocinarse)",
+"sw": false,
+"al": [
+"cocido madrileño",
+"cocido",
+"puchero"
+],
+"ud": [
+520,
+"plato"
+],
+"alg": "G",
+"tr": "LS"
+},
+{
+"n": "Marmitako",
+"g": "x",
+"p": 7.4,
+"c": 9,
+"f": 2,
+"fib": 1,
+"src": "Receta calculada: atún fresco 120 g, patata cocida 180 g, pimiento rojo 40 g, cebolla 40 g, tomate 30 g, aceite de oliva 8 g, agua 60 g (pierde 20 g al cocinarse)",
+"sw": false,
+"al": [
+"marmitako de bonito",
+"patatas con bonito"
+],
+"ud": [
+460,
+"plato"
+],
+"alg": "P"
+},
+{
+"n": "Patatas a la riojana",
+"g": "x",
+"p": 3.5,
+"c": 12.7,
+"f": 4.8,
+"fib": 1.1,
+"src": "Receta calculada: patata cocida 230 g, chorizo 35 g, pimiento rojo 25 g, cebolla 25 g, aceite de oliva 6 g, agua 70 g",
+"sw": false,
+"al": [
+"patatas con chorizo"
+],
+"ud": [
+390,
+"plato"
+],
+"tr": "LS"
+},
+{
+"n": "Estofado de ternera con patatas",
+"g": "x",
+"p": 9,
+"c": 8.2,
+"f": 4.7,
+"fib": 1.2,
+"src": "Receta calculada: ternera magra 140 g, patata cocida 120 g, zanahoria 40 g, cebolla 40 g, guisantes cocidos 20 g, aceite de oliva 10 g, agua 60 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [
+"ternera guisada",
+"estofado de ternera",
+"guiso de ternera",
+"ragú de ternera"
+],
+"ud": [
+390,
+"plato"
+],
+"tr": "GU"
+},
+{
+"n": "Crema de calabacín",
+"g": "x",
+"p": 1.8,
+"c": 5.6,
+"f": 2.8,
+"fib": 1,
+"src": "Receta calculada: calabacín 200 g, patata cocida 50 g, cebolla 30 g, queso en porciones 16 g, aceite de oliva 5 g, agua 50 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [
+"puré de calabacín"
+],
+"ud": [
+310,
+"plato"
+],
+"alg": "L"
+},
+{
+"n": "Crema de verduras",
+"g": "x",
+"p": 1.1,
+"c": 6.8,
+"f": 2.2,
+"fib": 1.4,
+"src": "Receta calculada: zanahoria 70 g, calabacín 70 g, puerro 40 g, patata cocida 60 g, aceite de oliva 6 g, agua 80 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [
+"puré de verduras",
+"crema de verdura"
+],
+"ud": [
+300,
+"plato"
+]
+},
+{
+"n": "Sopa de fideos",
+"g": "x",
+"p": 1.5,
+"c": 7.7,
+"f": 0.9,
+"fib": 0.6,
+"src": "Receta calculada: pasta cocida 80 g, zanahoria 15 g, aceite de oliva 2 g, agua 220 g",
+"sw": false,
+"al": [
+"sopa",
+"sopa de pollo con fideos",
+"caldo con fideos"
+],
+"ud": [
+320,
+"plato"
+],
+"alg": "G",
+"tr": "AH"
+},
+{
+"n": "Sopa de ajo",
+"g": "x",
+"p": 4.5,
+"c": 5.8,
+"f": 5.1,
+"fib": 0.3,
+"src": "Receta calculada: pan blanco (barra) 35 g, huevos 55 g, jamón serrano 15 g, ajo 8 g, aceite de oliva 10 g, agua 230 g",
+"sw": false,
+"al": [
+"sopa castellana",
+"sopas de ajo"
+],
+"ud": [
+350,
+"plato"
+],
+"alg": "GH"
+},
+{
+"n": "Sopa de miso",
+"g": "x",
+"p": 2.1,
+"c": 1.4,
+"f": 0.9,
+"fib": 0.5,
+"src": "Receta calculada: miso 15 g, tofu firme 30 g, alga wakame 5 g, cebolleta 5 g, agua 200 g",
+"sw": false,
+"al": [
+"miso soup"
+],
+"ud": [
+260,
+"bol"
+],
+"alg": "GPS"
+},
+{
+"n": "Arroz con pollo",
+"g": "x",
+"p": 8.1,
+"c": 16.7,
+"f": 3.9,
+"fib": 0.5,
+"src": "Receta calculada: arroz cocido 200 g, muslo de pollo sin piel 110 g, pimiento rojo 30 g, tomate 30 g, cebolla 20 g, aceite de oliva 10 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [
+"arroz con pollo guisado"
+],
+"ud": [
+360,
+"plato"
+]
+},
+{
+"n": "Arroz a la cubana",
+"g": "x",
+"p": 4.1,
+"c": 19.8,
+"f": 4.7,
+"fib": 0.4,
+"src": "Receta calculada: arroz cocido 220 g, huevo frito 60 g, tomate frito 60 g, aceite de oliva 5 g",
+"sw": false,
+"al": [],
+"ud": [
+340,
+"plato"
+],
+"alg": "H"
+},
+{
+"n": "Arroz tres delicias",
+"g": "x",
+"p": 5.8,
+"c": 19,
+"f": 4.1,
+"fib": 0.7,
+"src": "Receta calculada: arroz cocido 200 g, tortilla francesa 25 g, jamón cocido extra 25 g, guisantes cocidos 25 g, zanahoria 15 g, gambas / langostinos 20 g, aceite de oliva 8 g",
+"sw": false,
+"al": [
+"arroz frito",
+"arroz chino"
+],
+"ud": [
+320,
+"plato"
+],
+"alg": "HK",
+"tr": "GLSU"
+},
+{
+"n": "Risotto de setas",
+"g": "x",
+"p": 4,
+"c": 21.9,
+"f": 5.4,
+"fib": 0.8,
+"src": "Receta calculada: arroz cocido 230 g, setas 70 g, queso parmesano 15 g, mantequilla 8 g, cebolla 20 g, aceite de oliva 5 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [
+"risotto"
+],
+"ud": [
+320,
+"plato"
+],
+"alg": "L",
+"tr": "AU"
+},
+{
+"n": "Pasta boloñesa",
+"g": "x",
+"p": 7.4,
+"c": 19.5,
+"f": 5.6,
+"fib": 1.5,
+"src": "Receta calculada: pasta cocida 220 g, carne picada (mixta) 80 g, tomate frito 70 g, cebolla 20 g, zanahoria 15 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [
+"espaguetis boloñesa",
+"macarrones con carne",
+"espaguetis a la boloñesa",
+"macarrones boloñesa"
+],
+"ud": [
+380,
+"plato"
+],
+"alg": "G",
+"tr": "AU"
+},
+{
+"n": "Pasta carbonara",
+"g": "x",
+"p": 7.7,
+"c": 21.2,
+"f": 8.9,
+"fib": 1.3,
+"src": "Receta calculada: pasta cocida 230 g, bacon 30 g, nata para cocinar 50 g, huevos 25 g, queso parmesano 10 g (pierde 20 g al cocinarse)",
+"sw": false,
+"al": [
+"espaguetis carbonara",
+"carbonara"
+],
+"ud": [
+320,
+"plato"
+],
+"alg": "GHL",
+"tr": "S"
+},
+{
+"n": "Pasta con tomate y atún",
+"g": "x",
+"p": 7.9,
+"c": 20.4,
+"f": 1.4,
+"fib": 1.4,
+"src": "Receta calculada: pasta cocida 230 g, tomate frito 70 g, atún al natural (escurrido) 60 g",
+"sw": false,
+"al": [
+"macarrones con atún",
+"espaguetis con atún",
+"pasta con atún"
+],
+"ud": [
+360,
+"plato"
+],
+"alg": "GP"
+},
+{
+"n": "Macarrones con chorizo y tomate",
+"g": "x",
+"p": 7.4,
+"c": 21.5,
+"f": 5.6,
+"fib": 1.4,
+"src": "Receta calculada: pasta cocida 230 g, tomate frito 70 g, chorizo 30 g, queso rallado 15 g",
+"sw": false,
+"al": [
+"macarrones con chorizo"
+],
+"ud": [
+340,
+"plato"
+],
+"alg": "GL",
+"tr": "S"
+},
+{
+"n": "Fideos fritos con verduras y pollo",
+"g": "x",
+"p": 9.2,
+"c": 17.6,
+"f": 4.6,
+"fib": 1.6,
+"src": "Receta calculada: pasta cocida 180 g, pechuga de pollo a la plancha (cocinada) 60 g, zanahoria 25 g, repollo 40 g, cebolla 20 g, salsa de soja 12 g, aceite de oliva 10 g (pierde 20 g al cocinarse)",
+"sw": false,
+"al": [
+"yakisoba",
+"chow mein",
+"tallarines con pollo",
+"noodles con pollo"
+],
+"ud": [
+330,
+"plato"
+],
+"alg": "GS",
+"tr": "HMZ"
+},
+{
+"n": "Pad thai",
+"g": "x",
+"p": 7,
+"c": 16.1,
+"f": 6.3,
+"fib": 1,
+"src": "Receta calculada: fideos de arroz cocidos 200 g, gambas / langostinos 60 g, huevos 40 g, brotes de soja 40 g, cacahuetes tostados con sal 12 g, azúcar 8 g, salsa de pescado 8 g, aceite de oliva 12 g (pierde 20 g al cocinarse)",
+"sw": false,
+"al": [
+"pad thai de gambas"
+],
+"ud": [
+360,
+"plato"
+],
+"alg": "CHKPS",
+"tr": "GMU"
+},
+{
+"n": "Ramen",
+"g": "x",
+"p": 5.2,
+"c": 10,
+"f": 3.4,
+"fib": 0.8,
+"src": "Receta calculada: pasta cocida 180 g, lomo de cerdo 60 g, huevo duro 30 g, miso 15 g, brotes de soja 30 g, cebolleta 10 g, aceite de oliva 8 g, agua 250 g (pierde 10 g al cocinarse)",
+"sw": false,
+"al": [
+"sopa ramen"
+],
+"ud": [
+570,
+"bol"
+],
+"alg": "GHPS",
+"tr": "AZ"
+},
+{
+"n": "Ensalada césar con pollo",
+"g": "x",
+"p": 12.2,
+"c": 5.7,
+"f": 7.1,
+"fib": 1.3,
+"src": "Receta calculada: lechuga 120 g, pechuga de pollo a la plancha (cocinada) 80 g, pan tostado integral 15 g, queso parmesano 12 g, salsa césar 30 g",
+"sw": false,
+"al": [
+"ensalada césar",
+"ensalada cesar"
+],
+"ud": [
+260,
+"plato"
+],
+"alg": "GHLOP",
+"tr": "C"
+},
+{
+"n": "Ensalada caprese",
+"g": "x",
+"p": 9.9,
+"c": 2.6,
+"f": 10.1,
+"fib": 0.7,
+"src": "Receta calculada: tomate 150 g, mozzarella 100 g, aceite de oliva 10 g",
+"sw": false,
+"al": [
+"tomate con mozzarella",
+"caprese"
+],
+"ud": [
+260,
+"plato"
+],
+"alg": "L"
+},
+{
+"n": "Ensalada griega",
+"g": "x",
+"p": 3.7,
+"c": 2.5,
+"f": 9.5,
+"fib": 1,
+"src": "Receta calculada: tomate 100 g, pepino 70 g, queso feta mezcla hacendado en dados 50 g, aceitunas 20 g, cebolla 15 g, aceite de oliva 10 g",
+"sw": false,
+"al": [],
+"ud": [
+260,
+"plato"
+],
+"alg": "L"
+},
+{
+"n": "Ensalada mixta con atún y huevo",
+"g": "x",
+"p": 6.7,
+"c": 1.6,
+"f": 6.2,
+"fib": 1.2,
+"src": "Receta calculada: lechuga 80 g, tomate 80 g, atún al natural (escurrido) 50 g, huevo duro 50 g, cebolla 15 g, aceitunas 15 g, aceite de oliva 10 g",
+"sw": false,
+"al": [
+"ensalada completa",
+"ensalada mixta con atún"
+],
+"ud": [
+300,
+"plato"
+],
+"alg": "HP"
+},
+{
+"n": "Ensalada de garbanzos",
+"g": "x",
+"p": 7.3,
+"c": 10.6,
+"f": 4.4,
+"fib": 4.1,
+"src": "Receta calculada: garbanzos cocidos 160 g, tomate 60 g, pepino 40 g, pimiento rojo 25 g, atún al natural (escurrido) 40 g, aceite de oliva 10 g",
+"sw": false,
+"al": [
+"ensalada de legumbres"
+],
+"ud": [
+340,
+"plato"
+],
+"alg": "P"
+},
+{
+"n": "Ensalada campera",
+"g": "x",
+"p": 4.9,
+"c": 11.3,
+"f": 4.3,
+"fib": 1.1,
+"src": "Receta calculada: patata cocida 200 g, tomate 60 g, huevo duro 40 g, atún al natural (escurrido) 40 g, pimiento rojo 25 g, cebolla 15 g, aceite de oliva 12 g",
+"sw": false,
+"al": [
+"ensalada de patata"
+],
+"ud": [
+390,
+"plato"
+],
+"alg": "HP"
+},
+{
+"n": "Pollo al ajillo",
+"g": "x",
+"p": 25,
+"c": 1.4,
+"f": 12.3,
+"fib": 0.1,
+"src": "Receta calculada: muslo de pollo sin piel 200 g, ajo 8 g, aceite de oliva 15 g (pierde 50 g al cocinarse)",
+"sw": false,
+"al": [],
+"ud": [
+170,
+"ración"
+],
+"alg": "U"
+},
+{
+"n": "Pollo al curry con leche de coco",
+"g": "x",
+"p": 16.4,
+"c": 2.2,
+"f": 10,
+"fib": 0.3,
+"src": "Receta calculada: pechuga de pollo 150 g, leche de coco entera (lata) 60 g, cebolla 40 g, aceite de oliva 6 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [
+"pollo al curry"
+],
+"ud": [
+220,
+"ración"
+],
+"tr": "AO"
+},
+{
+"n": "Escalope empanado",
+"g": "x",
+"p": 22.1,
+"c": 9.9,
+"f": 17.4,
+"fib": 0.6,
+"src": "Receta calculada: ternera magra 120 g, huevos 15 g, pan rallado 20 g, aceite de oliva 15 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [
+"escalope",
+"filete empanado",
+"milanesa",
+"pechuga empanada",
+"pollo empanado"
+],
+"ud": [
+140,
+"filete"
+],
+"alg": "GH"
+},
+{
+"n": "Cachopo",
+"g": "x",
+"p": 23,
+"c": 7.9,
+"f": 20.6,
+"fib": 0.5,
+"src": "Receta calculada: ternera magra 200 g, jamón serrano 30 g, queso semicurado 50 g, huevos 25 g, pan rallado 35 g, aceite de oliva 30 g (pierde 50 g al cocinarse)",
+"sw": false,
+"al": [],
+"ud": [
+320,
+"cachopo"
+],
+"alg": "GHL"
+},
+{
+"n": "Callos a la madrileña",
+"g": "x",
+"p": 11.5,
+"c": 1.5,
+"f": 8.3,
+"fib": 0.1,
+"src": "Receta calculada: callos de ternera (crudos) 200 g, chorizo 20 g, morcilla 15 g, jamón serrano 10 g, tomate frito 20 g, aceite de oliva 5 g, agua 80 g (pierde 60 g al cocinarse)",
+"sw": false,
+"al": [
+"callos"
+],
+"ud": [
+290,
+"plato"
+],
+"tr": "GLS"
+},
+{
+"n": "Bacalao con tomate",
+"g": "x",
+"p": 13.1,
+"c": 4,
+"f": 4.1,
+"fib": 0.6,
+"src": "Receta calculada: bacalao fresco 170 g, tomate frito 90 g, cebolla 20 g, aceite de oliva 6 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [],
+"ud": [
+250,
+"ración"
+],
+"alg": "P",
+"tr": "G"
+},
+{
+"n": "Merluza en salsa verde",
+"g": "x",
+"p": 14.5,
+"c": 2.1,
+"f": 6.3,
+"fib": 0.1,
+"src": "Receta calculada: merluza 180 g, almejas 20 g, harina de trigo 5 g, ajo 3 g, aceite de oliva 12 g, agua 60 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [],
+"ud": [
+240,
+"ración"
+],
+"alg": "GMPU"
+},
+{
+"n": "Calamares a la romana",
+"g": "x",
+"p": 7,
+"c": 19.7,
+"f": 14.6,
+"fib": 0,
+"src": "Receta calculada: anillas de pota a la romana hacendado ultracongeladas 150 g, aceite de oliva 12 g (pierde 12 g al cocinarse)",
+"sw": false,
+"al": [
+"rabas",
+"calamares fritos"
+],
+"ud": [
+150,
+"ración"
+],
+"alg": "GHM",
+"tr": "KLP"
+},
+{
+"n": "Pulpo a la gallega",
+"g": "x",
+"p": 10.9,
+"c": 8.7,
+"f": 5.6,
+"fib": 0.6,
+"src": "Receta calculada: pulpo cocido 130 g, patata cocida 100 g, aceite de oliva 12 g",
+"sw": false,
+"al": [
+"pulpo a feira"
+],
+"ud": [
+240,
+"ración"
+],
+"alg": "M"
+},
+{
+"n": "Gambas al ajillo",
+"g": "x",
+"p": 20.7,
+"c": 1.7,
+"f": 14,
+"fib": 0.1,
+"src": "Receta calculada: gambas / langostinos 150 g, ajo 8 g, aceite de oliva 20 g (pierde 30 g al cocinarse)",
+"sw": false,
+"al": [],
+"ud": [
+150,
+"ración"
+],
+"alg": "K",
+"tr": "U"
+},
+{
+"n": "Huevo con pisto",
+"g": "x",
+"p": 4.2,
+"c": 5.7,
+"f": 6.9,
+"fib": 1.8,
+"src": "Receta calculada: pisto de verduras hacendado ultracongelado 220 g, huevo frito 60 g, aceite de oliva 6 g",
+"sw": false,
+"al": [
+"pisto con huevo"
+],
+"ud": [
+290,
+"plato"
+],
+"alg": "H"
+},
+{
+"n": "Huevos rotos con jamón",
+"g": "x",
+"p": 9.6,
+"c": 18.3,
+"f": 13,
+"fib": 2.1,
+"src": "Receta calculada: patatas fritas (caseras) 170 g, huevo frito 110 g, jamón serrano 30 g",
+"sw": false,
+"al": [
+"huevos rotos",
+"huevos estrellados"
+],
+"ud": [
+310,
+"plato"
+],
+"alg": "H"
+},
+{
+"n": "Revuelto de setas",
+"g": "x",
+"p": 9.6,
+"c": 3,
+"f": 10.4,
+"fib": 1.3,
+"src": "Receta calculada: huevos 110 g, setas 100 g, ajo 3 g, aceite de oliva 8 g (pierde 40 g al cocinarse)",
+"sw": false,
+"al": [
+"revuelto de champiñones",
+"revuelto de verduras"
+],
+"ud": [
+180,
+"ración"
+],
+"alg": "H"
+},
+{
+"n": "Patatas bravas",
+"g": "x",
+"p": 3,
+"c": 29.8,
+"f": 10.3,
+"fib": 3.2,
+"src": "Receta calculada: patatas fritas (caseras) 200 g, salsa brava 40 g",
+"sw": false,
+"al": [
+"bravas"
+],
+"ud": [
+240,
+"ración"
+],
+"tr": "GHO"
+},
+{
+"n": "Berenjenas rellenas de carne",
+"g": "x",
+"p": 7.2,
+"c": 3.6,
+"f": 10,
+"fib": 2.4,
+"src": "Receta calculada: berenjena 200 g, carne picada (mixta) 80 g, tomate frito 30 g, queso rallado 15 g, cebolla 20 g, aceite de oliva 6 g (pierde 70 g al cocinarse)",
+"sw": false,
+"al": [
+"berenjena rellena"
+],
+"ud": [
+280,
+"ración"
+],
+"alg": "L",
+"tr": "G"
+},
+{
+"n": "Pollo al wok con verduras",
+"g": "x",
+"p": 12.5,
+"c": 3,
+"f": 4.6,
+"fib": 1.2,
+"src": "Receta calculada: pechuga de pollo 150 g, pimiento rojo 50 g, zanahoria 40 g, calabacín 60 g, cebolla 30 g, salsa de soja 12 g, aceite de oliva 10 g (pierde 60 g al cocinarse)",
+"sw": false,
+"al": [
+"pollo con verduras",
+"wok de pollo",
+"salteado de pollo"
+],
+"ud": [
+290,
+"plato"
+],
+"alg": "GS",
+"tr": "MZ"
+},
+{
+"n": "Torrija",
+"g": "x",
+"p": 6.7,
+"c": 29.9,
+"f": 10.4,
+"fib": 0.8,
+"src": "Receta calculada: pan blanco (barra) 40 g, leche entera 50 g, huevos 15 g, azúcar 12 g, aceite de oliva 8 g (pierde 10 g al cocinarse)",
+"sw": false,
+"al": [
+"torrijas"
+],
+"ud": [
+120,
+"torrija"
+],
+"alg": "GHL"
+},
+{
+"n": "Tiramisú",
+"g": "x",
+"p": 4.8,
+"c": 23.6,
+"f": 21.8,
+"fib": 0.8,
+"src": "Receta calculada: queso fresco mascarpone de vaca hacendado 40 g, huevos 25 g, azúcar 12 g, bizcocho 25 g, café solo 20 g, cacao en polvo azucarado 3 g",
+"sw": false,
+"al": [],
+"ud": [
+120,
+"ración"
+],
+"alg": "GHL",
+"tr": "F"
+},
+{
+"n": "Gin-tonic",
+"g": "x",
+"p": 0,
+"c": 18.6,
+"f": 0,
+"fib": 0,
+"src": "Receta calculada: ginebra, ron o vodka 50 g, tónica 200 g",
+"sw": false,
+"al": [
+"gintonic",
+"gin tonic"
+],
+"ud": [
+250,
+"copa"
+]
+},
+{
+"n": "Cubata",
+"g": "x",
+"p": 0,
+"c": 19.9,
+"f": 0,
+"fib": 0,
+"src": "Receta calculada: ginebra, ron o vodka 50 g, refresco de cola 200 g",
+"sw": false,
+"al": [
+"cubalibre",
+"ron con cola"
+],
+"ud": [
+250,
+"copa"
 ]
 }
 ]

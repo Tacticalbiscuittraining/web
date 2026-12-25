@@ -722,6 +722,22 @@
 "alg": "L"
 },
 {
+"n": "Yogur natural sin lactosa",
+"g": "k",
+"p": 3.5,
+"c": 4.7,
+"f": 3.2,
+"fib": 0.0,
+"src": "Igual que «Yogur natural»: quitar la lactosa (lactasa) no cambia proteínas, hidratos ni grasas",
+"sw": true,
+"al": [
+"yogur sin lactosa"
+],
+"mx": 250,
+"alg": "L",
+"lo": 1
+},
+{
 "n": "Yogur natural desnatado",
 "g": "k",
 "p": 5.7,
@@ -739,6 +755,22 @@
 "alg": "L"
 },
 {
+"n": "Yogur natural desnatado sin lactosa",
+"g": "k",
+"p": 5.7,
+"c": 7.7,
+"f": 0.2,
+"fib": 0.0,
+"src": "Igual que «Yogur natural desnatado»: quitar la lactosa (lactasa) no cambia proteínas, hidratos ni grasas",
+"sw": true,
+"al": [
+"yogur desnatado sin lactosa"
+],
+"mx": 250,
+"alg": "L",
+"lo": 1
+},
+{
 "n": "Queso fresco batido 0%",
 "g": "kp",
 "p": 8,
@@ -753,6 +785,22 @@
 ],
 "mx": 300,
 "alg": "L"
+},
+{
+"n": "Queso fresco batido 0% sin lactosa",
+"g": "kp",
+"p": 8,
+"c": 3.5,
+"f": 0.5,
+"fib": 0,
+"src": "Igual que «Queso fresco batido 0%»: quitar la lactosa (lactasa) no cambia proteínas, hidratos ni grasas",
+"sw": true,
+"al": [
+"queso batido sin lactosa"
+],
+"mx": 300,
+"alg": "L",
+"lo": 1
 },
 {
 "n": "Queso fresco de Burgos 0%",
@@ -831,6 +879,22 @@
 "alg": "L"
 },
 {
+"n": "Leche semidesnatada sin lactosa",
+"g": "k",
+"p": 3.1,
+"c": 4.7,
+"f": 1.6,
+"fib": 0,
+"src": "Igual que «Leche semidesnatada»: quitar la lactosa (lactasa) no cambia proteínas, hidratos ni grasas",
+"sw": true,
+"al": [
+"leche semidesnatada sin lactosa"
+],
+"mx": 300,
+"alg": "L",
+"lo": 1
+},
+{
 "n": "Leche desnatada",
 "g": "k",
 "p": 3.4,
@@ -844,6 +908,20 @@
 ],
 "mx": 300,
 "alg": "L"
+},
+{
+"n": "Leche desnatada sin lactosa",
+"g": "k",
+"p": 3.4,
+"c": 4.9,
+"f": 0.2,
+"fib": 0,
+"src": "Igual que «Leche desnatada»: quitar la lactosa (lactasa) no cambia proteínas, hidratos ni grasas",
+"sw": true,
+"al": [],
+"mx": 300,
+"alg": "L",
+"lo": 1
 },
 {
 "n": "Kéfir",
@@ -1376,7 +1454,8 @@
 "chocolate negro",
 "chocolate"
 ],
-"mx": 30
+"mx": 30,
+"tr": "CFL"
 },
 {
 "n": "Leche de coco ligera",

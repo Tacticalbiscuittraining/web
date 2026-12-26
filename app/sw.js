@@ -45,20 +45,23 @@ self.addEventListener('fetch', (e) => {
 });
 function fija(u, res) {
   if (u.origin !== self.location.origin || !res.ok) return false;
-  if (/\/(?:app|pro)-[0-9a-f]{10}\.(?:js|css)$/.test(u.pathname)) return true;
+  if (/\/(?:app|pro|panel)-[0-9a-f]{10}\.(?:js|css)$/.test(u.pathname)) return true;
   return /\.(?:webp|png|jpe?g|svg|woff2|mp3)$/.test(u.pathname) && Date.now() - Date.parse(res.headers.get('date') || '') < 864e5;
 }
 const APP = /app-[0-9a-f]{10}\.(?:js|css)/g;
+/* 26 dic: lo que solo usa el panel va en panel-<huella>.js. No lo baja nadie más: solo se trae el nuevo si este móvil ya tenía uno (cuenta de entrenador) */
+const PAN = /panel-[0-9a-f]{10}\.js/g;
 async function assets(c, t, u) {
-  for (const n of new Set(t.match(APP) || [])) {
+  const pan = (t.match(PAN) || []).length && (await c.keys()).some((k) => /\/panel-[0-9a-f]{10}\.js$/.test(new URL(k.url).pathname)) ? t.match(PAN) : [];
+  for (const n of new Set((t.match(APP) || []).concat(pan))) {
     const k = new URL(n, u).href; if (await c.match(k)) continue;
     const r = await fetch(k); if (!r.ok) return false; await c.put(k, r);
   }
   return true;
 }
 async function prune(c, t, keepT) {
-  const L = new Set((t.match(APP) || []).concat(keepT ? keepT.match(APP) || [] : [])); if (!L.size) return;
-  for (const k of await c.keys()) { const m = new URL(k.url).pathname.match(/app-[0-9a-f]{10}\.(?:js|css)$/); if (m && !L.has(m[0])) c.delete(k).catch(() => {}); }
+  const T = t + ' ' + (keepT || ''), L = new Set((T.match(APP) || []).concat(T.match(PAN) || [])); if (!L.size) return;
+  for (const k of await c.keys()) { const m = new URL(k.url).pathname.match(/(?:app-[0-9a-f]{10}\.(?:js|css)|panel-[0-9a-f]{10}\.js)$/); if (m && !L.has(m[0])) c.delete(k).catch(() => {}); }
 }
 self.addEventListener('install', () => self.skipWaiting());
 /* 13 nov: al pasar del service worker anterior (página todo en uno) a este, o si la app guardó ella sola la página nueva,

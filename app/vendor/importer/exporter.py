@@ -458,13 +458,15 @@ def fill_training(J):
             for wi, top in enumerate((28, 41, 54, 67)):
                 rw = top + i; P = wk.get(str(wi)) or {}
                 if wi == 0:
-                    ws.set('E%d' % rw, numish(P.get('sets') or e.get('sets'))); ws.set('F%d' % rw, numish(e.get('reps')))
+                    ws.set('E%d' % rw, numish(P.get('sets') or e.get('sets'))); ws.set('F%d' % rw, numish(P.get('reps') or e.get('reps')))
                 elif P.get('sets'):
                     ws.set('E%d' % rw, numish(P['sets']))
                 elif (wk.get(str(wi - 1)) or {}).get('sets') and str(wk[str(wi - 1)]['sets']) != str(e.get('sets') or ''):
                     # 22 dic: la plantilla arrastra las series de la semana anterior (=E41), pero en la app la semana sin cambio
                     # vuelve a las de la fila: si la S2 lleva 4 series, la S3 salía con 4 en el Excel y con 3 en la app
                     ws.set('E%d' % rw, numish(e.get('sets')))
+                if wi and any((x or {}).get('reps') for x in wk.values()):  # 26 dic: repeticiones de cada semana (la plantilla arrastra las de la 1)
+                    ws.set('F%d' % rw, numish(P.get('reps') or e.get('reps')))
                 kg = P.get('kg') if P.get('kg') not in (None, '') else e.get('kg')
                 if kg not in (None, ''):
                     ws.set('G%d' % rw, 'RIR' if kg == 'Según RIR' else 'BW' if kg == 'Peso corporal' else numish(kg))

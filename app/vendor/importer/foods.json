@@ -19109,5 +19109,26 @@
 250,
 "copa"
 ]
+},
+{
+"n": "Turrón crujiente clásico Dia Dulce Noel",
+"g": "x",
+"p": 6,
+"c": 61.1,
+"f": 26.9,
+"fib": 0,
+"src": "Etiqueta Dia (dia.es, ref. 296017; 514 kcal; saturadas 13,4 g; azúcares 52 g; sal 0,23 g; fibra no indicada); tableta 140 g",
+"sw": false,
+"al": [
+"turrón dia",
+"turrón crujiente dia",
+"dulce noel"
+],
+"ud": [
+140,
+"tableta"
+],
+"alg": "FL",
+"tr": "S"
 }
 ]

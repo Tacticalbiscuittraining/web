@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="x-default" href="https://tacticalbiscuit.com/calculadoras/1rm.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://tacticalbiscuit.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculadoras gratis", "item": "https://tacticalbiscuit.com/calculadoras/"}, {"@type": "ListItem", "position": 3, "name": "Calculadora de 1RM", "item": "https://tacticalbiscuit.com/calculadoras/1rm.html"}]}</script>
 <link rel="icon" type="image/png" href="../app/icons/icon-192.png">
-<link rel="stylesheet" href="../css/site.css?v=daf55cf8">
+<link rel="stylesheet" href="../css/site.css?v=0c484159">
 <style>
 .calc { padding-block: 48px 80px; max-width: 880px; }
 .calc h1 { font-size: clamp(36px, 6vw, 58px); font-weight: 900; margin: 10px 0 14px; }
@@ -38,12 +38,16 @@
 .c-form fieldset label { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; min-height: 40px; }
 .c-form fieldset input { width: 20px; min-height: 0; height: 20px; }
 #res { border-top: 1px solid var(--line); padding-top: 20px; display: grid; gap: 14px; min-height: 60px; }
+/* 31 dic: el hueco del resultado se reserva antes de calcular, para que la página no dé un salto al abrir */
+[data-calc="1rm"] #res:empty { min-height: 928px; } [data-calc="rir"] #res:empty { min-height: 118px; }
+[data-calc="kcal"] #res:empty { min-height: 312px; } [data-calc="discos"] #res:empty { min-height: 241px; }
+@media (min-width: 700px) { [data-calc="1rm"] #res:empty { min-height: 547px; } [data-calc="kcal"] #res:empty { min-height: 300px; } [data-calc="discos"] #res:empty { min-height: 217px; } }
 .c-empty { color: var(--muted); }
 .c-big { font-family: var(--font-display); font-size: 22px; text-transform: uppercase; }
 .c-big b { font-size: clamp(48px, 9vw, 72px); font-weight: 900; color: var(--teal-ink); font-variant-numeric: tabular-nums; }
 .c-note { color: var(--muted); font-size: 15px; } .c-warn { color: var(--coral); }
 .c-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.c-tiles p { background: var(--teal-soft); border-radius: 12px; padding: 12px; display: grid; gap: 2px; text-align: center; }
+.c-tiles p + p { margin-top: 0; } .c-tiles p { background: var(--teal-soft); border-radius: 12px; padding: 12px; display: grid; gap: 2px; text-align: center; }
 .c-tiles small { font-size: 13px; color: var(--muted); } .c-tiles b { font-size: 24px; font-variant-numeric: tabular-nums; }
 .c-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
 .calc table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -83,7 +87,7 @@
 @media (prefers-reduced-motion: reduce) { .c-list a { transition: none; } .c-list a:hover { transform: none; } }
 </style>
 <script>try{var h=document.documentElement,t=JSON.parse(sessionStorage.getItem('tbTr')||'null');if(t&&Date.now()-t.at<6000&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){if(t.k==='fade')h.classList.add('tbt-fade');else{h.classList.add('tbt-in','tbt-'+t.k);h.setAttribute('data-tbtl',t.l||'')}}addEventListener('pagereveal',function(e){if(e.viewTransition&&h.classList.contains('tbt-in'))e.viewTransition.skipTransition()})}catch(e){}</script>
-<script src="../js/trans.js?v=21245c9b" defer></script>
+<script src="../js/trans.js?v=7158c626" defer></script>
 </head>
 <body>
 <header class="site-head">

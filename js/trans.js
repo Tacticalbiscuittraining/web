@@ -12,6 +12,8 @@
   var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var VT = 'onpagereveal' in window && window.CSS && CSS.supports && CSS.supports('view-transition-name: a');
   try { sessionStorage.removeItem(KEY); } catch (e) {}
+  // 31 dic: el año del pie se pone solo (© 2027 desde el 1 de enero, sin volver a generar la web)
+  d.querySelectorAll('.site-foot span').forEach(function (s) { s.textContent = s.textContent.replace(/© \d{4}/, '© ' + Math.max(2026, new Date().getFullYear())); });
   ['tbt-in', 'tbt-fade'].forEach(function (c) { if (h.classList.contains(c)) setTimeout(function () { h.classList.remove(c); }, 1000); });
 
   // Volver al mismo punto tras cambiar de idioma

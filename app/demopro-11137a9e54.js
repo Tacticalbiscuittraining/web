@@ -10,6 +10,11 @@
   if(!def(W,'localStorage',mem())||!def(W,'sessionStorage',mem())||!def(W,'indexedDB',undefined)||!def(W,'caches',undefined)){document.documentElement.textContent='La demo no se puede abrir en este navegador.';throw new Error('demo')}
   localStorage.setItem('tb-pro','1');localStorage.setItem('tbTheme','dark');/* siempre oscura: con el iPhone en claro, la franja de la hora salía blanca al abrir */localStorage.setItem('tbPushX','nunca');localStorage.setItem('tbInstX','9e15');
 
+  /* mientras abre (clase dpc): fondo oscuro y cabecera escondida, hasta que el logo sea el suyo. Solo entonces: en «Ver como cliente» la cabecera lleva «Volver al panel» */
+  {const H=document.documentElement,t0=Date.now();H.classList.add('dpc');
+    (function mira(){const l=document.querySelector('.top .brand img'),b=document.body;
+      if(b&&b.classList.contains('zgf')&&l&&/^data:image\/svg/.test(l.src)&&l.complete||Date.now()-t0>8000)H.classList.remove('dpc');else requestAnimationFrame(mira)})()}
+
   const F=W.fetch.bind(W),N=W.__TBPR={net:[],salir:'https://tacticalbiscuit.com/entrenadores.html'};
   def(W,'fetch',(u,o)=>{let x;try{x=new URL(String(u&&u.url||u),location.href)}catch(_){return Promise.reject(new TypeError('Failed to fetch'))}
     if(/^(data|blob):$/.test(x.protocol)||x.origin===location.origin&&!/\/api\/|\/version\.json$/.test(x.pathname))return F(u,o);/* version.json: la demo nunca avisa de «versión nueva» */
